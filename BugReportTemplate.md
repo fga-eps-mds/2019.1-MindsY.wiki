@@ -1,6 +1,3 @@
-<img style="display: block; margin: 0 auto;" src="https://banner2.kisspng.com/20180702/fzj/kisspng-computer-icons-software-bug-font-blockly-5b3ab03bc73ab7.8911710415305728598161.jpg" width=100px height=100px align="center">
-
-
 The Bug Report should follow the instructions bellow:
 
 ## Description:
