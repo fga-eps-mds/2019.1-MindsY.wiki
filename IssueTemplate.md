@@ -1,13 +1,6 @@
----
-NAME: Feature request
-ABOUT: What problem does issue solve?
-TITLE: ''
-LABELS: ''
-ASSIGNEES: ''
-
----
-
-<img style="display: block; margin: 0 auto;" src="https://cdn0.iconfinder.com/data/icons/octicons/1024/issue-reopened-512.png" width=100px height=120px align="center">
+|NAME|ABOUT|TITLE|LABELS|ASSIGNESS|
+|----|------|------|------|------|
+Feature request|What problem does issue solve?| [Issue Linked Name]| [BUG]/[FIX]/[FEATURE] |@githubUsername|
 
 ## Description
 In this section, the Scrum Master should describe what is the actual problem/bug to be solved or the feature to be developed.
