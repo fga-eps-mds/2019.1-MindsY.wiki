@@ -2,13 +2,18 @@
 
 ***
 
-### Políticas
+### Templates
 
 * [Bug Report](BugReportTemplate)
-* [CONTRIBUTING.md](https://github.com/fga-eps-mds/2019.1-Grupo-2/blob/master/CONTRIBUTING.md)
 * [Issue Template](IssueTemplate)
-* [Markdown Style Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Pull Request Template](PRTemplate)
+* [Markdown Style Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+***
+
+### Políticas
+
+* [CONTRIBUTING.md](https://github.com/fga-eps-mds/2019.1-Grupo-2/blob/master/CONTRIBUTING.md)
 * [Gitflow Workflow](Gitflow)
 
 ***
