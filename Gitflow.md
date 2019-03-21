@@ -1,4 +1,4 @@
-## Política de Branch
+
 
 Será adotado o [Gitflow](https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) (com uma pequena adaptação) para gerenciar as branches do projeto. O **Gitflow Workflow** apenas define como e quando as branches vão se interagir.
 
