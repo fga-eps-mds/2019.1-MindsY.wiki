@@ -9,7 +9,7 @@
 * [Issue Template](IssueTemplate)
 * [Markdown Style Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Pull Request Template](PRTemplate)
-* [Branch](Gitflow)
+* [Gitflow Workflow](Gitflow)
 
 ***
 
