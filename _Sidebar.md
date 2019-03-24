@@ -1,4 +1,4 @@
-[<img style="display: block; margin: 0 auto;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Psi2.svg/190px-Psi2.svg.png" width=100px height=100px align="middle">](Home)
+[<img style="display: block; margin: 0 auto;" src="./images/mindsy.png">](Home)
 
 ***
 

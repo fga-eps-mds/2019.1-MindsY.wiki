@@ -4,7 +4,7 @@ Será adotado o [Gitflow](https://br.atlassian.com/git/tutorials/comparing-workf
 
 A imagem abaixo faz um resumo da nomenclatura e da interação das branches:
 
-![gitflow](./images/gitflow.png)
+[![](./images/gitflow.png)](./image/storytelling.png)
 
 ---
 
