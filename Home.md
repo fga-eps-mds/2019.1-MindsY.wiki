@@ -1,4 +1,4 @@
-# Grupo 2
+# Mindsy
 Wiki criada com o objetivo de versionar artefatos produzidos para o projeto por parte da equipe de desenvolvimento.
 
 ## Equipe de Desenvolvimento/Gerenciamento
