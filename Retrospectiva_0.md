@@ -18,3 +18,4 @@
 
 * Dar início ao desenvolvimento dos documentos.
 * Realizar treinamentos de flask.
+* Realizar treinamentos de angular.
