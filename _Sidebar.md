@@ -19,9 +19,9 @@
 ***
 
 * Sprint 0
-  - [Planejamento da Sprint](Planejamento0)
-  - [Review da Sprint](Review0)
-  - [Retrospectiva da Sprint](Retrospectiva0)
+  - [Planejamento da Sprint](Planejamento_0)
+  - [Review da Sprint](Review_0)
+  - [Retrospectiva da Sprint](Retrospectiva_0)
 
 ***
 

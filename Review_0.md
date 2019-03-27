@@ -1,0 +1,39 @@
+## Resumo
+***
+|Issue|Membros|Pontos|Status|
+|---|---|---|---|
+|#01|Matheus Filipe|1|Entregue|
+|#02|Amanda Vieira, Filipe Dias|5|Entregue|
+|#03|EPS|3|Entregue|
+|#04|João Carlos|5|Entregue|
+|#05|Matheus Filipe|13|Pendente|
+|#06|EPS|3|Entregue|
+|#07|EPS|8|Entregue|
+|#08|Filipe Dias|13|Pendente|
+
+## Análise do Scrum Master
+
+Apenas EPS teve issue nessa sprint, todas apenas de iniciação do projeto, tivemos
+ótimos treinamento e uma ótima iniciação com os membros de MDS.
+
+
+## Burndown
+
+Para um primeiro burndown onde os papéis ainda estavam sendo definidos a distribuição de issue e de pontos 
+foi boa para começarmos.
+
+[![](./images/burndownSprint0.jpg)](./image/burndownSprint0.jpg)
+
+## Velocity 
+
+Foram fechado 25 de 51 pontos na Sprint 0.
+
+[![](./images/velocitySprint0.jpg)](./image/velocitySprint0.jpg)
+
+## Quadro de conhecimento
+
+Não criado para Sprint 0.
+
+## Gerenciamento de riscos
+
+Não criado para Sprint 0

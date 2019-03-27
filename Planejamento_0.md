@@ -30,7 +30,7 @@ O trabalho inicial foi divido entre os membros de eps, para que possamos passar 
 |Issue|Membros|Pontos|
 |---|---|---|
 |#01|Matheus Filipe|1|
-|#02|Amanda Vieira, Filipe Dias|15|
+|#02|Amanda Vieira, Filipe Dias|5|
 |#03|EPS|3|
 |#04|João Carlos|5|
 |#05|Matheus Filipe|13|
