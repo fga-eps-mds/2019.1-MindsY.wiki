@@ -1,0 +1,40 @@
+## Resumo
+
+* Sprint Goal: Iniciar documentos de visão e arquitetura.
+* Scrum Master: João Carlos.
+* Product Owner: Matheus.
+* Entrega prevista: 51 pontos.
+
+## O que pode ser feito nessa sprint?
+
+Essa sprint é a iniciação do projeto deve ser feito uma reunião com a cliente, desenvolvimento dos documentos do sprint goal, dar treinamentos de angular e flask e desenvolver os documentos EAP e TAP. 
+
+## Quais issues serão feitas?
+
+* #9 Criar quadros (conhecimento e horário)
+* #10 Preencher quadros (conhecimento e horário);.
+* #11 Reunião com cliente 25/03/2019. 
+* #12 Criar logotio para o projeto em questão.
+* #13 Criar projeto inicial para o time de desenvolvimento.
+* #15 Gerar documento de visão.
+* #18 Criar plano de ferenciamento de riscos.
+* #19 Estudar sobre arquitetura de "microsservices".
+* #20 Como responder uma daily?(Tutorial).
+
+
+## Como o trabalho poderá ser feito?
+
+Teremos muito trabalho para a sprit 1, e mds começa a contribuir com o projeto a partir dessa semana, então o PO os acompanhará a produção do documento de visão e a Arquiteta o documento de arquitetura.
+
+|Issue|Membros|Pontos|
+|---|---|---|
+|#09|João Carlos|8|
+|#10|MDS,EPS|1|
+|#11|Filipe, Matheus|8|
+|#12|Amanda|2|
+|#13|Filipe, Amanda|8|
+|#15|Matheus|1|
+|#18|João Carlos|8|
+|#19|Amanda|-|
+|#20|João Carlos|1|
+
