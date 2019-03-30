@@ -14,7 +14,9 @@ Dessa forma, caso haja um problema em uma única funcionalidade em produção, t
 
 O que diferencia a arquitetura de microsserviços das abordagens monolíticas tradicionais é como ela decompõe a aplicação por funções básicas. Cada função é denominada um serviço e pode ser criada e implantada de maneira independente. Isso significa que cada serviço individual pode funcionar ou falhar sem comprometer os demais.
 
-![gitflow](/images/tipos-arquitetura.png)
+<p align="center">
+<img src="images/tipos-arquitetura.png" width="500px">
+</p>
 
 ### Quais os benefícios de uma arquitetura de microsserviços?
 
