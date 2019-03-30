@@ -2,7 +2,7 @@
 
 * Sprint Goal: Iniciar documentos de visão e arquitetura.
 * Scrum Master: João Carlos.
-* Product Owner: Matheus.
+* Product Owner: Matheus Filipe.
 * Entrega prevista: 74 pontos.
 
 ## O que pode ser feito nessa sprint?
