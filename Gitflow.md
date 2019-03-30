@@ -4,7 +4,7 @@ Será adotado o [Gitflow](https://br.atlassian.com/git/tutorials/comparing-workf
 
 A imagem abaixo faz um resumo da nomenclatura e da interação das branches:
 
-![gitflow](/images/gitflow.png)
+![gitflow](/images/git.png)
 
 ---
 
@@ -75,7 +75,7 @@ Exemplos:
 
 ### Referências
 
-* [https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow](https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+1. https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 
 
