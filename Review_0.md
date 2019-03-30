@@ -32,8 +32,13 @@ Foram fechado 25 de 51 pontos na Sprint 0.
 
 ## Quadro de conhecimento
 
-Não criado para Sprint 0.
+[![](./images/conhecimento0.jpg)](./image/conhecimento0.jpg)
 
 ## Gerenciamento de riscos
 
-Não criado para Sprint 0
+* Contato com cliente - Grande - Baixa
+* Abandodo de membro do equipe - Grande - Provável
+* Falta em reunião - Grande - Baixa 
+
+
+[![](./images/matrizRiscos0.jpg)](./image/matrizRiscos0.jpg)
