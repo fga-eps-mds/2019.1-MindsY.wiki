@@ -1,12 +1,13 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |29/03/2019|1.0|Documento inicial|Amanda Pires|
+|30/03/2019|1.1|Corrigindo pequenos erros|Filipe Dias|
 
 ---
 
 ## Arquitetura de Microsserviços
 
-Microsserviços são uma abordagem de arquitetura para a criação de aplicações. Ela surgiu como forma de resolver muitos problemas de uma aplicação que uutiliza arquitetura monolítica. Mas afinal, como funciona uma aplicação monolítica monolítica?
+Microsserviços são uma abordagem de arquitetura para a criação de aplicações. Ela surgiu como forma de resolver muitos problemas de uma aplicação que uutiliza arquitetura monolítica. Mas afinal, como funciona uma aplicação monolítica?
 
 A arquitetura monolítica é um padrão comumente usado para o desenvolvimento de aplicações corporativas. Esse padrão funciona razoavelmente bem para pequenas aplicações, pois o desenvolvimento, testes e implantação de pequenas aplicações monolíticas é relativamente simples. No entanto, para aplicações grandes e complexas, a arquitetura monolítica torna-se um obstáculo ao desenvolvimento e implantação, dificulta a utilização de uma entrega contínua, além de limitar a adoção de novas tecnologias. Isso se deve porque em uma aplicação monolítica, a divisão se dá em **front-side**, **server-side** e **database**, e toda a regra de negócio e funcionalidade da aplicação estão em um único lugar concentrado, em uma única aplicação.
 
