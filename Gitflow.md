@@ -4,7 +4,9 @@ Será adotado o [Gitflow](https://br.atlassian.com/git/tutorials/comparing-workf
 
 A imagem abaixo faz um resumo da nomenclatura e da interação das branches:
 
-[![](./images/gitflow.png)](./image/storytelling.png)
+<p align="center">
+<img src="images/git.png" width="500px">
+</p>
 
 ---
 
@@ -29,6 +31,12 @@ $ git checkout -b feature_branch
 
 ```
 
+Exemplos:
+
+* feature/projeto-inicial
+* feature/criacao-cliente
+
+
 ### Finalizando uma Feature Branch
 
 Deve ser feito o merge da **develop** com a **feature**.
@@ -38,7 +46,7 @@ $ git checkout develop
 $ git merge feature_branch
 ```
 
-## Fizalizando um ciclo de Develop
+### Fizalizando um ciclo de Develop
 
 Depois que todas as alterações tiveram na **develop** faz-se o merge com a **master** para a geração de uma futura versão.
 
@@ -47,7 +55,7 @@ $ git checkout master
 $ git merge develop
 ```
 
-## Hotfix branches
+### Hotfix branches
 
 As **hotfix** servem para corrigir um *bug* (seja em produção ou homologação). Elas são criadas a partir de uma tag, é gerada uma versão a partir dela e depois é mergiada com a master e **develop**.
 
@@ -60,6 +68,16 @@ $ git merge hotfix_branch
 $ git branch -D hotfix_branch
 ```
 
+Exemplos: 
+
+* hotfix/correcao-falha-cadastro
+* hotfix/correcao-autenticacao
+
+---
+
+### Referências
+
+1. https://br.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
 
 
