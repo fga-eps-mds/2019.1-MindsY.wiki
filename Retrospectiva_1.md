@@ -1,17 +1,30 @@
 ## Quais os pontos positivos?
 
-* Nivelamento de conhecimento
-* Treinamentos realizados
-* Conhecendo membros
+* Comunicação do time
+* Busca pelo conhecimento
+* Entrega no prazo
+* Responsabilidade da equipe
+* Ajuda entre os membros
+* Priorização da matéria
+* Cliente bastante acessível, comunicativa e alinhamento de ideias
+* Suporte de EPS aos membros de MDS
+* Amadurecimento da equipe
 
 ## Quais os pontos negativos?
- 
-* Equipe ainda não se conhecia
+
+* Pouco tempo dos membros
+* Muito tempo gasto para entender o documento (Complexidade da documentação)
+* Alguns links fornecidos não serviram de ajuda
+* Nenhuma daily com presença de todos os membros
+* Maioria da equipe trabalha
+* Falha na comunicação para o desenvolvimento do documento de visão
+* Divisão de tarefas (Sobrecarga de tarefas em alguns membros)
   
 
 ## O que pode ser melhorado?
 
-* Ter mais contatos entre os membros
+* Divisão de tarefas
+* Compromentimento com a daily
 
 
 ## Ações a ser tomadas para a próxima sprint:

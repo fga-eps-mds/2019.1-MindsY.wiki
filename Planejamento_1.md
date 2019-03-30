@@ -3,7 +3,7 @@
 * Sprint Goal: Iniciar documentos de visão e arquitetura.
 * Scrum Master: João Carlos.
 * Product Owner: Matheus.
-* Entrega prevista: 51 pontos.
+* Entrega prevista: 74 pontos.
 
 ## O que pode ser feito nessa sprint?
 
@@ -25,16 +25,21 @@ Essa sprint é a iniciação do projeto deve ser feito uma reunião com a client
 ## Como o trabalho poderá ser feito?
 
 Teremos muito trabalho para a sprit 1, e mds começa a contribuir com o projeto a partir dessa semana, então o PO os acompanhará a produção do documento de visão e a Arquiteta o documento de arquitetura.
+Sprint review marcado para sábado com duração de 2hrs.
 
-|Issue|Membros|Pontos|
-|---|---|---|
+|Issue|Membros|Pontos|Status|
+|---|---|---|---|
 |#09|João Carlos|8|
-|#10|MDS,EPS|1|
-|#11|Filipe, Matheus|8|
+|#10|EPS/MDS|1|
+|#11|FIlipe, Matheus|9|
 |#12|Amanda|2|
-|#13|Filipe, Amanda|8|
+|#13|Amanda|8|
 |#15|Matheus|1|
 |#18|João Carlos|8|
-|#19|Amanda|-|
+|#19|Amanda|8|
 |#20|João Carlos|1|
+|#21|MDS|8|
+|#22|Amanda/MDS|5|
+|#23|Filipe|8|
+|#25|Filipe|8|
 

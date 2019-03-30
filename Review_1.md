@@ -2,38 +2,65 @@
 ***
 |Issue|Membros|Pontos|Status|
 |---|---|---|---|
-|#01|Matheus Filipe|1|Entregue|
-|#02|Amanda Vieira, Filipe Dias|5|Entregue|
-|#03|EPS|3|Entregue|
-|#04|João Carlos|5|Entregue|
-|#05|Matheus Filipe|13|Pendente|
-|#06|EPS|3|Entregue|
-|#07|EPS|8|Entregue|
+|#09|João Carlos|8|Entregue|
+|#10|EPS/MDS|1|Entregue|
+|#11|FIlipe, Matheus|9|Entregue|
+|#12|Amanda|2|Entregue|
+|#13|Amanda|8|Entregue|
+|#15|Matheus|1|Entregue|
+|#18|João Carlos|8|Entregue|
+|#19|Amanda|8|Entregue|
+|#20|João Carlos|1|Entregue|
+|#21|MDS|8|Entregue|
+|#22|Amanda/MDS|5|Entregue|
+|#23|Filipe|8|Entregue|
+|#25|Filipe|8|Entregue|
+|#13|Matheus Filipe|13|Pendente|
 |#08|Filipe Dias|13|Pendente|
 
 ## Análise do Scrum Master
 
-Apenas EPS teve issue nessa sprint, todas apenas de iniciação do projeto, tivemos
-ótimos treinamento e uma ótima iniciação com os membros de MDS.
+Tivemos muito trabalho com a realização da gerencia nessa sprint, organização de novos treinamentos e documentação de MDS, mds começou de fato
+entender o projeto e desenvolver artefatos relevantes no projeto, a equipe está bem entrosada e aplicando muito bem os fundamentos do scrum
+como se auto-gerenciando e resolvendo os problemas entre eles.
 
 
 ## Burndown
 
-Para um primeiro burndown onde os papéis ainda estavam sendo definidos a distribuição de issue e de pontos 
-foi boa para começarmos.
+Melhoramos o trabalho, podemos comparar com a sprint e é notável que começamos a finalizar as issues antes da reunião de sábado.
 
-[![](./images/burndownSprint0.jpg)](./image/burndownSprint0.jpg)
+[![](./images/burndownSprint1.jpg)](./image/burndownSprint1.jpg)
 
 ## Velocity 
 
-Foram fechado 25 de 51 pontos na Sprint 0.
+Foram fechados 74 pontos de 74.
+Uma ótima melhora, e obtivemos nosso velocity de 49.5 pontos, nos basearemos nesse valor para
+alocar de tarefas para os membros da equipe.
 
-[![](./images/velocitySprint0.jpg)](./image/velocitySprint0.jpg)
+[![](./images/velocitySprint1.jpg)](./image/velocitySprint1.jpg)
 
 ## Quadro de conhecimento
 
-Não criado para Sprint 0.
+Na análise obtivemos uma média de conhecimento superior a da sprint 0 
+
+|Média|MDS|EPS|
+|---|---|---|
+|---|16.8|18.8|
+
+[![](./images/conhecimento1.jpg)](./image/conhecimento1.jpg)
 
 ## Gerenciamento de riscos
 
-Não criado para Sprint 0
+* Requisitos definidos pela Juliana(Alteração do escopo) Insiginficante - média = (3,Verde)
+* Abandodo de membro do equipe Grande - Média = (24, Vermelho)
+* Tempo Grande - Provável = (64, Vermelho)
+* faltas em dailys Baixa - Alta (10, Amarelo)
+* falta em reunião Grande - Baixa = (16, Amarelo)
+* atraso de entrega Alto - Baixa  = (10, Amarelo)
+
+Total = 127 Pontos de Risco
+
+Apesar de termos mítigado o risco em alguns aspectos, durante essa sprint surgiram novos que
+devemos gerenciá-los para reduzir para a próxima sprint.
+
+[![](./images/matrizRiscos0.jpg)](./image/matrizRiscos0.jpg)

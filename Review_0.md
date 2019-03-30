@@ -32,13 +32,22 @@ Foram fechado 25 de 51 pontos na Sprint 0.
 
 ## Quadro de conhecimento
 
+Quadro inicial de conhecimento, buscaremos melhorar a cada sprint o conhecimento de cada membro.
+Primeiras ações serão iniciar os treinamentos.
+
+|Média|MDS|EPS|
+|---|---|---|
+|---|16.4|18.8|
+
 [![](./images/conhecimento0.jpg)](./image/conhecimento0.jpg)
 
 ## Gerenciamento de riscos
 
-* Contato com cliente - Grande - Baixa
-* Abandodo de membro do equipe - Grande - Provável
-* Falta em reunião - Grande - Baixa 
+* Contato com cliente - Grande - Baixa = (16, Amarelo)
+* Abandodo de membro do equipe - Grande - Provável = (64, Vermelho)
+* Falta em reunião - Grande - Baixa = (16, Amarelo)
+
+Total = 96 Pontos de risco.
 
 
 [![](./images/matrizRiscos0.jpg)](./image/matrizRiscos0.jpg)
