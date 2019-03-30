@@ -5,7 +5,7 @@ Será adotado o [Gitflow](https://br.atlassian.com/git/tutorials/comparing-workf
 A imagem abaixo faz um resumo da nomenclatura e da interação das branches:
 
 <p align="center">
-<img src="images/git.png width="500px">
+<img src="images/git.png" width="500px">
 </p>
 
 ---
