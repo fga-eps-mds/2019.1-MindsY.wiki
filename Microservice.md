@@ -40,11 +40,15 @@ Existem vários tipos de decomposição de microsserviços, entre elas:
 
 1. Decomposião por um contexto de negócio.
 
-![gitflow](/images/decomposicao-negocio.png)
+<p align="center">
+<img src="images/decomposicao-negocio.png" width="500px">
+</p>
 
 2. Decomposição por subdomínio.
 
-![gitflow](/images/decomposicao-subdominio.png)
+<p align="center">
+<img src="images/decomposicao-subdominio.png" width="500px">
+</p>
 
 3. Decomposição por entidades/recursos.
 
