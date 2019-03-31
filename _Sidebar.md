@@ -32,7 +32,7 @@
 
 ### MDS
 
-*
+* [Documento de Arquitetura](DocumentoArquitetura)
 
 ***
 
