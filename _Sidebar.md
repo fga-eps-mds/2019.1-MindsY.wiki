@@ -39,6 +39,7 @@
 ### EPS
 
 * [Arquitetura de Microsserviços](Microservice)
+* [Plano de Comunicação](PlanoDeComunicacao)
 
 
 ***
