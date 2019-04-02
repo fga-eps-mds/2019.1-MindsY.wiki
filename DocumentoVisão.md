@@ -84,14 +84,16 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 7.1. Requisitos do Sistema
 
-
+<p>O sistema poderá ser acessado por computador que possua acesso à internet e browsers como Google Chrome, Mozilla Firefox, etc. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
 
 
 #### 7.2. Requisitos do Desempenho
 
-
+<p>O sistema deve gerar correlações e gráficos de testes que devem ser precisos para gerar diagnósticos conclusivos  aos psicólogos e neuropsicólogos.</p>
 
 #### 7.3.  Requisitos de Privacidade
+
+<p>O sistema deve garantir que o acesso seja feito somente por psicólogos e neuropsicólogos, permitindo o sigilo dos relatórios.</p>
 
 
 
