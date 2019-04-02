@@ -3,7 +3,7 @@
 |28/03/2019|0.1|Criação do documento|Amanda Pires|
 |29/03/2019|0.2|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
 |29/03/2019|0.3|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
-
+|29/03/2019|0.4|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
 ---
 
 ## Documento de Arquitetura
@@ -25,13 +25,38 @@
 
 #### 1.3. Definições, acrônimos e abreviações
 
+<p>HTML - Hypertext Markup Language (Linguagem de Marcação de Hipertexto)</p>
+<p>HTTP - Hypertext Transfer Protocol (Protocolo de Transferência de Hipertexto)</p>
+<p>SQL -   Structured Query Language (Linguagem de Consulta Estruturada)</p>
+<p>WSGI - Web Server Gateway Interface (Porta de Entrada do Servidor Web)</p>
+<p>API - Application Programming Interface (Interface de Programação de Aplicações)</p>
+
+
 #### 1.4. Referências
 
+Alto desempenho, confiável e fácil de usar. Oracle MySQL.Disponível em: (https://www.oracle.com/br/mysql/). Acesso em: 29 de março de 2019.
+
+Microsserviços em poucas palavras. ThoughtWorks. Disponível em: (https://goo.gl/AQNy6p). Acesso em: 28 de março de 2018.
+
+MySQL Workbench. MySQL. Disponível em: (https://www.mysql.com/products/workbench/). Acesso em: 29 de março de 2019.
+
+Rocha, B. C. What the Flask? Pt-1 Introdução ao desenvolvimento web com Python. PythonClub. Disponível em: (https://goo.gl/SfqDYX). Acesso em: 28 de março de 2018.
+
+Architecture overview. Disponível em: (https://angular.io/guide/architecture). Acesso em: 29 de março de 2018.
+
+
 #### 1.5. Visão geral
+
+<p>O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.</p>>
+
 
 ### 2. Representação da arquitetura 
 
 ### 3. Metas e restrições da arquitetura
+
+<p>Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
+<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.</p> 
+
 
 #### 3.1. Definição arquitetural das tecnologias utilizadas
 <p>Descreve cada visão que esse documento tem, como a visão de caso de uso, lógica, de dados e de deploy.<p>
@@ -76,7 +101,11 @@ Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas princip
 
 * Good Intentions: Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.
 
-##### 3.2.1. MySQL
+##### 3.2.2. MySQL
+
+<p>É um dos bancos de dados mais utilizados do mundo em aplicações web, uma vez que é fácil de usar, possui alta confiabilidade e com alto desempenho. O MySQL Workbench é uma das ferramentas visuais utilizadas para manipulação de dados SQL. Com ela, os desenvolvedores possuem maior facilidade para visualização, modelagem, desenvolvimento e administração de dados, tornando possível também a conversão de dados para mais de um tipo de plataforma, como Windows, Linux e outros.</p>
+<p>No projeto em questão, o MySQL será utilizado para a criação do banco de dados da MindsY, onde os dados dos pacientes e dos testes ficarão armazenados de forma a serem melhor administrados pelo cliente. Além disso, permitirá o uso do software na plataforma escolhida pelo cliente, sem que haja perda de informações.</p>
+
 
 #### 3.3. Arquitetura de Microservice
 <p>A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamentes, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, por exemplo.</p>
