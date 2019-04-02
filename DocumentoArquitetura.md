@@ -1,7 +1,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|28/03/2019|0.0.1|Criação do documento|Amanda Pires|
-|29/03/2019|0.0.2|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
+|28/03/2019|0.1|Criação do documento|Amanda Pires|
+|29/03/2019|0.2|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
+|29/03/2019|0.3|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
 
 ---
 
@@ -32,11 +33,67 @@
 
 ### 3. Metas e restrições da arquitetura
 
+#### 3.1. Definição arquitetural das tecnologias utilizadas
+<p>Descreve cada visão que esse documento tem, como a visão de caso de uso, lógica, de dados e de deploy.<p>
+
+##### 3.1.1. Angular
+A implementação do front-end da MindsY será o Angular, possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
+
+* Component:
+Uma parte fundamental na elaboração do software, tendo em vista que o Angular é “orientado a componentes”. Os componentes originam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) possui tudo o que a aplicação contiver. Uma vantagem nessa divisão da aplicação em pequenas partes, é observada na execução de testes, pois fica mais simples efetuar testes para um pequeno agrupamento do que um maior e mais complexo.
+
+* Module:
+No Angular, o módulo é um meio para juntar componentes, pipes, que são uma maneira de escrever transformações de valor de exibição que você pode declarar em seu HTML, diretivas, que são marcadores em um elemento DOM (como um atributo) que informam ao Angular para anexar um comportamento especificado a um elemento existente, e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
+
+* Services:
+Services são classes que encapsulam alguma funcionalidade e as deixam visíveis para um ou mais componentes por meio de injeção de dependência, ou seja uma dependência de classes, não deveríamos instanciar outra classe manualmente. Essa maneira de estocar as funcionalidades resulta no reuso de código na aplicação.
+
+* Template:
+São definidos para originar uma view para que o usuário seja capaz de visualizar dados dos componentes. O template possui HTML e diretivas, que dialogam com o Angular e dizem como renderizar os dados.
+
+* Metadata:
+	Metadata diz ao Angular 2 como processar uma classe, é uma anotação responsável por fazer o mapeamento entre componente e template.
+
+* Data Binding:
+Data Binding é como o Angular 2 faz para manter sincronizado os dados da tela com os dados do componente. Existem três tipos de Data Binding:
+O primeiro é o chamado de interpolação (interpolation), e apenas exibe na tela os dados do atributo contido entre chaves duplas ‘{{ }}’.
+O segundo chamamos de bind por propriedade (property binding), que associa um valor para uma variável visível no escopo do Angular 2.
+O terceiro é chamado de bind de evento (event binding), que é usado para adicionar uma ação a um elemento. No caso acima ao clicar no botão o método ‘listar’ e’ chamado.
+
+* Routing:
+	Angular Routing é um poderoso sistema de rotas do JavaScript, construído e mantido pela equipe de desenvolvedores Angular, pode ser instalada a partir do pacote @angular/router. Fornece uma biblioteca de routing completa com a possibilidade de ter múltiplas rotas de saída, combinando estratégias e caminhos diferentes, possui fácil acesso aos parâmetros de rota e também, uma rota de segurança para proteger componentes de algum acesso não autorizado.
+    
+Para ilustrar melhor a arquitetura do angular temos a seguinte imagem:
+<p align="center">
+  <img width="460" height="300" src="./images/andular_architecture.png">
+</p>
+
+##### 3.2.1. Flask
+Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas principais:
+* Jinja2: é um template engine escrito em Python que possui a tarefa de renderizar templates. Possui a implementação da maioria das coisas necessárias na construção de templates html e além disso é muito fácil de ser customizado com template filters, macros, por exemplo.
+
+* WerkZeug: biblioteca para desenvolvimento de apps WSGI que é a especificação universal de como a interface deve ser entre um app Python e um web server. Ela possui a implementação básica deste padrão para interceptar requests e lidar com response, controle de cache, cookies, status HTTP, roteamento de urls e também conta com uma poderosa ferramenta de debug.
+
+* Good Intentions: Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.
+
+##### 3.2.1. MySQL
+
+#### 3.3. Arquitetura de Microservice
+<p>A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamentes, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, por exemplo.</p>
+
+Veja mais em: [Microservice](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/Microservice)
+
 ### 4. Visão de caso de uso
 
 #### 4.1. Atores
+<p>Os atores do projeto em geral são: paciente e psicólogo. O psicólogo irá conduzir toda a operação do software. O usuário interage com todas as interfaces disponíveis para iniciar e monitorar todas as operações do aplicativo.</p>
 
 #### 4.2. Realização de caso de uso
+<p>Uma ideia inicial que representa o interação dos  atores com o projeto está representado a seguir na figura 1.1.</p>
+
+<p align="center">
+  <img width="460" height="300" src="./images/caso-de-uso.jpg">
+</p>
 
 ### 5. Visão lógica
 
