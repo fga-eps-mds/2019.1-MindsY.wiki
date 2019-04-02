@@ -9,19 +9,19 @@
 1. [Introdução](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#1-introdu%C3%A7%C3%A3o)
 2. [Descrição do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#2-descri%C3%A7%C3%A3o-do-projeto)
 3. [Justificativa](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#3-justificativa)
-4. [Objetivo do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#4-justificativa)
-5. [Requisitos de Alto Nível](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#5-justificativa)
-6. [Restrições do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#6-justificativa)
-7. [Riscos](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#7-justificativa)
-8. [Cronograma de Entregas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#8-justificativa)
-9. [Custo Previsto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#9-justificativa)
-    * 9.1. [Custo de Pessoal](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#91-justificativa)
-	* 9.2 [Custo de Aquisição](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#92-justificativa)
-	* 9.3 [Custo das Ferramentas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#93-justificativa)
-	* 9.4 [Custo Total Estimado](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#94-justificativa)
-10. [Stakeholders](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#10-justificativa)
-11. [Requisitos para Aprovação](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#11-justificativa)
-12. [Referências](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#12-justificativa)
+4. [Objetivo do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#4-objetivo-do-projeto)
+5. [Requisitos de Alto Nível](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#5-requisitos-de-alto-n%C3%ADvel)
+6. [Restrições do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#6-restri%C3%A7%C3%B5es-do-projeto)
+7. [Riscos](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#7-riscos)
+8. [Cronograma de Entregas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#8-cronogramas-de-entregas)
+9. [Custo Previsto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#9-custo-previsto)
+    * 9.1. [Custo de Pessoal](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#91-custo-de-pessoal)
+	* 9.2 [Custo de Aquisição](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#92-custo-de-aquisi%C3%A7%C3%A3o)
+	* 9.3 [Custo das Ferramentas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#93-custo-das-ferramentas)
+	* 9.4 [Custo Total Estimado](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#94-custo-total-estimado)
+10. [Stakeholders](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#10-stakeholders)
+11. [Requisitos para Aprovação](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#11-requisitos-para-aprova%C3%A7%C3%A3o)
+12. [Referências](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#12-refer%C3%AAncias)
 
 # 1. Introdução
 Este documento visa formalizar o início do projeto deixando claro os aspectos importantes de sua produção assim como os objetivos e benefícios do produto MindsY.
@@ -104,7 +104,7 @@ Observações:
 |Flask|R$ 0,00|
 |Angular|R$ 0,00|
 
-## 9.4 Custo Estimado
+## 9.4 Custo Total Estimado
 
 
 |Recurso|Valor|
