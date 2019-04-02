@@ -3,24 +3,25 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |31/03/2019|0.1|Criação do documento|Matheus Filipe|
+|02/04/2019|0.2|Adição de links do sumário|Matheus Filipe|
 
 ## Sumário
-1. [Introdução]()
-2. [Descrição do Projeto]()
-3. [Justificativa]()
-4. [Objetivo do Projeto]()
-5. [Requisitos de Alto Nível]()
-6. [Restrições do Projeto]()
-7. [Riscos]()
-8. [Cronograma de Entregas]()
-9. [Custo Previsto]()
-    * 9.1. [Custo de Pessoal]()
-	* 9.2 [Custo de Aquisição]()
-	* 9.3 [Custo das Ferramentas]()
-	* 9.4 [Custo Total Estimado]()
-10. [Stakeholders]()
-11. [Requisitos para Aprovação]()
-12. [Referências]()
+1. [Introdução](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#1-introdu%C3%A7%C3%A3o)
+2. [Descrição do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#2-descri%C3%A7%C3%A3o-do-projeto)
+3. [Justificativa](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#3-justificativa)
+4. [Objetivo do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#4-justificativa)
+5. [Requisitos de Alto Nível](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#5-justificativa)
+6. [Restrições do Projeto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#6-justificativa)
+7. [Riscos](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#7-justificativa)
+8. [Cronograma de Entregas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#8-justificativa)
+9. [Custo Previsto](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#9-justificativa)
+    * 9.1. [Custo de Pessoal](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#91-justificativa)
+	* 9.2 [Custo de Aquisição](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#92-justificativa)
+	* 9.3 [Custo das Ferramentas](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#93-justificativa)
+	* 9.4 [Custo Total Estimado](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#94-justificativa)
+10. [Stakeholders](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#10-justificativa)
+11. [Requisitos para Aprovação](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#11-justificativa)
+12. [Referências](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#12-justificativa)
 
 # 1. Introdução
 Este documento visa formalizar o início do projeto deixando claro os aspectos importantes de sua produção assim como os objetivos e benefícios do produto MindsY.
