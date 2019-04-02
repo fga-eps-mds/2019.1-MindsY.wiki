@@ -1,7 +1,9 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|30/03/2019|0.1|Criação do documento|Amanda Pires|
-|30/03/2019|0.2|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
+|26/03/2019|0.1|Criação do documento|Amanda Pires|
+|27/03/2019|0.2|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
+|28/03/2019|0.3|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
+|29/03/2019|0.4|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
 ---
 
 ## Documento de Visão
@@ -55,13 +57,43 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 ### 5. Recursos do produto
 
+* Exibir gráficos comparativos que permitam interpretar o diagnóstico do paciente para cada tipo de teste.
+* Automatizar o preenchimento de tabelas com os dados correlacionados dos pacientes.
+* Gerar relatórios estatísticos para testes neuropsicológicos.
+
+
+
 ### 6. Restrições
-#### 6.1. Restrições de Escopo:
-#### 6.2. Restrição de desenvolvimento e implantação: 
-#### 6.3. Restrições de Uso:
+#### 6.1. Restrições de Escopo
+
+<p>O projeto faz parte de uma disciplina do curso de Engenharia de Software da Universidade de Brasília, possuindo um prazo de quatro meses para ser desenvolvido. Dessa forma, a implementação dos principais requisitos possui um tempo limitado para serem realizados.</p>
+
+#### 6.2. Restrição de desenvolvimento e implantação
+
+<p>Como o grupo não possui conhecimentos técnicos necessários para o desenvolvimento imediato do projeto, será necessário um estudo sobre as linguagens Python, HTML, CSS e os frameworks  Flask e Angular para o nivelamento da equipe.</p>
+
+#### 6.3. Restrições de Uso
+
+* Acessibilidade a um browser, por exemplo, Google Chrome, Mozilla Firefox, Safari, etc.
+* Acesso somente pelo computador.
+* Acesso exclusivo a neuropsicólogos e psicólogos.
+
+
 
 ### 7. Requisitos do Produto
-#### 7.1. Requisitos do Sistema 
+
+#### 7.1. Requisitos do Sistema
+
+<p>O sistema poderá ser acessado por computador que possua acesso à internet e browsers como Google Chrome, Mozilla Firefox, etc. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
+
+
 #### 7.2. Requisitos do Desempenho
+
+<p>O sistema deve gerar correlações e gráficos de testes que devem ser precisos para gerar diagnósticos conclusivos  aos psicólogos e neuropsicólogos.</p>
+
 #### 7.3.  Requisitos de Privacidade
+
+<p>O sistema deve garantir que o acesso seja feito somente por psicólogos e neuropsicólogos, permitindo o sigilo dos relatórios.</p>
+
+
 
