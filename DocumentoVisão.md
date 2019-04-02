@@ -4,6 +4,7 @@
 |27/03/2019|0.2|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
 |28/03/2019|0.3|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
 |29/03/2019|0.4|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
+|27/03/2019|0.5|Tópicos: 2.1, 2.2|Lude Ribeiro|
 ---
 
 ## Documento de Visão
@@ -37,7 +38,7 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 <p>O documento expoẽ de forma pragmática a fundamentação, o planejamento e a construção da MindsY. Enfatizando a visão de negócio, as barreiras que serão solucionadas, o perfil da equipe incluindo perfis de usuário, principais necessidades dos envolvidos e dos usuários, resumo sobre benefícios para o cliente e recursos de suporte existentes assim como as principais capacidades da aplicação de forma clara e objetiva e a documentação que será necessária para o bom andamento do projeto.</p>
 
 
-### 2. Posição 
+### 2. Posição
 
 #### 2.1. Oportunidade de Negócios
 #### 2.2. Instrução do problema
@@ -94,6 +95,3 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 #### 7.3.  Requisitos de Privacidade
 
 <p>O sistema deve garantir que o acesso seja feito somente por psicólogos e neuropsicólogos, permitindo o sigilo dos relatórios.</p>
-
-
-
