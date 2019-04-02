@@ -1,11 +1,11 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|26/03/2019|0.1|Criação do documento|Amanda Pires|
-|27/03/2019|0.2|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
-|28/03/2019|0.3|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
-|29/03/2019|0.4|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
-|27/03/2019|0.5|Tópicos: 2.1, 2.2|Lude Ribeiro|
-|27/03/2019|0.6|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
+|26/03/2019|0.0.1|Criação do documento|Amanda Pires|
+|27/03/2019|0.1.0|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
+|28/03/2019|0.2.0|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
+|29/03/2019|0.3.0|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
+|27/03/2019|0.4.0|Tópicos: 2.1, 2.2|Lude Ribeiro|
+|27/03/2019|0.5.0|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
 ---
 
 ## Documento de Visão
@@ -47,8 +47,16 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 
 ### 3. Descrição das partes interessadas
+- **Cliente:** Instituições de Psicologia.
+- **Usuários:** Associação de Psicólogos.
+- **Equipe:** é composta por graduandos em Engenharia de Software pela Universidade de Brasília, no Campus Gama, discentes das disciplinas de Engenharia de Produto de Software e Métodos de Desenvolvimento de Software.
 #### 3.1. Perfil do Usuário
+
+<p>Os usuários serão os Psicólogos interessados em automatizar a tarefa de análise de casos gerais e individuais.</p>
+
 #### 3.2. Alternativas e Concorrência
+
+<p>Não foi encontrada concorrência, no mercado, após uma breve procura por parte do cliente.</p>
 
 ### 4. Visão geral do produto
 

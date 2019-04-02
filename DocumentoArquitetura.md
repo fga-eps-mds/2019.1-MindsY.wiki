@@ -1,9 +1,11 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|28/03/2019|0.1|Criação do documento|Amanda Pires|
-|29/03/2019|0.2|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
-|29/03/2019|0.3|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
-|29/03/2019|0.4|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
+|28/03/2019|0.0.1|Criação do documento|Amanda Pires|
+|29/03/2019|0.1.0|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
+|29/03/2019|0.2.0|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
+|29/03/2019|0.4.0|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
+
+
 ---
 
 ## Documento de Arquitetura
