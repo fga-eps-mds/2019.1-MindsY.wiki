@@ -33,10 +33,10 @@ MindsY fornece auxílio para os profissionais que atuam na área da psicologia p
 Nos dias de hoje a psicologia vem sofrendo com a carência de dados precisos que são exigidos pelos demais profissionais da área da saúde e isso acaba por gerar certa incerteza do diagnóstico na visão do paciente ou psiquiatra. O projeto MindsY tem como intuito deixar mais claro a interpretação do quadro clínico final do paciente por meio de gráficos e estatística. Além disso, o trabalho do psicólogo é bastante repetitivo e o mesmo não pode contar com nenhuma ferramenta para auxiliar em seu trabalho e isso promove uma maior burocracia em sua rotina.
 
 # 4. Objetivo do Projeto
-A meta do MindsY é suprir a necessidade do psicólogo de um carácter mais preciso em seu diagnóstico ajudando tanto o profissional quanto o paciente na visualização dos resultados por meio da disponibilidade gráfica das estatísticas envolvidas. Agilizar a confecção dos relatórios das consultas poupando mais tempo para o profissional é a segunda missão do MindsY, desse modo o atendimento do psicólogo adquire maior amplitude e eficiência.
+A meta da MindsY é suprir a necessidade do psicólogo de um carácter mais preciso em seu diagnóstico ajudando tanto o profissional quanto o paciente na visualização dos resultados por meio da disponibilidade gráfica das estatísticas envolvidas. Agilizar a confecção dos relatórios das consultas poupando mais tempo para o profissional é a segunda missão da MindsY, desse modo o atendimento do psicólogo adquire maior amplitude e eficiência.
 
 # 5. Requisitos de Alto Nível
-O MindsY será uma ferramenta desenvolvida em plataforma web, o projeto apresenta os seguintes requisitos de alto nível:
+A MindsY será uma ferramenta desenvolvida em plataforma web, o projeto apresenta os seguintes requisitos de alto nível:
 * O sistema deve apresentar segurança de acesso restrito;
 * O sistema deve fornecer tabelas de resultado para pronto preenchimento por parte do psicólogo;
 * O sistema deve apresentar correlação de gráficos dotados de cunho estatístico dos resultados finais obtidos.
@@ -76,7 +76,7 @@ O projeto está programado por seguir duas entregas, chamadas de releases. As re
 |------|----------|-----------------|------------|-----------|
 |Equipe Full Stack|4|10|R$ 4.863,00|R$ 19.452,00|
 |Equipe de desenvolvimento|5|10|R$ 3.721,00|R$ 18.605,00|
-|Total|R$ 38.057,00|
+|Total||||R$ 38.057,00|
 
 ## 9.2 Custo de Aquisição
 O custo do equipamento do time foi calculado por uma pesquisa dos preços dos modelos adquiridos na data da compra.
@@ -100,7 +100,7 @@ Observações:
 |Telegram|R$ 0,00|
 |Draw.io|R$ 0,00|
 |Google Drive|R$ 0,00|
-|Linux|$ 0,00|
+|Linux|R$ 0,00|
 |Flask|R$ 0,00|
 |Angular|R$ 0,00|
 
@@ -112,7 +112,7 @@ Observações:
 |Custo de pessoal|R$ 38.057,00 / mês|
 |Custo de Aquisição|R$ 48.301,82 / mês|
 |Ferramentas|R$ 0,00 / mês|
-|Total*|R$ 345.432,00|
+|Total*|R$ 234.074,38|
 
 Observações:  
 
