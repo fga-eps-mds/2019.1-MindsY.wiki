@@ -37,17 +37,17 @@ Primeiras ações serão iniciar os treinamentos.
 
 |Média|MDS|EPS|
 |---|---|---|
-|---|16.4|18.8|
+|---|17.4|22.6|
 
 [![](./images/conhecimento0.jpg)](./image/conhecimento0.jpg)
 
 ## Gerenciamento de riscos
 
-* Contato com cliente - Grande - Baixa = (16, Amarelo)
-* Abandodo de membro do equipe - Grande - Provável = (64, Vermelho)
-* Falta em reunião - Grande - Baixa = (16, Amarelo)
+* Contato com cliente | Grande - Baixa = (16, Amarelo)
+* Abandodo de membro do equipe | Grande - Provável = (64, Vermelho)
+* Falta em reunião | Grande - Baixa = (16, Amarelo)
 
 Total = 96 Pontos de risco.
 
 
-[![](./images/matrizRiscos0.jpg)](./image/matrizRiscos0.jpg)
+[![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)

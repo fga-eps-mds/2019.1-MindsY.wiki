@@ -45,22 +45,22 @@ Na análise obtivemos uma média de conhecimento superior a da sprint 0
 
 |Média|MDS|EPS|
 |---|---|---|
-|---|16.8|18.8|
+|---|17.6|22.6|
 
 [![](./images/conhecimento1.jpg)](./image/conhecimento1.jpg)
 
 ## Gerenciamento de riscos
 
-* Requisitos definidos pela Juliana(Alteração do escopo) Insiginficante - média = (3,Verde)
-* Abandodo de membro do equipe Grande - Média = (24, Vermelho)
-* Tempo Grande - Provável = (64, Vermelho)
-* faltas em dailys Baixa - Alta (10, Amarelo)
-* falta em reunião Grande - Baixa = (16, Amarelo)
-* atraso de entrega Alto - Baixa  = (10, Amarelo)
+* Requisitos definidos pela Juliana(Alteração do escopo) | Insiginficante - média = (3,Verde)
+* Abandodo de membro do equipe | Grande - Média = (24, Vermelho)
+* Tempo | Grande - Provável = (64, Vermelho)
+* Faltas em dailys | Baixa - Alta (10, Amarelo)
+* Faltas em reunião | Grande - Baixa = (16, Amarelo)
+* atraso de entrega | Alto - Baixa  = (10, Amarelo)
 
 Total = 127 Pontos de Risco
 
 Apesar de termos mítigado o risco em alguns aspectos, durante essa sprint surgiram novos que
 devemos gerenciá-los para reduzir para a próxima sprint.
 
-[![](./images/matrizRiscos0.jpg)](./image/matrizRiscos0.jpg)
+[![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)

@@ -29,5 +29,5 @@
 
 ## Ações a ser tomadas para a próxima sprint:
 
-* Dar início ao desenvolvimento dos documentos.
-* Realizar treinamentos de flask.
+* Dar início ao desenvolvimento dos portótipos.
+* Reduzir os riscos.
