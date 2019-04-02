@@ -37,7 +37,8 @@
 ***
 
 ### EPS
-
+* [Termo de Abertura do Projeto](TermoDeAberturaDeProjeto)
+* [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
 * [Arquitetura de Microsserviços](Microservice)
 * [Plano de Comunicação](PlanoDeComunicacao)
 
