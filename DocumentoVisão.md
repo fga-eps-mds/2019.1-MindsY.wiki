@@ -25,9 +25,12 @@
 
 
 #### 1.3. Definições, acrônimos e abreviações
-* MDS - Método de Desenvolvimento de Software
-* EPS - Engenharia de Produto de Software
-* CRP - Conselho Regional de Psicologia
+
+|Sigla|Definição|
+|----|------|
+|MDS |Método de Desenvolvimento de Software|
+|EPS | Engenharia de Produto de Software|
+|CRP | Conselho Regional de Psicologia|
 
 #### 1.4. Referências
 >Saiba como conferir se um psicólogo tem registro profissional. Disponível em: http://g1.globo.com/rio-de-janeiro/noticia/2011/04/saiba-como-conferir-se-um-psicologo-tem-registro-profissional.html Acesso em: 27 de março de 2018.
