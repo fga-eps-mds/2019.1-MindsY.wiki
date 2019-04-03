@@ -6,6 +6,7 @@
 |29/03/2019|0.3.0|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
 |27/03/2019|0.4.0|Tópicos: 2.1, 2.2|Lude Ribeiro|
 |27/03/2019|0.5.0|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
+|03/04/2019|0.6.0|Correção de indentação|Débora Vilela|
 ---
 
 ## Documento de Visão
@@ -13,14 +14,14 @@
 ### 1. Introdução
 
 #### 1.1. Propósito
-<p>Este documento tem como objetivo principal mostrar as características e propostas do desenvolvimento da Mindsy. Além disso, explicar a área de atuação do projeto.</p>
+<p align="justify">Este documento tem como objetivo principal mostrar as características e propostas do desenvolvimento da Mindsy. Além disso, explicar a área de atuação do projeto.</p>
 
 #### 1.2. Escopo
-<p>Tempo, estudado por muitos desde a antiguidade. Atualmente deseja-se fazer várias atividades em tempos muito curtos, e isso nas mais diversas áreas, uma dessas áreas, a psicologia. A necessidade constante de aplicar testes é algo natural na vida de um psicólogo.</p>
+<p align="justify">Tempo, estudado por muitos desde a antiguidade. Atualmente deseja-se fazer várias atividades em tempos muito curtos, e isso nas mais diversas áreas, uma dessas áreas, a psicologia. A necessidade constante de aplicar testes é algo natural na vida de um psicólogo.</p>
 
-<p>Para diagnosticar um paciente é necessário estudá-lo para saber o que de fato está acontecendo com o mesmo, e para isso, testes dos mais variados tipos são feitos. Déficit de atenção e dislexia são temas que geram dúvidas entre os profissionais da área, por exemplo, na elaboração dos testes pode haver dúvidas. Vidas humanas estão sobre análise, qualquer diagnóstico errado pode comprometer a integridade do paciente.</p>
+<p align="justify">Para diagnosticar um paciente é necessário estudá-lo para saber o que de fato está acontecendo com o mesmo, e para isso, testes dos mais variados tipos são feitos. Déficit de atenção e dislexia são temas que geram dúvidas entre os profissionais da área, por exemplo, na elaboração dos testes pode haver dúvidas. Vidas humanas estão sobre análise, qualquer diagnóstico errado pode comprometer a integridade do paciente.</p>
 
-<p>O projeto Mindsy vem para automatizar testes neuropsicológicos, inserindo dados e gerando correlações dos resultados para facilitar na realização de relatórios e posteriormente, no diagnóstico do paciente.</p>
+<p align="justify">O projeto Mindsy vem para automatizar testes neuropsicológicos, inserindo dados e gerando correlações dos resultados para facilitar na realização de relatórios e posteriormente, no diagnóstico do paciente.</p>
 
 
 #### 1.3. Definições, acrônimos e abreviações
@@ -36,7 +37,7 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 >TDAH ou Dislexia: como diferenciar? Disponível em: https://neurosaber.com.br/tdah-ou-dislexia-como-diferenciar/. Acesso em: 27 de março de 2018.
 #### 1.5. Visão geral
-<p>O documento expoẽ de forma pragmática a fundamentação, o planejamento e a construção da MindsY. Enfatizando a visão de negócio, as barreiras que serão solucionadas, o perfil da equipe incluindo perfis de usuário, principais necessidades dos envolvidos e dos usuários, resumo sobre benefícios para o cliente e recursos de suporte existentes assim como as principais capacidades da aplicação de forma clara e objetiva e a documentação que será necessária para o bom andamento do projeto.</p>
+<p align="justify">O documento expoẽ de forma pragmática a fundamentação, o planejamento e a construção da MindsY. Enfatizando a visão de negócio, as barreiras que serão solucionadas, o perfil da equipe incluindo perfis de usuário, principais necessidades dos envolvidos e dos usuários, resumo sobre benefícios para o cliente e recursos de suporte existentes assim como as principais capacidades da aplicação de forma clara e objetiva e a documentação que será necessária para o bom andamento do projeto.</p>
 
 
 ### 2. Posição
@@ -52,7 +53,7 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 - **Equipe:** é composta por graduandos em Engenharia de Software pela Universidade de Brasília, no Campus Gama, discentes das disciplinas de Engenharia de Produto de Software e Métodos de Desenvolvimento de Software.
 #### 3.1. Perfil do Usuário
 
-<p>Os usuários serão os Psicólogos interessados em automatizar a tarefa de análise de casos gerais e individuais.</p>
+<p align="justify">Os usuários serão os Psicólogos interessados em automatizar a tarefa de análise de casos gerais e individuais.</p>
 
 #### 3.2. Alternativas e Concorrência
 
@@ -62,7 +63,7 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 4.1. Perspectiva do Produto
 
-<p>O software oferecerá de forma automatizada e eficiente a correlação entre testes neuropsicológicos por meio da junção de dados em tabelas e, posterior a isso, gráficos serão gerados para apresentar os resultados dos testes de maneira clara, precisa e eficaz para um melhor diagnóstico do paciente. Com isso, espera-se uma redução no tempo utilizado para a criação dos relatórios e consequentemente, mais tempo para atender outros pacientes.
+<p align="justify">O software oferecerá de forma automatizada e eficiente a correlação entre testes neuropsicológicos por meio da junção de dados em tabelas e, posterior a isso, gráficos serão gerados para apresentar os resultados dos testes de maneira clara, precisa e eficaz para um melhor diagnóstico do paciente. Com isso, espera-se uma redução no tempo utilizado para a criação dos relatórios e consequentemente, mais tempo para atender outros pacientes.
 
 
 #### 4.2. Resumo das Capacidades
@@ -77,7 +78,7 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 4.3. Licenciamento e Instalação
 
-<p>Para a utilização do software, o acesso será restrito por meio de login com o CRP do usuário, garantindo segurança dos dados dos pacientes.
+<p align="justify">Para a utilização do software, o acesso será restrito por meio de login com o CRP do usuário, garantindo segurança dos dados dos pacientes.
 
 
 ### 5. Recursos do produto
@@ -91,11 +92,11 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 ### 6. Restrições
 #### 6.1. Restrições de Escopo
 
-<p>O projeto faz parte de uma disciplina do curso de Engenharia de Software da Universidade de Brasília, possuindo um prazo de quatro meses para ser desenvolvido. Dessa forma, a implementação dos principais requisitos possui um tempo limitado para serem realizados.</p>
+<p align="justify">O projeto faz parte de uma disciplina do curso de Engenharia de Software da Universidade de Brasília, possuindo um prazo de quatro meses para ser desenvolvido. Dessa forma, a implementação dos principais requisitos possui um tempo limitado para serem realizados.</p>
 
 #### 6.2. Restrição de desenvolvimento e implantação
 
-<p>Como o grupo não possui conhecimentos técnicos necessários para o desenvolvimento imediato do projeto, será necessário um estudo sobre as linguagens Python, HTML, CSS e os frameworks  Flask e Angular para o nivelamento da equipe.</p>
+<p align="justify">Como o grupo não possui conhecimentos técnicos necessários para o desenvolvimento imediato do projeto, será necessário um estudo sobre as linguagens Python, HTML, CSS e os frameworks  Flask e Angular para o nivelamento da equipe.</p>
 
 #### 6.3. Restrições de Uso
 
@@ -109,13 +110,13 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 7.1. Requisitos do Sistema
 
-<p>O sistema poderá ser acessado por computador que possua acesso à internet e browsers como Google Chrome, Mozilla Firefox, etc. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
+<p align="justify">O sistema poderá ser acessado por computador que possua acesso à internet e browsers como Google Chrome, Mozilla Firefox, etc. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
 
 
 #### 7.2. Requisitos do Desempenho
 
-<p>O sistema deve gerar correlações e gráficos de testes que devem ser precisos para gerar diagnósticos conclusivos  aos psicólogos e neuropsicólogos.</p>
+<p align="justify">O sistema deve gerar correlações e gráficos de testes que devem ser precisos para gerar diagnósticos conclusivos  aos psicólogos e neuropsicólogos.</p>
 
 #### 7.3.  Requisitos de Privacidade
 
-<p>O sistema deve garantir que o acesso seja feito somente por psicólogos e neuropsicólogos, permitindo o sigilo dos relatórios.</p>
+<p align="justify">O sistema deve garantir que o acesso seja feito somente por psicólogos e neuropsicólogos, permitindo o sigilo dos relatórios.</p>
