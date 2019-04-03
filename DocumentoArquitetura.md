@@ -79,28 +79,36 @@ Descreve cada visão que esse documento tem, como a visão de caso de uso, lógi
 ##### 3.1.1. Angular
 A implementação do front-end da MindsY será o Angular, possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
 
-* Component: Uma parte fundamental na elaboração do software, tendo em vista que o Angular é “orientado a componentes”. Os componentes originam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) possui tudo o que a aplicação contiver. Uma vantagem nessa divisão da aplicação em pequenas partes, é observada na execução de testes, pois fica mais simples efetuar testes para um pequeno agrupamento do que um maior e mais complexo. 
+* Component: 
+<p align="justify"> 
+Uma parte fundamental na elaboração do software, tendo em vista que o Angular é “orientado a componentes”. Os componentes originam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) possui tudo o que a aplicação contiver. Uma vantagem nessa divisão da aplicação em pequenas partes, é observada na execução de testes, pois fica mais simples efetuar testes para um pequeno agrupamento do que um maior e mais complexo.</p>
 
 * Module:
-No Angular, o módulo é um meio para juntar componentes, pipes, que são uma maneira de escrever transformações de valor de exibição que você pode declarar em seu HTML, diretivas, que são marcadores em um elemento DOM (como um atributo) que informam ao Angular para anexar um comportamento especificado a um elemento existente, e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
+<p align="justify">
+No Angular, o módulo é um meio para juntar componentes, pipes, que são uma maneira de escrever transformações de valor de exibição que você pode declarar em seu HTML, diretivas, que são marcadores em um elemento DOM (como um atributo) que informam ao Angular para anexar um comportamento especificado a um elemento existente, e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.</p>
 
 * Services:
-Services são classes que encapsulam alguma funcionalidade e as deixam visíveis para um ou mais componentes por meio de injeção de dependência, ou seja uma dependência de classes, não deveríamos instanciar outra classe manualmente. Essa maneira de estocar as funcionalidades resulta no reuso de código na aplicação.
+<p align="justify">
+Services são classes que encapsulam alguma funcionalidade e as deixam visíveis para um ou mais componentes por meio de injeção de dependência, ou seja uma dependência de classes, não deveríamos instanciar outra classe manualmente. Essa maneira de estocar as funcionalidades resulta no reuso de código na aplicação.</p>
 
 * Template:
-São definidos para originar uma view para que o usuário seja capaz de visualizar dados dos componentes. O template possui HTML e diretivas, que dialogam com o Angular e dizem como renderizar os dados.
+<p align="justify">
+São definidos para originar uma view para que o usuário seja capaz de visualizar dados dos componentes. O template possui HTML e diretivas, que dialogam com o Angular e dizem como renderizar os dados.</p>
 
 * Metadata:
-	Metadata diz ao Angular 2 como processar uma classe, é uma anotação responsável por fazer o mapeamento entre componente e template.
+<p align="justify">	
+Metadata diz ao Angular 2 como processar uma classe, é uma anotação responsável por fazer o mapeamento entre componente e template.</p>
 
 * Data Binding:
+<p align="justify">
 Data Binding é como o Angular 2 faz para manter sincronizado os dados da tela com os dados do componente. Existem três tipos de Data Binding:
 O primeiro é o chamado de interpolação (interpolation), e apenas exibe na tela os dados do atributo contido entre chaves duplas ‘{{ }}’.
 O segundo chamamos de bind por propriedade (property binding), que associa um valor para uma variável visível no escopo do Angular 2.
-O terceiro é chamado de bind de evento (event binding), que é usado para adicionar uma ação a um elemento. No caso acima ao clicar no botão o método ‘listar’ e’ chamado.
+O terceiro é chamado de bind de evento (event binding), que é usado para adicionar uma ação a um elemento. No caso acima ao clicar no botão o método ‘listar’ e’ chamado.</p>
 
 * Routing:
-	Angular Routing é um poderoso sistema de rotas do JavaScript, construído e mantido pela equipe de desenvolvedores Angular, pode ser instalada a partir do pacote @angular/router. Fornece uma biblioteca de routing completa com a possibilidade de ter múltiplas rotas de saída, combinando estratégias e caminhos diferentes, possui fácil acesso aos parâmetros de rota e também, uma rota de segurança para proteger componentes de algum acesso não autorizado.
+<p align="justify">
+Angular Routing é um poderoso sistema de rotas do JavaScript, construído e mantido pela equipe de desenvolvedores Angular, pode ser instalada a partir do pacote @angular/router. Fornece uma biblioteca de routing completa com a possibilidade de ter múltiplas rotas de saída, combinando estratégias e caminhos diferentes, possui fácil acesso aos parâmetros de rota e também, uma rota de segurança para proteger componentes de algum acesso não autorizado.</p>
     
 Para ilustrar melhor a arquitetura do angular temos a seguinte imagem:
 <p align="center">
@@ -109,11 +117,11 @@ Para ilustrar melhor a arquitetura do angular temos a seguinte imagem:
 
 ##### 3.1.2. Flask
 Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas principais:
-* Jinja2: é um template engine escrito em Python que possui a tarefa de renderizar templates. Possui a implementação da maioria das coisas necessárias na construção de templates html e além disso é muito fácil de ser customizado com template filters, macros, por exemplo.
+* Jinja2: <p align="justify">É um template engine escrito em Python que possui a tarefa de renderizar templates. Possui a implementação da maioria das coisas necessárias na construção de templates html e além disso é muito fácil de ser customizado com template filters, macros, por exemplo.</p>
 
-* WerkZeug: biblioteca para desenvolvimento de apps WSGI que é a especificação universal de como a interface deve ser entre um app Python e um web server. Ela possui a implementação básica deste padrão para interceptar requests e lidar com response, controle de cache, cookies, status HTTP, roteamento de urls e também conta com uma poderosa ferramenta de debug.
+* WerkZeug:<p align="justify"> Biblioteca para desenvolvimento de apps WSGI que é a especificação universal de como a interface deve ser entre um app Python e um web server. Ela possui a implementação básica deste padrão para interceptar requests e lidar com response, controle de cache, cookies, status HTTP, roteamento de urls e também conta com uma poderosa ferramenta de debug.</p>
 
-* Good Intentions: Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.
+* Good Intentions:<p align="justify"> Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.</p>
 
 ##### 3.1.3. MySQL
 
