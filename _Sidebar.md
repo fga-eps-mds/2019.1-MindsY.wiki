@@ -15,6 +15,7 @@
 
 * [CONTRIBUTING.md](https://github.com/fga-eps-mds/2019.1-Grupo-2/blob/master/CONTRIBUTING.md)
 * [Gitflow Workflow](Gitflow)
+* [Versionamento Semântico](Versionamento)
 
 ***
 
