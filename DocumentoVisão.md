@@ -47,8 +47,16 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 
 ### 3. Descrição das partes interessadas
+- **Cliente:** Instituições de Psicologia.
+- **Usuários:** Associação de Psicólogos.
+- **Equipe:** é composta por graduandos em Engenharia de Software pela Universidade de Brasília, no Campus Gama, discentes das disciplinas de Engenharia de Produto de Software e Métodos de Desenvolvimento de Software.
 #### 3.1. Perfil do Usuário
+
+<p>Os usuários serão os Psicólogos interessados em automatizar a tarefa de análise de casos gerais e individuais.</p>
+
 #### 3.2. Alternativas e Concorrência
+
+<p>Não foi encontrada concorrência, no mercado, após uma breve procura por parte do cliente.</p>
 
 ### 4. Visão geral do produto
 
