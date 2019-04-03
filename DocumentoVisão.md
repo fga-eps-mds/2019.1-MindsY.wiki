@@ -5,6 +5,7 @@
 |28/03/2019|0.3|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
 |29/03/2019|0.4|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
 |27/03/2019|0.5|Tópicos: 2.1, 2.2|Lude Ribeiro|
+|27/03/2019|0.6|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
 ---
 
 ## Documento de Visão
@@ -53,8 +54,23 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 4.1. Perspectiva do Produto
 
+<p>O software oferecerá de forma automatizada e eficiente a correlação entre testes neuropsicológicos por meio da junção de dados em tabelas e, posterior a isso, gráficos serão gerados para apresentar os resultados dos testes de maneira clara, precisa e eficaz para um melhor diagnóstico do paciente. Com isso, espera-se uma redução no tempo utilizado para a criação dos relatórios e consequentemente, mais tempo para atender outros pacientes.
+
+
 #### 4.2. Resumo das Capacidades
+
+|Benefícios para o cliente|Recursos de Suporte|
+|-------------------------|-------------------|
+|Redução de tempo gasto em relatórios|A automatização de etapas para a criação do formulário permitirá um relatório em um prazo menor que o atual.|
+|Maior disponibilidade para atendimento|Com a utilização do sistema, os neuropsicólogos terão mais tempo para atendimento de novos pacientes.|
+|Acesso restrito ao sistema|O login com CRP permitirá acesso unicamente do neuropsicólogo.|
+|Precisão no diagnóstico|A correlação entre os resultados de diversos testes e a apresentação dos resultados em estatística permitirá maior precisão no diagnóstico.|
+
+
 #### 4.3. Licenciamento e Instalação
+
+<p>Para a utilização do software, o acesso será restrito por meio de login com o CRP do usuário, garantindo segurança dos dados dos pacientes.
+
 
 ### 5. Recursos do produto
 
