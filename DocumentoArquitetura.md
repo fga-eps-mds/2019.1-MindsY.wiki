@@ -49,7 +49,7 @@ Architecture overview. Disponível em: (https://angular.io/guide/architecture). 
 
 #### 1.5. Visão geral
 
-<p>O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.</p>>
+<p>O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.</p>
 
 
 ### 2. Representação da arquitetura 
