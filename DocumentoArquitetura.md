@@ -3,8 +3,8 @@
 |28/03/2019|0.0.1|Criação do documento|Amanda Pires|
 |29/03/2019|0.1.0|Tópicos: 1, 1.1, 1.2 |Nathalia Lorena Cardoso|
 |29/03/2019|0.2.0|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
-|29/03/2019|0.4.0|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
-
+|29/03/2019|0.3.0|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
+|03/04/2019|0.4.0|Correção de indentação e ajuste de pequenos erros|Débora Vilela|
 
 ---
 
@@ -12,27 +12,34 @@
 
 ### 1. Introdução
 
-<p>Este projeto tem como propósito automatizar a realização de testes neuropsicológicos e gerar um diagnóstico mais conclusivo aos pacientes.  Encontra-se neste documento os padrões arquiteturais adotados para demonstrar e especificar o funcionamento da arquitetura para que o sistema MindsY seja desenvolvido.</p>
+<p align="justify">
+Este projeto tem como propósito automatizar a realização de testes neuropsicológicos e gerar um diagnóstico mais conclusivo aos pacientes.  Encontra-se neste documento os padrões arquiteturais adotados para demonstrar e especificar o funcionamento da arquitetura para que o sistema MindsY seja desenvolvido.
+</p>
 
 
 #### 1.1. Finalidade
 
-<p>Este documento fornece uma visão geral arquitetural abrangente do sistema, utilizando diversas visões arquiteturais e diagramas para representar as funcionalidades e processos que compõem o sistema. O objetivo deste documento é capturar e comunicar as decisões arquiteturais significativas que foram tomadas em relação ao projeto.</p>
+<p align="justify">
+Este documento fornece uma visão geral arquitetural abrangente do sistema, utilizando diversas visões arquiteturais e diagramas para representar as funcionalidades e processos que compõem o sistema. O objetivo deste documento é capturar e comunicar as decisões arquiteturais significativas que foram tomadas em relação ao projeto.
+</p>
 
 
 #### 1.2. Escopo
 
-<p>MindsY é um sistema em desenvolvimento que proporcionará a automatização de processos repetitivos para psicólogos e neuropsicólogos. Este documento aborda os padrões arquiteturais escolhidos para o desenvolvimento do projeto, com o objetivo de fornecer um método ágil e conclusivo para o acompanhamento de diagnósticos neuropsicológicos. Será exposto nesse documento toda a lógica de construção do sistema, como também, tecnologias utilizadas, implementação, ambientes de trabalho, frameworks.</p>
+<p align="justify">
+MindsY é um sistema em desenvolvimento que proporcionará a automatização de processos repetitivos para psicólogos e neuropsicólogos. Este documento aborda os padrões arquiteturais escolhidos para o desenvolvimento do projeto, com o objetivo de fornecer um método ágil e conclusivo para o acompanhamento de diagnósticos neuropsicológicos. Será exposto nesse documento toda a lógica de construção do sistema, como também, tecnologias utilizadas, implementação, ambientes de trabalho, frameworks.
+</p>
 
 
 #### 1.3. Definições, acrônimos e abreviações
 
-<p>HTML - Hypertext Markup Language (Linguagem de Marcação de Hipertexto)</p>
-<p>HTTP - Hypertext Transfer Protocol (Protocolo de Transferência de Hipertexto)</p>
-<p>SQL -   Structured Query Language (Linguagem de Consulta Estruturada)</p>
-<p>WSGI - Web Server Gateway Interface (Porta de Entrada do Servidor Web)</p>
-<p>API - Application Programming Interface (Interface de Programação de Aplicações)</p>
-
+|Sigla|Significado|
+|----|------|
+|HTML|Hypertext Markup Language (Linguagem de Marcação de Hipertexto)|
+|HTTP|Hypertext Transfer Protocol (Protocolo de Transferência de Hipertexto)|
+|SQL|Structured Query Language (Linguagem de Consulta Estruturada)|
+|WSGI|Web Server Gateway Interface (Porta de Entrada do Servidor Web)|
+|API|Application Programming Interface (Interface de Programação de Aplicações)|
 
 #### 1.4. Referências
 
@@ -49,25 +56,30 @@ Architecture overview. Disponível em: (https://angular.io/guide/architecture). 
 
 #### 1.5. Visão geral
 
-<p>O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.</p>
+<p align="justify">
+O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.
+</p>
 
 
 ### 2. Representação da arquitetura 
 
 ### 3. Metas e restrições da arquitetura
 
-<p>Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
-<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.</p> 
+<p align="justify">
+Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
+<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
+</p> 
 
 
 #### 3.1. Definição arquitetural das tecnologias utilizadas
-<p>Descreve cada visão que esse documento tem, como a visão de caso de uso, lógica, de dados e de deploy.<p>
+<p align="justify">
+Descreve cada visão que esse documento tem, como a visão de caso de uso, lógica, de dados e de deploy.
+<p>
 
 ##### 3.1.1. Angular
 A implementação do front-end da MindsY será o Angular, possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
 
-* Component:
-Uma parte fundamental na elaboração do software, tendo em vista que o Angular é “orientado a componentes”. Os componentes originam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) possui tudo o que a aplicação contiver. Uma vantagem nessa divisão da aplicação em pequenas partes, é observada na execução de testes, pois fica mais simples efetuar testes para um pequeno agrupamento do que um maior e mais complexo.
+* Component: Uma parte fundamental na elaboração do software, tendo em vista que o Angular é “orientado a componentes”. Os componentes originam uma comunicação entre os serviços e templates de determinada funcionalidade. O Componente Raíz (Root Component) possui tudo o que a aplicação contiver. Uma vantagem nessa divisão da aplicação em pequenas partes, é observada na execução de testes, pois fica mais simples efetuar testes para um pequeno agrupamento do que um maior e mais complexo. 
 
 * Module:
 No Angular, o módulo é um meio para juntar componentes, pipes, que são uma maneira de escrever transformações de valor de exibição que você pode declarar em seu HTML, diretivas, que são marcadores em um elemento DOM (como um atributo) que informam ao Angular para anexar um comportamento especificado a um elemento existente, e serviços que são relacionados de tal forma que podem ser combinados para criar uma aplicação.
@@ -95,7 +107,7 @@ Para ilustrar melhor a arquitetura do angular temos a seguinte imagem:
   <img width="460" height="300" src="./images/andular_architecture.png">
 </p>
 
-##### 3.2.1. Flask
+##### 3.1.2. Flask
 Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas principais:
 * Jinja2: é um template engine escrito em Python que possui a tarefa de renderizar templates. Possui a implementação da maioria das coisas necessárias na construção de templates html e além disso é muito fácil de ser customizado com template filters, macros, por exemplo.
 
@@ -103,24 +115,31 @@ Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas princip
 
 * Good Intentions: Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.
 
-##### 3.2.2. MySQL
+##### 3.1.3. MySQL
 
-<p>É um dos bancos de dados mais utilizados do mundo em aplicações web, uma vez que é fácil de usar, possui alta confiabilidade e com alto desempenho. O MySQL Workbench é uma das ferramentas visuais utilizadas para manipulação de dados SQL. Com ela, os desenvolvedores possuem maior facilidade para visualização, modelagem, desenvolvimento e administração de dados, tornando possível também a conversão de dados para mais de um tipo de plataforma, como Windows, Linux e outros.</p>
-<p>No projeto em questão, o MySQL será utilizado para a criação do banco de dados da MindsY, onde os dados dos pacientes e dos testes ficarão armazenados de forma a serem melhor administrados pelo cliente. Além disso, permitirá o uso do software na plataforma escolhida pelo cliente, sem que haja perda de informações.</p>
+<p align="justify">
+É um dos bancos de dados mais utilizados do mundo em aplicações web, uma vez que é fácil de usar, possui alta confiabilidade e com alto desempenho. O MySQL Workbench é uma das ferramentas visuais utilizadas para manipulação de dados SQL. Com ela, os desenvolvedores possuem maior facilidade para visualização, modelagem, desenvolvimento e administração de dados, tornando possível também a conversão de dados para mais de um tipo de plataforma, como Windows, Linux e outros.</p>
+<p>No projeto em questão, o MySQL será utilizado para a criação do banco de dados da MindsY, onde os dados dos pacientes e dos testes ficarão armazenados de forma a serem melhor administrados pelo cliente. Além disso, permitirá o uso do software na plataforma escolhida pelo cliente, sem que haja perda de informações.
+</p>
 
 
 #### 3.3. Arquitetura de Microservice
-<p>A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamentes, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, por exemplo.</p>
+<p align="justify">A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamentes, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, por exemplo.
+</p>
 
 Veja mais em: [Microservice](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/Microservice)
 
 ### 4. Visão de caso de uso
 
 #### 4.1. Atores
-<p>Os atores do projeto em geral são: paciente e psicólogo. O psicólogo irá conduzir toda a operação do software. O usuário interage com todas as interfaces disponíveis para iniciar e monitorar todas as operações do aplicativo.</p>
+<p align="justify">
+Os atores do projeto em geral são: paciente e psicólogo. O psicólogo irá conduzir toda a operação do software. O usuário interage com todas as interfaces disponíveis para iniciar e monitorar todas as operações do aplicativo.
+</p>
 
 #### 4.2. Realização de caso de uso
-<p>Uma ideia inicial que representa o interação dos  atores com o projeto está representado a seguir na figura 1.1.</p>
+<p align="justify">
+Uma ideia inicial que representa o interação dos  atores com o projeto está representado a seguir na figura 1.1.
+</p>
 
 <p align="center">
   <img width="460" height="300" src="./images/caso-de-uso.jpg">
