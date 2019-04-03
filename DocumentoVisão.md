@@ -26,7 +26,7 @@
 
 #### 1.3. Definições, acrônimos e abreviações
 
-|Sigla|Definição|
+|Sigla|Significado|
 |----|------|
 |MDS |Método de Desenvolvimento de Software|
 |EPS | Engenharia de Produto de Software|
