@@ -7,6 +7,7 @@
 |27/03/2019|0.4.0|Tópicos: 2.1, 2.2|Lude Ribeiro|
 |27/03/2019|0.5.0|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
 |03/04/2019|0.6.0|Correção de indentação|Débora Vilela|
+|27/03/2019|0.7.0|Tópicos: 3, 3.1, 3.2|Pedro Miranda|
 ---
 
 ## Documento de Visão
