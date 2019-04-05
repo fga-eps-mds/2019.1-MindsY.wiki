@@ -17,19 +17,6 @@
 * [Gitflow Workflow](Gitflow)
 * [Versionamento Semântico](Versionamento)
 
-***
-
-* Sprint 0
-  - [Planejamento da Sprint](Planejamento_0)
-  - [Review da Sprint](Review_0)
-  - [Retrospectiva da Sprint](Retrospectiva_0)
-
-* Sprint 1
-  - [Planejamento da Sprint](Planejamento_1)
-  - [Review da Sprint](Review_1)
-  - [Retrospectiva da Sprint](Retrospectiva_1)
-
-***
 
 ### MDS
 
@@ -43,12 +30,22 @@
 * [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
 * [Arquitetura de Microsserviços](Microservice)
 * [Plano de Comunicação](PlanoDeComunicacao)
+* [RoadMap DevOps](RoadmapDevOps)
 
 
 ***
 
-### Atas de Reunião
+### Sprints
 
-* 
+* Sprint 0
+  - [Planejamento da Sprint](Planejamento_0)
+  - [Review da Sprint](Review_0)
+  - [Retrospectiva da Sprint](Retrospectiva_0)
+
+* Sprint 1
+  - [Planejamento da Sprint](Planejamento_1)
+  - [Review da Sprint](Review_1)
+  - [Retrospectiva da Sprint](Retrospectiva_1)
+
 
 ***
