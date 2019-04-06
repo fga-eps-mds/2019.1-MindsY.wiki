@@ -2,8 +2,8 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|31/03/2019|0.1|Criação do documento|Matheus Filipe|
-|02/04/2019|0.2|Adição de links do sumário|Matheus Filipe|
+|31/03/2019|1.0.0|Criação do documento|Matheus Filipe|
+|02/04/2019|1.1.0|Adição de links do sumário|Matheus Filipe|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#1-introdu%C3%A7%C3%A3o)
