@@ -5,6 +5,7 @@
 |29/03/2019|0.2.0|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
 |29/03/2019|0.3.0|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
 |03/04/2019|0.4.0|Correção de indentação e ajuste de pequenos erros|Débora Vilela|
+|05/04/2019|0.5.0|Criação da visão lógica de deploy|Amanda Pires e Filipe Dias|
 
 ---
 
@@ -52,6 +53,8 @@ MySQL Workbench. MySQL. Disponível em: (https://www.mysql.com/products/workbenc
 Rocha, B. C. What the Flask? Pt-1 Introdução ao desenvolvimento web com Python. PythonClub. Disponível em: (https://goo.gl/SfqDYX). Acesso em: 28 de março de 2018.
 
 Architecture overview. Disponível em: (https://angular.io/guide/architecture). Acesso em: 29 de março de 2018.
+
+Google Cloud Platform. Disponível em: (https://cloud.google.com/). Acesso em: 05 de abril de 2019.
 
 
 #### 1.5. Visão geral
@@ -160,3 +163,15 @@ Uma ideia inicial que representa o interação dos  atores com o projeto está r
 ### 6. Visão de dados
 
 ### 7. Visão de deploy
+
+O deploy das imagens docker dos microsserviços será feito na Google Cloud Platform por meio do Travis CI.
+
+<p align="center">
+  <img src="./images/ci-cloud.png">
+</p>
+
+O travis criará a imagem docker e enviará ao **Container Registry** da Google Cloud. O **Kubernetes Engine** será responsável por fazer a implantação dos aplicativos e gerenciar os **pods**. 
+
+<p align="center">
+  <img src="./images/deploy-viewer.png">
+</p>
