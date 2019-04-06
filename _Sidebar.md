@@ -33,6 +33,7 @@
 * [Plano de Comunicação](PlanoDeComunicacao)
 * [RoadMap DevOps](RoadmapDevOps)
 * [RoadMap Scrum Master](RoadmapScrumMaster)
+* [RoadMap Product Owner](RoadmapProductOwner)
 
 
 ***
