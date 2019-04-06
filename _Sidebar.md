@@ -35,7 +35,7 @@
 * [RoadMap DevOps](RoadmapDevOps)
 * [RoadMap Scrum Master](RoadmapScrumMaster)
 * [RoadMap Product Owner](RoadmapProductOwner)
-
+* [RoadMap Arquiteta](RoadmapArquiteta)
 
 ***
 
