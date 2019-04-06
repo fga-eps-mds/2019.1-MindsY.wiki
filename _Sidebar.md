@@ -27,6 +27,11 @@
   - [Planejamento da Sprint](Planejamento_1)
   - [Review da Sprint](Review_1)
   - [Retrospectiva da Sprint](Retrospectiva_1)
+  
+* Sprint 2
+  - [Planejamento da Sprint](Planejamento_2)
+  - [Review da Sprint](Review_2)
+  - [Retrospectiva da Sprint](Retrospectiva_2)  
 
 ***
 
