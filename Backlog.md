@@ -21,3 +21,6 @@
 |US13|Gerar sugestões de diagnósticos para o usuário|
 |US14|Interface gráfica com layout de cores adequado ao tema psicologia|
 |US15|Mostrar tabela com dados brutos, percentil e classificação do paciente de cada teste realizado|
+|US16|Criar página home|
+|US17|Criar sidebar|
+|US18|Criar navbar|
