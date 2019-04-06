@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |06/04/2019|1.0.0|Criação do documento|Matheus Filipe|
+|06/04/2019|1.0.1|Correção das IDs do backlog|Matheus Filipe|
 
 ## Backlog (GitHub Issues)
 
