@@ -34,8 +34,7 @@ Mais pontos que nosso velocity e apenas uma issue não fechada, com pouca pendê
 
 ## Quadro de conhecimento
 
-Quadro inicial de conhecimento, buscaremos melhorar a cada sprint o conhecimento de cada membro.
-Primeiras ações serão iniciar os treinamentos.
+Estamos subindo nosso conhecimento, é notório o emepnho dos membros nessa reta inicial para desenvolver suas habilidades nas tecnologias necessárias para o desenvolvimento do projeto.
 
 Somas das médias.
 |MDS|EPS|
