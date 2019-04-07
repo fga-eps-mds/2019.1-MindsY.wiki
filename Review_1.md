@@ -43,9 +43,10 @@ alocar de tarefas para os membros da equipe.
 
 Na análise obtivemos uma média de conhecimento superior a da sprint 0 
 
-|Média|MDS|EPS|
-|---|---|---|
-|---|17.6|22.6|
+Soma das médias
+|MDS|EPS|
+|---|---|
+|17.6|22.6|
 
 [![](./images/conhecimento1.jpg)](./image/conhecimento1.jpg)
 

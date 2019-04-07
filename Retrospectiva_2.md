@@ -1,21 +1,31 @@
 ## Quais os pontos positivos?
 
-* Nivelamento de conhecimento
-* Treinamentos realizados
-* Conhecendo membros
+* Comunicação
+* Tempo de trabalho
+* Dedicação
+* Estudo das tecnologias
+* Redução das falta em dailys
+* Comprometimento
+* Protótipo bom
 
 ## Quais os pontos negativos?
  
-* Equipe ainda não se conhecia
+* Falta de atenção nas planilhas.
+* Atraso do protótipo(incompleto).
+* Tempo corrido.
+* Conhecimento insuficiente.
+* Utilização do zenhub.
   
 
 ## O que pode ser melhorado?
 
-* Ter mais contatos entre os membros
+* Preenchimento das planilhas, 
+* Acompanhemnto das issues.
+* Definição de tarefas das issues.
 
 
 ## Ações a ser tomadas para a próxima sprint:
 
-* Dar início ao desenvolvimento dos documentos.
-* Realizar treinamentos de flask.
-* Realizar treinamentos de angular.
+* Melhorar o planejamento.
+* Comprometimento com as datas.
+* Começar a parte de codificação.

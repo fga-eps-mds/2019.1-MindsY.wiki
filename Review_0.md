@@ -35,9 +35,10 @@ Foram fechado 25 de 51 pontos na Sprint 0.
 Quadro inicial de conhecimento, buscaremos melhorar a cada sprint o conhecimento de cada membro.
 Primeiras ações serão iniciar os treinamentos.
 
-|Média|MDS|EPS|
-|---|---|---|
-|---|17.4|22.6|
+Somas das médias.
+|MDS|EPS|
+|---|---|
+|17.4|22.6|
 
 [![](./images/conhecimento0.jpg)](./image/conhecimento0.jpg)
 
