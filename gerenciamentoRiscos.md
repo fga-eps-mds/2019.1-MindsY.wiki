@@ -3,19 +3,7 @@ Data|Versão|Descrição|Autor
 09/04/2019|0.1|Criação do documento|[João Carlos](https://github.com/joao4018)
 09/04/2019|1.0|Adição Gerenciamento de riscos|[João Carlos](https://github.com/joao4018)
 
-# Sumário
-<a name="sumario"></a><a name="1."></a>
-1. [Sumário](#sumario)
-2. [Introdução](#intro)
-3. [Metodologia](#metodologia)
-4. [Papéis e responsabilidades](#papeis)
-5. [Categoria de riscos (EAR)](#categoria-riscos)
-6. [Definições de probabilidade dos riscos](#definicoes-riscos)
-7. [Matriz de probabilidade e impacto](#matriz)
-8. [Relatórios e acompanhamento](#relatorios-acompanhamento)
-9. [Referências bibliográficas](#referencias)
 
-<a name="intro"></a><a name="2."></a>
 # Introdução
 
 Este documento é um plano de gerenciamento de riscos, estruturado de acordo com o PMBOK 6ª Edição, que faz parte do gerenciamento do projeto.
@@ -25,7 +13,6 @@ gerenciamento dos riscos do projeto tem por objetivo aumentar a probabilidade e/
 diminuir a probabilidade e/ou o impacto dos riscos negativos, a fim de otimizar as chances de sucesso do projeto.
 Neste documento, estará descrito como as atividades do gerenciamento dos riscos serão planejadas, estruturadas e executadas.
 
-<a name="metodologia"></a><a name="3."></a>
 # Metodologia
 
 A metodologia que será utilizada para o gerenciamento de riscos do projeto é inspirada na base teórica proposta pelo PMBoK 6ª Edição. 
@@ -82,7 +69,6 @@ do projeto.
 + **Frequência de monitoramento:** Tendo em vista que o controle de riscos deve ser feito de forma contínua e ativa pelos membros responsáveis, a tarefa de controle de riscos será feita durante as reuniões pelos membros de EPS.
 Caso algum dos riscos identificados ocorra de forma inesperada, o controle de riscos será iniciado assim que possível para avaliar a situação.
 
-<a name="categoria-riscos"></a><a name="5."></a>
 # Categoria de riscos (EAR)
 
 Nesta seção, é possível agrupar possíveis causas dos riscos dos projetos utilizando uma estrutura analítica dos riscos (EAR). Essas possíveis causas podem ser separadas em categorias na EAR.
@@ -136,7 +122,6 @@ Identificador|Categoria|Descrição
 
 
 
-<a name="definicoes-riscos"></a><a name="6."></a>
 # Definições de probabilidade dos riscos
 
 Devido a variedade dos riscos, eles devem ser categorizados de acordo com a sua probabilidade e impacto no projeto. Assim, é mais fácil gerenciá-los e planejar ações para caso ocorram.
@@ -173,9 +158,8 @@ Probabilidade|< 10%|10% até < 30%|30% até < 50%|50% até < 70%|> 70%
 Peso|1|2|3|5|8
 
 > Importante notar que para a classificação dos pesos, foi utilizado a sequência de Fibonacci para melhor separar as categorias futuramente.
-> Outro ponto a levar em consideração, a definição das porcentagens de impacto e probabilidade foram definidas pela equipe de GPP, após discussão.
+> Outro ponto a levar em consideração, a definição das porcentagens de impacto e probabilidade foram definidas pela equipe de EPS, após discussão.
 
-<a name="matriz"></a><a name="7."></a>
 # Matriz de probabilidade e impacto
 
 De acordo com a seção que contém as tabelas de classificação de probabilidade e impacto, é possível montar uma matriz de probabilidade vs. impacto. Assim, os riscos são priorizados de acordo com as suas consequências no projeto.
@@ -211,7 +195,6 @@ Descrito na metodologia, foram escolhidas algumas técnicas e ferramentas de con
 * Medição de desempenho técnico: Caso existam dados suficientes de desempenho técnico, que são dependentes da etapa do projeto e do grupo de Medição e Análise responsável, durante as reuniões, essa técnica será utilizada juntamente com a Reavaliação de riscos.
 * Reuniões: Durante o ciclo de vida do projeto, reuniões irão ser programadas de forma periódica para verificar como está o andamento do projeto. Dessa forma, é mais fácil fazer o gerenciamento de riscos, já que será feito com uma boa frequência.
 
-<a name="referencias"></a><a name="9."></a>
 # Referências bibliográficas
 
 * [2017.2-AjudaConselheiro-Backend Plano de Gerenciamento de Riscos](https://github.com/fga-eps-mds/2017.2-AjudaConselheiro-Backend/wiki/Plano-de-Gerenciamento-de-Riscos)
