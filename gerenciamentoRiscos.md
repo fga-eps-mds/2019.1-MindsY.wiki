@@ -82,22 +82,6 @@ do projeto.
 + **Frequência de monitoramento:** Tendo em vista que o controle de riscos deve ser feito de forma contínua e ativa pelos membros responsáveis, a tarefa de controle de riscos será feita durante as reuniões pelos membros de EPS.
 Caso algum dos riscos identificados ocorra de forma inesperada, o controle de riscos será iniciado assim que possível para avaliar a situação.
 
-
-<a name="papeis"></a><a name="4."></a>
-# Papéis e responsabilidades
-
-É de extrema importância que todos os membros dos grupos de EPS e MDS sejam ativos no processo de gerenciamento de riscos. Porém, definir o grupo de EPS para essa tarefa parece ser mais adequado, devido à experiência dos membros do grupo em projetos anteriores e para evitar trabalho desnecessário para o grupo de MDS.
-
-Atividade|Responsável
-----------|:-----------:
-Planejamento do gerenciamento dos riscos|João Carlos
-Identificar os riscos|João Carlos
-Análise qualitativa dos riscos|João Carlos 
-Análise quantitativa dos riscos|João Carlos
-Planejamento de respostas aos riscos|João Carlos
-Controle/Monitoramento de riscos|Todos os membros de EPS
-
-
 <a name="categoria-riscos"></a><a name="5."></a>
 # Categoria de riscos (EAR)
 
