@@ -30,6 +30,7 @@
 ### EPS
 * [Termo de Abertura do Projeto](TermoDeAberturaDeProjeto)
 * [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
+* [Gerenciamento de Riscos](gerenciamentoRiscos)
 * [Arquitetura de Microsserviços](Microservice)
 * [Plano de Comunicação](PlanoDeComunicacao)
 * [RoadMap DevOps](RoadmapDevOps)
