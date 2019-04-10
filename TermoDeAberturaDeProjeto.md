@@ -4,6 +4,8 @@
 |----|------|---------|-----|
 |31/03/2019|1.0.0|Criação do documento|Matheus Filipe|
 |02/04/2019|1.1.0|Adição de links do sumário|Matheus Filipe|
+|10/04/2019|1.1.1|Corrigindo tabela de custos|Matheus Filipe|
+|10/04/2019|1.1.2|Corrigindo tabela de custos|Matheus Filipe|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#1-introdu%C3%A7%C3%A3o)
@@ -110,9 +112,9 @@ Observações:
 |Recurso|Valor|
 |-------|-----|
 |Custo de pessoal|R$ 38.057,00 / mês|
-|Custo de Aquisição|R$ 43.645,80 / mês|
+|Custo de Aquisição|R$ 41.707,20 / mês + 33.219,30 (notebooks)|
 |Ferramentas|R$ 0,00 / mês|
-|Total*|R$ 326.808,00|
+|Total*|R$ 352.276,10|
 
 Observações:  
 
