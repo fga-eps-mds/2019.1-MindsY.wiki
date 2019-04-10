@@ -83,8 +83,8 @@ O custo do equipamento do time foi calculado por uma pesquisa dos preços dos mo
 
 |Equipamento/Serviço|Quantidade|Motivo|Valor|Valor Total|
 |-------------------|----------|------|-----|-----------|
-|Notebook|9|Desenvolvimento / Gerência|R$ 4.125,36 (média)|R$ 37.128,30|
-|Transporte|4 passagens / 6 carros|Locomoção da equipe para o local de trabalho|R$ 3.989,52 (gasolina) R$ 350,00 (passagens)*|R$ 4.339,52 / mês|
+|Notebook|9|Desenvolvimento / Gerência|R$ 3.691,03 (média)|R$ 33.219,30|
+|Transporte|4 passagens / 6 carros|Locomoção da equipe para o local de trabalho|R$ 2.959,80 (gasolina) R$ 627,00 (passagens)*|R$ 3.586,80 / mês|
 |Espaço para trabalho - Coworking|5 dias por semana|Local para desenvolvimento|R$ 190,00 / semana|R$ 6.840,00 / mês**|
 
 Observações:  
@@ -110,9 +110,9 @@ Observações:
 |Recurso|Valor|
 |-------|-----|
 |Custo de pessoal|R$ 38.057,00 / mês|
-|Custo de Aquisição|R$ 48.301,82 / mês|
+|Custo de Aquisição|R$ 43.645,80 / mês|
 |Ferramentas|R$ 0,00 / mês|
-|Total*|R$ 234.074,38|
+|Total*|R$ 326.808,00|
 
 Observações:  
 
