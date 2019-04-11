@@ -7,6 +7,7 @@
 |03/04/2019|0.4.0|Correção de indentação e ajuste de pequenos erros|Débora Vilela|
 |05/04/2019|0.5.0|Criação da visão lógica de deploy|Amanda Pires e Filipe Dias|
 |06/04/2019|0.6.0|Criação da visão dos dados|Amanda Pires|
+|11/04/2019|0.6.1|Correção/Revisão|João Carlos|
 
 ---
 
@@ -163,7 +164,7 @@ Uma ideia inicial que representa o interação dos  atores com o projeto está r
 
 ### 6. Visão de dados
 
-Modelagem Entidade-Relacionamento (MER):
+Diagrama Lógico (DL):
 
 <p align="center">
   <img src="./images/logico.png">
