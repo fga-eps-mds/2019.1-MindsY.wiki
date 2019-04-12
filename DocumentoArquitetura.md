@@ -5,7 +5,7 @@
 |29/03/2019|0.2.0|Tópicos: 3, 3.1, 3.1.1, 3.2.1, 3.3, 4, 4.1, 4.2 |Daniel de Sousa|
 |29/03/2019|0.3.0|Tópicos: 1.3, 1.4, 1.5, 3, 3.2.2|Débora Vilela|
 |03/04/2019|0.4.0|Correção de indentação e ajuste de pequenos erros|Débora Vilela|
-|05/04/2019|0.5.0|Criação da visão lógica de deploy|Amanda Pires e Filipe Dias|
+|05/04/2019|0.5.0|Criação da visão de deploy|Amanda Pires e Filipe Dias|
 |06/04/2019|0.6.0|Criação da visão dos dados|Amanda Pires|
 |11/04/2019|0.6.1|Correção/Revisão|João Carlos|
 
