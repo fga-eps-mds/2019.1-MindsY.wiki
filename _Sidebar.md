@@ -19,6 +19,12 @@
 
 ***
 
+### Instruções
+
+* [Tutorial Git](./TreinamentoGit)
+* [Tecnologias Utilizadas](./Tecnologias)
+***
+
 ### MDS
 
 * [Documento de Visão](DocumentoVisão)
