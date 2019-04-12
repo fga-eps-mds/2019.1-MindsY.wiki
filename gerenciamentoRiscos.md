@@ -1,7 +1,9 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-09/04/2019|0.1|Criação do documento|[João Carlos](https://github.com/joao4018)
-09/04/2019|1.0|Adição Gerenciamento de riscos|[João Carlos](https://github.com/joao4018)
+09/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+09/04/2019|1.1.0|Adição Gerenciamento de riscos|[João Carlos](https://github.com/joao4018)
+09/04/2019|1.2.0|Adição de ferramentas|[João Carlos](https://github.com/joao4018)
+
 
 
 # Introdução
@@ -191,10 +193,10 @@ RNX.Y ou RPX.Y|Monitorando; Breve; Ocorrido|Descrição do atual estado do monit
 
 ### Formas/Técnicas de acompanhamento
 Descrito na metodologia, foram escolhidas algumas técnicas e ferramentas de controle dos riscos.São elas:
-* Reavaliação de riscos: As reavaliações de riscos serão feitas juntamente com as reuniões programadas. Nessas, serão verificados o status dos riscos atuais e identificação de novos riscos caso sejam necessário.
 * Medição de desempenho técnico: Caso existam dados suficientes de desempenho técnico, que são dependentes da etapa do projeto e do grupo de Medição e Análise responsável, durante as reuniões, essa técnica será utilizada juntamente com a Reavaliação de riscos.
 * Reuniões Semanais: Durante o ciclo de vida do projeto, reuniões irão ser programadas para verificar como está o andamento do projeto.
 * Reuniões Diárias: de segunda á sexta estamos acompanhando o desenvolvimento do projeto afim de identificar dificuldades que irão gerar riscos e trabalhar em cima dos fatos de maneira imediata. Dessa forma, é mais fácil fazer o gerenciamento de riscos, já que será feito com uma boa frequência.
+* Reavaliação de riscos: As reavaliações de riscos serão feitas juntamente com as reuniões programadas. Nessas, serão verificados o status dos riscos atuais e identificação de novos riscos caso sejam necessário.
 
 # Referências bibliográficas
 
