@@ -6,7 +6,7 @@
 
 ### Release 1 - 30/04
 
-#### Definição das tecnologias a serem utilizadas no projeto 
+#### Definição das [tecnologias](./Tecnologias) a serem utilizadas no projeto 
 * Flask para back-end.
 * Angular 7 para front-end.
 * Mysql para banco de dados relacional.
