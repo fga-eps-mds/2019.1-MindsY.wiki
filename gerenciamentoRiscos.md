@@ -193,7 +193,8 @@ RNX.Y ou RPX.Y|Monitorando; Breve; Ocorrido|Descrição do atual estado do monit
 Descrito na metodologia, foram escolhidas algumas técnicas e ferramentas de controle dos riscos.São elas:
 * Reavaliação de riscos: As reavaliações de riscos serão feitas juntamente com as reuniões programadas. Nessas, serão verificados o status dos riscos atuais e identificação de novos riscos caso sejam necessário.
 * Medição de desempenho técnico: Caso existam dados suficientes de desempenho técnico, que são dependentes da etapa do projeto e do grupo de Medição e Análise responsável, durante as reuniões, essa técnica será utilizada juntamente com a Reavaliação de riscos.
-* Reuniões: Durante o ciclo de vida do projeto, reuniões irão ser programadas de forma periódica para verificar como está o andamento do projeto. Dessa forma, é mais fácil fazer o gerenciamento de riscos, já que será feito com uma boa frequência.
+* Reuniões Semanais: Durante o ciclo de vida do projeto, reuniões irão ser programadas para verificar como está o andamento do projeto.
+* Reuniões Diárias: de segunda á sexta estamos acompanhando o desenvolvimento do projeto afim de identificar dificuldades que irão gerar riscos e trabalhar em cima dos fatos de maneira imediata. Dessa forma, é mais fácil fazer o gerenciamento de riscos, já que será feito com uma boa frequência.
 
 # Referências bibliográficas
 
