@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 09/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 09/04/2019|1.1.0|Adição Gerenciamento de riscos|[João Carlos](https://github.com/joao4018)
-09/04/2019|1.2.0|Adição de ferramentas|[João Carlos](https://github.com/joao4018)
+12/04/2019|1.2.0|Adição de ferramentas|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -160,7 +160,7 @@ Probabilidade|< 10%|10% até < 30%|30% até < 50%|50% até < 70%|> 70%
 Peso|1|2|3|5|8
 
 > Importante notar que para a classificação dos pesos, foi utilizado a sequência de Fibonacci para melhor separar as categorias futuramente.
-> Outro ponto a levar em consideração, a definição das porcentagens de impacto e probabilidade foram definidas pela equipe de EPS, após discussão.
+
 
 # Matriz de probabilidade e impacto
 
