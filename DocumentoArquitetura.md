@@ -9,6 +9,7 @@
 |06/04/2019|0.6.0|Criação da visão dos dados|Amanda Pires|
 |11/04/2019|0.6.1|Correção/Revisão|João Carlos|
 |13/04/2019|0.7.0|Adiconando versão 2 do MER|Amanda Pires|
+|13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
 ---
 
 ## Documento de Arquitetura
@@ -159,6 +160,12 @@ Uma ideia inicial que representa o interação dos  atores com o projeto está r
 </p>
 
 ### 5. Visão lógica
+
+A visão lógica engloba todos os componentes presentes no sistema assim como suas comunicações.
+
+<p align="center">
+  <img src="./images/desenho-microservices.png">
+</p>
 
 #### 5.1. Definições de interface
 
