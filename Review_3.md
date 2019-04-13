@@ -1,0 +1,67 @@
+## Resumo
+***
+|Issue|Membros|Pontos|Status|
+|---|---|---|---|
+|#5|Matheus Filipe|13||
+|#26|EPS|8||
+|#27|Matheus, João Carlos|13||
+|#28|MDS|13||
+|#29|MDS, EPS|1||
+|#30|Matheus Filipe|1||
+|#31|Amanda|13||
+|#32|Amanda, Filipe|8||
+|#33|Amanda|3||
+|#35|João Carlos|2||
+
+## Análise do Scrum Master
+
+O trabalho de gerenciamento e planejamento foi de grande relevância para obtermos tanto êxito nessa sprint MDS ficou responsável por desenvolver o protótipo de baixa e de alta fidelidade, foram trabalhos bem feitos faltou pouco para conseguirem entregar, não foi possível aceitar e mover as telas faltantes para tasks pelo motivo de ter sobrado metade do protótipo de alta fidelidade.
+
+
+## Burndown
+
+Para um primeiro burndown onde os papéis ainda estavam sendo definidos a distribuição de issue e de pontos 
+foi boa para começarmos.
+
+[![](./images/burndownSprint2.jpg)](./image/burndownSprint2.jpg)
+
+## Velocity 
+
+Foram fechado 62 de 75 pontos na Sprint 2.
+Mais pontos que nosso velocity e apenas uma issue não fechada, com pouca pendência.
+
+[![](./images/velocitySprint2.jpg)](./image/velocitySprint2.jpg)
+
+## Quadro de conhecimento
+
+Estamos subindo nosso conhecimento, é notório o emepnho dos membros nessa reta inicial para desenvolver suas habilidades nas tecnologias necessárias para o desenvolvimento do projeto.
+
+Somas das médias.
+|MDS|EPS|
+|---|---|
+|21|24.2|
+
+[![](./images/conhecimento2.jpg)](./image/conhecimento2.jpg)
+
+## Gerenciamento de riscos
+
+* Requisitos definidos pela Juliana(Alteração do escopo) | Insiginficante - média = (3,Verde)
+* Abandodo de membro do equipe | Grande - Baixo = (16, Amarelo)
+* Tempo | Grande - Provável = (24, Vermelho)
+* Faltas em dailys | Baixa - Alta (10, Amarelo)
+* Faltas em reunião | Grande - Baixa = (16, Amarelo)
+* Atraso de entrega | Alto - Baixa  = (10, Amarelo)
+
+Total = 79 Pontos de Risco
+
+Apesar de termos mítigado o risco em alguns aspectos,
+devemos gerenciá-los para reduzir para a próxima sprint.
+
+## Análise e medidas tomadas
+
+* Saimos de uma pontuação alta em relação ao tempo, todos estavam achando que o tempo não era suficiente pra realizar as tarefas, criamos uma planilha para monitorar a questão do tempo, estabelecemos uma meta para trabalharmos 72 horas a união do esforço de cada membro, seriam básicamente 8 horas para cada membro, além das 72 horas fizemos um bônus de 31:05 hrs.
+* Nessa Sprint o risco de tempo ainda é vermelho devido as queixas de tempo corrido, próxima atitude que tomamos foi reduzir a pontuação de entrega nessa sprint.
+* A questão de abandono de membro da equipe reduziu, estamos nos conhecendo e o empenho é nítido.
+
+
+[![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)

@@ -1,0 +1,37 @@
+## Quais os pontos positivos?
+* Tutorial para ajudar os membros de MDS
+* Ajuda entre os membros
+* Ajuda do Daniel e Pedro no desenvolvimento.
+* Comprometimento
+* Eterna busca do conhecimento
+* Evolução em aprendizado, produto e comunicação.
+* Pareamento.
+* Disseminação de conhecimento.
+* Mais participação na daily.
+
+## Quais os pontos negativos?
+* Dificiuldade na configuração do ambiente.
+* Entregas com pendência(task).
+* Redução das horas trabalhadas.
+* Semana com pouco tempo
+* Semana de provas.
+* Membros desesperados com a introdução dos códigos.
+* 2 membros doentes.
+* Falta de conhecimento.
+* Atrasdo para começar a desenvolver as issues. 
+  
+
+## O que pode ser melhorado?
+* Estudo.
+* Comprometimento com entrega de 100% nas issues.
+* Atualizar o banco.
+* Trabalhar com nomes significativos nos códigos.
+* Organização para parear entre os pareamentos.
+
+## Ações a ser tomadas para a próxima sprint:
+* Estudar mais.
+* Começar desenvolver mais cedo.
+* preencher as tabelas de métricas diariamente.
+* Utilizar o docker.
+* Arrumar o docker.
+* Comprometimento do devops nas reuniões.
