@@ -37,6 +37,7 @@
 * [Termo de Abertura do Projeto](TermoDeAberturaDeProjeto)
 * [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
 * [Gerenciamento de Riscos](gerenciamentoRiscos)
+  - [Registro dos Riscos](registroRiscos)
 * [Arquitetura de Microsserviços](Microservice)
 * [Plano de Comunicação](PlanoDeComunicacao)
 * [RoadMap DevOps](RoadmapDevOps)
@@ -61,6 +62,11 @@
 
 * Sprint 2
   - [Planejamento da Sprint](Planejamento_2)
+  - [Review da Sprint](Review_2)
+  - [Retrospectiva da Sprint](Retrospectiva_2)  
+
+* Sprint 3
+  - [Planejamento da Sprint](Planejamento_3)
   - [Review da Sprint](Review_2)
   - [Retrospectiva da Sprint](Retrospectiva_2)  
 
