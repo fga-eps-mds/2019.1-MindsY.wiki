@@ -8,7 +8,7 @@
 |05/04/2019|0.5.0|Criação da visão de deploy|Amanda Pires e Filipe Dias|
 |06/04/2019|0.6.0|Criação da visão dos dados|Amanda Pires|
 |11/04/2019|0.6.1|Correção/Revisão|João Carlos|
-
+|13/04/2019|0.7.0|Adiconando versão 2 do MER|Amanda Pires|
 ---
 
 ## Documento de Arquitetura
@@ -166,8 +166,10 @@ Uma ideia inicial que representa o interação dos  atores com o projeto está r
 
 Diagrama Lógico (DL):
 
+[MER-V1](./images/logico.png)
+
 <p align="center">
-  <img src="./images/logico.png">
+  <img src="./images/logico-v2.png">
 </p>
 
 ### 7. Visão de deploy
