@@ -29,3 +29,5 @@
 |GI18|Criar navbar|
 |GI19|Manter usuário|
 |GI20|Manter Psicólogo|
+|GI21|Manter perfil|
+
