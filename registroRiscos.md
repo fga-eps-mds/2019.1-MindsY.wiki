@@ -2,9 +2,11 @@
 |----|------|---------|-----|
 |12/04/2019|1.0.0|Documento inicial|João Carlos|
 |12/04/2019|1.1.0|Adicionando Descrição|João Carlos|
+|13/04/2019|1.2.0|Correções e Adição do impacto|João Carlos|
 
-ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
-:----------|:----------:|:----------:|:----------:|:----------:|:----------:
+
+ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada|Impacto|Cor/Pontos|
+:----------|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:
 RN1.1|Contato com cliente|Respostas rápidas para desenvolmineto de estratégias|Externo|Elaboração - Desenvolvimento|
 RN1.2|Abandono de membros da equipe|Membro da equipe desistir da disciplina|Gerenciamento|Todas|
 RN1.3|Falta em reunião|Membro perdido na sprint e sem saber o que aconteceu|Gerenciamento|Todas|
