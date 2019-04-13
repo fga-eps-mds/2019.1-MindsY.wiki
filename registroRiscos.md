@@ -6,7 +6,7 @@
 ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
 :----------|:----------:|:----------:|:----------:|:----------:|:----------:
 RN1.1|Contato com cliente|Respostas rápidas para desenvolmineto de estratégias|Externo|Elaboração - Desenvolvimento|
-RN1.2||Abandono de membros da equipe|Membro da equipe desistir da disciplina|Gerenciamento|Todas|
+RN1.2|Abandono de membros da equipe|Membro da equipe desistir da disciplina|Gerenciamento|Todas|
 RN1.3|Falta em reunião|Membro perdido na sprint e sem saber o que aconteceu|Gerenciamento|Todas|
 RN1.4|Alteração dos requisitos|Mudança dos requisitos feitas pela própria equipe|Técnico|Elaboração - Desenvolvimento|
 RN1.5|Tempo|Falta de tempo para trabalhar no projeot|Gerenciamento|Todas|
