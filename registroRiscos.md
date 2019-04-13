@@ -1,7 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |12/04/2019|1.0.0|Documento inicial|João Carlos|
-|12/04/2019|1.1.0|dicionando Descrição|João Carlos|
+|12/04/2019|1.1.0|Adicionando Descrição|João Carlos|
 
 ID do risco|Nome|Descrição|EAR|Fase esperada|Frequência esperada
 :----------|:----------:|:----------:|:----------:|:----------:|:----------:
