@@ -1,3 +1,7 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+13/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+
 ## Resumo
 ***
 |Issue|Membros|Pontos|Status|
@@ -42,6 +46,12 @@ Somas das médias.
 |21|24.2|
 
 [![](./images/conhecimento2.jpg)](./image/conhecimento2.jpg)
+
+## Quadro de horas
+
+### MDS
+
+### EPS
 
 ## Gerenciamento de riscos
 

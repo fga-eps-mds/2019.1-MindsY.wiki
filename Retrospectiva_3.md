@@ -1,3 +1,7 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+13/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+
 ## Quais os pontos positivos?
 * Tutorial para ajudar os membros de MDS
 * Ajuda entre os membros

@@ -1,3 +1,7 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+12/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+
 ## Resumo
 
 * Sprint Goal: Desenvolver cadastro e login de usuário e a home do projeto.
