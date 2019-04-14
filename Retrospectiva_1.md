@@ -1,3 +1,8 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+30/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+
+
 ## Quais os pontos positivos?
 
 * Comunicação do time

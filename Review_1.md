@@ -1,3 +1,9 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+30/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+31/03/2019|1.1.0|Atualizando Burndown|[João Carlos](https://github.com/joao4018)
+12/04/2019|1.2.0|Atualizando dados(Méticas)|[João Carlos](https://github.com/joao4018)
+
 ## Resumo
 ***
 |Issue|Membros|Pontos|Status|

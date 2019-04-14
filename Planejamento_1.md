@@ -1,3 +1,8 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+30/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+31/03/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
+
 ## Resumo
 
 * Sprint Goal: Iniciar documentos de visão e arquitetura.
