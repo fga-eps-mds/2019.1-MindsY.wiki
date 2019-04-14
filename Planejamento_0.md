@@ -1,3 +1,7 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+27/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+
 ## Resumo
 
 * Sprint Goal: Conhecer o time e inicar treinamentos.
