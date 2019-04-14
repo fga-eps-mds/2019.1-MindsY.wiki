@@ -3,6 +3,7 @@
 |12/04/2019|1.0.0|Documento inicial|João Carlos|
 |12/04/2019|1.1.0|Adicionando Descrição|João Carlos|
 |13/04/2019|1.2.0|Correções e Adição do impacto|João Carlos|
+|13/04/2019|1.3.0|Inclusão Probabilidade X Impacto|João Carlos|
 
 
 ID do risco|Nome|Descrição|EAR|Fase esperada|Probabilidade|Impacto|Cor/Pontos|
