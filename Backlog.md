@@ -27,3 +27,6 @@
 |GI16|Criar página home|
 |GI17|Criar sidebar|
 |GI18|Criar navbar|
+|GI19|Manter usuário|
+|GI20|Manter perfil|
+
