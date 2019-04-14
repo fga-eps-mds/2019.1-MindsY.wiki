@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 * Tempo de trabalho
 * Dedicação
 * Estudo das tecnologias
-* Redução das falta em dailys
+* Redução das faltas em dailys
 * Comprometimento
 * Protótipo bom
 
