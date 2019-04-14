@@ -1,6 +1,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 07/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+14/04/2019|1.1.0|Adicionando métricas de horas trabalhadas|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 ***
@@ -36,9 +38,25 @@ Mais pontos que nosso velocity e apenas uma issue não fechada, com pouca pendê
 
 [![](./images/velocitySprint2.jpg)](./image/velocitySprint2.jpg)
 
+## Quadro de horas
+
+### MDS
+
+[![](./images/MDSHoras2.jpg)](./image/MDSHoras2.jpg)
+
+Todos membros cumpriram com as horas acordadas de no mínimo de 8 horas, todos os membros se destacaram no esforço e trabalhando mais de 10 horas para a realização do projeto.
+
+### EPS
+
+[![](./images/EPSHoras2.jpg)](./image/EPSHoras2.jpg)
+
+Todos membros cumpriram com as horas acordadas de no mínimo de 8 horas, tivemos 2 membros trabalhando mais de 10  horas nessa sprint Amanda(Arquiteta) e Matheus(Product Owner).
+Com a quantidade de artefatos e tarefas realizadas nessa sprint é possível notar o esforço de todos os membros.
+
 ## Quadro de conhecimento
 
-Estamos subindo nosso conhecimento, é notório o emepnho dos membros nessa reta inicial para desenvolver suas habilidades nas tecnologias necessárias para o desenvolvimento do projeto.
+Estamos subindo nosso conhecimento, é notório o empenho dos membros nessa reta inicial para desenvolver suas habilidades nas tecnologias necessárias para o desenvolvimento do projeto.
+Um reflexo do esforço de MDS é a soma das médias terem aumentado em 3.4, chegando próximo do grupo de EPS, que apesar de também terem adquirido conhecimento a produção de artefatos e gerenciamento da equipe acabaram por não terem usado muitas das horas de trabalho para estudo.
 
 Somas das médias.
 |MDS|EPS|
@@ -46,14 +64,6 @@ Somas das médias.
 |21|24.2|
 
 [![](./images/conhecimento2.jpg)](./image/conhecimento2.jpg)
-
-## Quadro de horas
-
-### MDS
-
-
-
-### EPS
 
 
 
