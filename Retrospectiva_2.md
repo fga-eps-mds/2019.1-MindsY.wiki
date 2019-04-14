@@ -1,3 +1,8 @@
+Data|Versão|Descrição|Autor
+-----|------|---------|-------
+06/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+07/04/2019|1.1.0|Ajustes|[João Carlos](https://github.com/joao4018)
+
 ## Quais os pontos positivos?
 
 * Comunicação
