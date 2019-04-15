@@ -173,7 +173,9 @@ A visão lógica engloba todos os componentes presentes no sistema assim como su
 
 Diagrama Lógico (DL):
 
-[MER-V1](./images/logico.png)
+[DL-V1](./images/logico.png)
+
+DL-V2:
 
 <p align="center">
   <img src="./images/logico-v2.png">
