@@ -31,6 +31,7 @@
 * [Documento de Arquitetura](DocumentoArquitetura)
 * [Backlog](Backlog)
 * [Protótipo de Baixa Fidelidade](PrototipoBaixaFidelidade)
+* [Protótipo de Alta Fidelidade](PrototipoAltaFidelidade)
 
 ***
 

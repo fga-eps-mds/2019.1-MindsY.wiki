@@ -1,6 +1,6 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|26/03/2019|0.0.1|Criação do documento|Daniel de Sousa|
+|15/04/2019|0.0.1|Criação do documento|Daniel de Sousa|
 |15/04/2019|0.1.0|Tópicos: 1, 2, 3|Daniel de Sousa|
 
 ---
