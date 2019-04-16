@@ -2,6 +2,8 @@
 |----|------|---------|-----|
 |15/04/2019|0.0.1|Criação do documento|Daniel de Sousa|
 |16/04/2019|0.1.0|Tópico 1|Nathalia Lorena Cardoso|
+|16/04/2019|0.2.0|Tópico 2|Nathalia Lorena Cardoso|
+|16/04/2019|0.2.1|Tópico 2|Nathalia Lorena Cardoso|
 
 ---
 
@@ -15,4 +17,8 @@ Em termos de aparência visual já se aproxima do layout final, foi necessário 
 
 ### 2. Escopo
 
-<p>Este documento tem a finalidade de esclarecer ao usuário sobre o funcionamento do sistema Mindsy, o protótipo de alta fidelidade permite a simulação das funcionalidades de forma interativa. Além disso, já contém um layout semelhante ao sistema final, dessa forma, facilita a interatividade e entendimento do usuário.
+<p>Este documento tem a finalidade de esclarecer ao usuário sobre o funcionamento do sistema Mindsy, o protótipo de alta fidelidade permite a simulação das funcionalidades de forma interativa. Além disso, já contém um layout semelhante ao sistema final, dessa forma, facilita a interatividade e entendimento do usuário.</p>
+
+
+
+
