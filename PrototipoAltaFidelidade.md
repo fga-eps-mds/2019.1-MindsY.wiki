@@ -13,3 +13,6 @@
 
 Em termos de aparência visual já se aproxima do layout final, foi necessário o envolvimento da equipe de criação para produção de peças gráficas para deixar o protótipo com um design mais atrativo.</p>
 
+### 2. Escopo
+
+<p>Este documento tem a finalidade de esclarecer ao usuário sobre o funcionamento do sistema Mindsy, o protótipo de alta fidelidade permite a simulação das funcionalidades de forma interativa. Além disso, já contém um layout semelhante ao sistema final, dessa forma, facilita a interatividade e entendimento do usuário.
