@@ -12,9 +12,14 @@
 #### Definição de Stages da IC
 * Os desenvolvedores poderão verificar se o código atende os critérios de aceitação através dos Stages definidos no Travis-CI
 
-- [ ] Cobertura de Testes igual ou superior à estipulada
-- [ ] Build executada corretamente
+- [ ] Build sendo executada com o Travis CI
+- [ ] [Stages definidos](https://github.com/fga-eps-mds/2019.1-MindsY/tree/feature/definir-stages-travis-ci) na integração contínua. 
 
+### Release 2 - 27/06
+
+#### CI/CD
+* Armazenar builds em nuvem
+* Realizar o deploy contínuo toda vez que uma versão estável é gerada
 
 #### Definição de testes
 * Definir os testes que serão prioritários ao sistema. Dentre eles, destacam-se:
@@ -23,8 +28,5 @@
 - [ ] Teste unitário
 - [ ] Teste de estresse
 
-### Release 2 - 27/06
-
-#### CI/CD
-* Armazenar builds em nuvem
-* Realizar o deploy contínuo toda vez que uma versão estável é gerada
+#### Cobertura de Testes
+- [ ] Cobertura de Testes superior à 90% e validada pelo Travis CI / Sonar
