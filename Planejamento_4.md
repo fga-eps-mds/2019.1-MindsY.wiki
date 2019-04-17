@@ -20,7 +20,8 @@ Devops -> Integração continua.
 
 ## Estratégia
 
-Estamos monitorando a semana e notamos que é uma semana menos desocupada do que a passada,então aumentamos a pontuação. Esperamos cumprir todos esses pontos mesmo já que MDS se saiu muito bem com o primeiro contato com as técnologias.
+Estamos monitorando a semana e notamos que é uma semana menos desocupada do que a passada,então aumentamos a pontuação. Esperamos cumprir todos esses pontos mesmo já que MDS se saiu muito bem com o primeiro contato com as técnologias. Para essa sprint decidimos manter o pareamento da sprint passada pela proximidade da release 01, o esquema de pareamento do back-end ficou entre o Daniel Sousa e Lude Ribeiro devido ao bom aproveitamento da dupla nessa
+área e para o front-end a equipe formada consiste na liderança e auxílio do Pedro Miranda para a dupla da Débora Viela e Nathalia Lorena desenvolvendo juntamente com a dupla pelo motivo de já trabalhar na diretriz front-end. Devido a problemas pessoais foi acordado pelo time no sprint planning do dia 13/04 que os artefatos de sprint review e retrospectiva será realizado pelo devops Filipe Dias por consequência da ausência justificada do scrum master João Carlos.
 
 ## Quais issues serão feitas?
 
