@@ -2,12 +2,13 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 16/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 17/04/2019|1.1.0|Atualização do planejamento|[Matheus Filipe](https://github.com/MatheusFilipe95)
+17/04/2019|1.1.1|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 * Sprint Goal: Manter psicólogo.
-* Scrum Master: João Carlos.
-* Product Owner: Matheus.
+* Scrum Master: [João Carlos](https://github.com/joao4018).
+* Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
 * Entrega prevista: 66 pontos.
 
 ## O que pode ser feito nessa sprint?
@@ -22,7 +23,7 @@ Devops -> Integração continua.
 ## Estratégia
 
 Estamos monitorando a semana e notamos que é uma semana menos desocupada do que a passada,então aumentamos a pontuação. Esperamos cumprir todos esses pontos mesmo já que MDS se saiu muito bem com o primeiro contato com as tecnologias. Para essa sprint decidimos manter o pareamento da sprint passada pela proximidade da release 01, o esquema de pareamento do back-end ficou entre o [Daniel Sousa](https://github.com/dansousamelo) e [Lude Ribeiro](https://github.com/luderibeiro) devido ao bom aproveitamento da dupla nessa
-área e para o front-end a equipe formada consiste na liderança e auxílio do [Pedro Miranda](https://github.com/pedroMiranda7410) para a dupla da [Débora Viela](https://github.com/deborapvilela) e [Nathalia Lorena](https://github.com/Natilorens) desenvolvendo juntamente com a dupla pelo motivo de já trabalhar na diretriz front-end. Devido a problemas pessoais foi acordado pelo time no sprint planning do dia 13/04 que os artefatos de sprint review e retrospectiva será realizado pelo devops Filipe Dias por consequência da ausência justificada do scrum master João Carlos.
+área e para o front-end a equipe formada consiste na liderança e auxílio do [Pedro Miranda](https://github.com/pedroMiranda7410) para a dupla da [Débora Viela](https://github.com/deborapvilela) e [Nathalia Lorena](https://github.com/Natilorens) desenvolvendo juntamente com a dupla pelo motivo de já trabalhar na diretriz front-end. Devido a problemas pessoais foi acordado pelo time no sprint planning do dia 13/04 que os artefatos de sprint review e retrospectiva será realizado pelo devops [Filipe Dias](https://github.com/filypsdias) por consequência da ausência justificada do scrum master [João Carlos](https://github.com/joao4018).
 
 ## Quais issues serão feitas?
 
