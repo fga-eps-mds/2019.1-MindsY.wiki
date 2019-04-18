@@ -2,7 +2,7 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|18/04/2019|1.0.0|Criação do documento|Matheus Filipe|
+|18/04/2019|1.0.0|Criação do documento|[Matheus Filipe](https://github.com/MatheusFilipe95)|
 
 ## Primeira versão do Canvas
 ![Canvasv.1.0](https://i.imgur.com/o9xe7UY.png)
