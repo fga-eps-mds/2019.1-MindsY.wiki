@@ -17,7 +17,7 @@ Tentaremos entregar 75 pontos nessa sprint, baseado que na passada conseguimos e
 
 ## Estratégia
 
-Para essa sprint pretendemos ajudar o time de MDS a compreender a ideia do produto desejado pelo cliente através da realização dos protótipos, além de ajudar com a configuração de ambientes e ferramentas. Realizaremos um registro de compromissos de âmbos MDS e EPS a fim de podermos planejar melhor as próximas sprints e contornar os possíveis riscos e almejar uma entregar no correto prazo estipulado pela disciplina. Um treinamento de versionamento de documentos também é esperado por parte de EPS para deixar claro como os registros de alteração de documentação são feitos.
+Para essa sprint pretendemos certificar que o time de MDS alcançou a correta compreensão da ideia do produto desejado pelo cliente através da realização dos protótipos de alta e baixa fidelidade, além de ajudar com a configuração de ambientes e ferramentas. Realizaremos um registro de compromissos de âmbos MDS e EPS a fim de podermos planejar melhor as próximas sprints e contornar os possíveis riscos e almejar uma entregar no correto prazo estipulado pela disciplina. Um treinamento de versionamento de documentos também é esperado por parte de EPS para deixar claro como os registros de alteração de documentação são feitos.
 
 ## Quais issues serão feitas?
 
