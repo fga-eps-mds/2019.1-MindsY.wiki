@@ -3,6 +3,8 @@ Data|Versão|Descrição|Autor
 09/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 09/04/2019|1.1.0|Adição Gerenciamento de riscos|[João Carlos](https://github.com/joao4018)
 12/04/2019|1.2.0|Adição de ferramentas|[João Carlos](https://github.com/joao4018)
+15/04/2019|1.3.0|Atualizando Monitoramento|[João Carlos](https://github.com/joao4018)
+
 
 
 
@@ -180,10 +182,6 @@ De acordo com a seção que contém as tabelas de classificação de probabilida
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|Resposta
 :--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:
 RNX.Y ou RPX.Y|Possível causa do risco|O que o risco causou|Responsável pelo controle do risco|Envolvidos no risco|Preventiva; Contingência; Corretiva;|Evitar/Explorar; Mitigar/Melhorar; Transferir/Compartilhar; Aceitar.
-
-ID do risco|Planejamento de resposta
-:---------:|:---------:
-RNX.Y ou RPX.Y|O que será feito quando o risco ocorrer
 
 ### Monitoramento e controle dos riscos
 

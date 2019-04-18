@@ -122,7 +122,7 @@ Ex:
 
 Mensagem do commit 
 
-Co-authored by: id-github <email-da-pessoa.exemplo>
+Co-authored-by: id-github <email-da-pessoa.exemplo>
 
 Para adicionar o commit ao repositório remoto:
 

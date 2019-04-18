@@ -69,9 +69,42 @@ Somas das médias.
 
 ## Gerenciamento de riscos
 
+Houve uma atualização no gerenciamento de risco trouxemos um plano de gerenciamento a partir desta sprint, tornando mais claro e e facilitando nosso gerenciamento com um todo.
+Para as próximas sprint seguiremos o seguinte template de registro de riscos.
 
+ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|Resposta
+:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|:--------:
+RN1.3|Backlog não está 100% pronto|Nenhum problema grave já que são novas tarefas não priorizadas para a próxima sprint|João Carlos|Matheus Filipe|Mitigar
+RN1.4|Inexperiência dos membros|Atrasos e entrega incompleta|João Carlos|EPS/MDS|Mitigar
+RN2.2|Problema na definição das tarefas|Membro trabalhando apenas 20% do que o esperado para a sprint|João Carlos|Matheus Filipe|Evitar
+RN2.3|Doença|Dificuldade de pareamento|João Carlos|Débora|Aceitar
+RN2.9|Definição das tarefas|Membro com pouca demanda, transferindo responsabilidade para outros|João Carlos|EPS|Evitar
+RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
+RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
+RP2.14|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
+RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
+RN4.2|Desiteresse do cliente ou cliente ocupado|Product Owner(Matheus) ansioso e sentiu que o trabalho da sprint não foi bom, por não conseguir exercer 100% do que ele havia planejado|João Carlos|Matheus|Aceitar
+
+Riscos Negativos = 25+40+24+24+15+6+40 = 174 Pontos
+Riscos Positivos = 15+25+40 = 80 Pontos
+Riscos = 174 + 80 = 254 Pontos
 
 ## Análise e medidas tomadas
+
+Tivemos uma potuação alta de impacto no nosso projeto um total de 254 pontos, o aspecto positivo é 80 deles ajudaram o nosso desenvolvimento e vamos trabalhar para reduzir os riscos negativos para a próxima sprint.
+
+ID do risco|Status|Descrição|Lições de gerenciamento de risco
+:--------:|:--------:|:--------:|:--------:
+RN1.3|Monitorando|Backlog em desenvolvimento|
+RN1.4|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
+RN2.2|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
+RN2.3|Ocorrido|Membro do grupo se ausentou por um curto período|Houve dificuldades no pareamento
+RN2.9|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
+RN2.11|Ocorrido|Acompanhamento e sempre correndo atrás do membro faltante para saber os motivos da falta|
+RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando os a desenvolver o Mindsy
+RP2.14|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando os a desenvolver o Mindsy
+RP2.17|Ocorrido|Continuar com respostas rápidas para ajudar a equipe|Conhecimento dos membros de MDS subiu
+RN4.2|Monitorando|Cliente ainda não responde nossas mensagens|Devemos continuar trabalhando mesmo sem validações do cliente.
 
 
 

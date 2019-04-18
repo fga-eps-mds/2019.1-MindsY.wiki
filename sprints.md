@@ -20,3 +20,8 @@
   - [Planejamento da Sprint](Planejamento_3)
   - [Review da Sprint](Review_3)
   - [Retrospectiva da Sprint](Retrospectiva_3)  
+
+* Sprint 4
+  - [Planejamento da Sprint](Planejamento_4)
+  - [Review da Sprint](Review_4)
+  - [Retrospectiva da Sprint](Retrospectiva_4)  
