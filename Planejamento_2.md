@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 06/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 18/04/2019|1.1.0|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.1.1|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
+18/04/2019|1.1.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
