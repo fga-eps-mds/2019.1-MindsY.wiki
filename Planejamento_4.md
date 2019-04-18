@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 16/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
-17/04/2019|1.1.0|Atualização do planejamento|[Matheus Filipe](https://github.com/MatheusFilipe95)
+17/04/2019|1.1.0|Atualização da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 17/04/2019|1.1.1|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
