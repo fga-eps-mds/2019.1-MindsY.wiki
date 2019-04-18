@@ -41,6 +41,7 @@
 * [Gerenciamento de Riscos](gerenciamentoRiscos)
   - [Registro dos Riscos](registroRiscos)
 * [Arquitetura de Microsserviços](Microservice)
+* [Documento Canvas](DocumentoCanvas)
 * [Plano de Comunicação](PlanoDeComunicacao)
 * [RoadMap DevOps](RoadmapDevOps)
 * [RoadMap Scrum Master](RoadmapScrumMaster)
