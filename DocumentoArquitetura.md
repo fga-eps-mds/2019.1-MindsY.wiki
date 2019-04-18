@@ -10,6 +10,8 @@
 |11/04/2019|0.6.1|Correção/Revisão|João Carlos|
 |13/04/2019|0.7.0|Adiconando versão 2 do MER|Amanda Pires|
 |13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
+|16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
+
 ---
 
 ## Documento de Arquitetura
@@ -175,10 +177,12 @@ Diagrama Lógico (DL):
 
 [DL-V1](./images/logico.png)
 
-DL-V2:
+[DL-V2](./images/logico-v2.png)
+
+DL-V3
 
 <p align="center">
-  <img src="./images/logico-v2.png">
+  <img src="./images/logico-v3.png">
 </p>
 
 ### 7. Visão de deploy
