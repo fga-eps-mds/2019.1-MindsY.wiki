@@ -29,7 +29,7 @@
 
 * [Documento de Visão](DocumentoVisão)
 * [Documento de Arquitetura](DocumentoArquitetura)
-* [Backlog](Backlog)
+* [Backlog do Produto](Backlog)
 * [Protótipo de Baixa Fidelidade](PrototipoBaixaFidelidade)
 * [Protótipo de Alta Fidelidade](PrototipoAltaFidelidade)
 
