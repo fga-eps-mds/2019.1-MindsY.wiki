@@ -6,7 +6,6 @@
 |19/04/2019|1.2.0|Melhoria da padronização do backlog|Matheus Filipe|
 
 
-## Backlog 
 
 |ID|User Story|Prioridade|
 |--|----------|----------|
