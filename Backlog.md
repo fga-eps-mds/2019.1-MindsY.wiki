@@ -5,7 +5,8 @@
 |06/04/2019|1.1.0|Novas Issues|João Carlos|
 |19/04/2019|1.2.0|Melhoria da padronização do backlog|Matheus Filipe|
 
-
+  
+ <br /><br /><br />
 
 |ID|User Story|Prioridade|
 |--|----------|----------|
