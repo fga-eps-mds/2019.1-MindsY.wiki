@@ -1,6 +1,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |06/04/2019|1.0.0|Criação do documento|Matheus Filipe|
+|19/04/2019|1.0.1|Revisão|Matheus Filipe|
 
 ## Roadmap Product Owner
 
@@ -9,7 +10,7 @@
 * Certificar que o desenvolvimento do produto está de acordo com o que foi solicitado.
 * Promover uma comunicação eficiente entre a equipe e o cliente.
 * Almejar trazer visões de mercado para o produto.
-* Atribuir idêntidade de venda para o software/produto.
+* Atribuir identidade de venda para o software/produto.
 
 ## Inspeção
 
@@ -17,9 +18,9 @@
 * Se preocupar com a entrega do escopo em cada sprint.
 * Propor melhorias de desenvolvimento.
 
-## Ánalise
+## Análise
 
-### Ánalisar métricas coletadas para:
+### Analisar métricas coletadas para:
 - Validar funcionalidades.
 - Garantir a satisfação do cliente com as releases do software.
 - Delimitar o escopo para uma entrega dentro do prazo previsto.
