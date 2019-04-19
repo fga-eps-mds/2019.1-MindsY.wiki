@@ -31,6 +31,6 @@
 |GI18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
 
 
-### Legenda:
+#### Legenda:
 
 GI = Github issue.
