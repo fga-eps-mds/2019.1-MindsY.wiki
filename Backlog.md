@@ -10,27 +10,27 @@
 
 |ID|User Story|Prioridade|
 |--|----------|----------|
-|GI01|Eu, como psicólogo, quero ter um sistema de login de usuário no sistema|Alta|
-|GI02|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de credenciais do paciente|Baixa|
-|GI03|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de procedimentos usados|Baixa|
-|GI04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
-|GI05|Eu, como pisicólogo, quero ter acesso à uma tabela para inserção da pontuação dos testes psicológicos e neuropsicológicos|Média|
-|GI06|Eu, como pisicólogo, quero visualizar graficamente os resultados dos resultados ponderados||
-|GI07|Eu, como pisicólogo, quero visualizar percentil resultante dos testes realizados|Baixa|
-|GI08|Eu, como pisicólogo, quero classificar o paciente de acordo com o percentil|Média|
-|GI09|Eu, como pisicólogo, quero ter a possibilidade de realizar uma correlação dos pontos ponderados dos subtestes realizados|Alta|
-|GI10|Eu, como pisicólogo, quero ter a possibilidade de preenchimento da conclusão de relatórios|Baixa|
-|GI11|Eu, como pisicólogo, quero ter acesso à sugestões de diagnósticos para o usuário|Baixa|
-|GI12|Eu, como pisicólogo, quero um produto com uma interface gráfica com layout de cores adequada ao tema psicologia|Baixa|
-|GI13|Eu, como pisicólogo, quero ter acesso à uma tabela com dados brutos, percentil e classificação do paciente de cada teste realizado|Baixa|
-|GI14|Eu, como pisicólogo, quero ter acesso à uma página home|Alta|
-|GI15|Eu, como pisicólogo, quero ter acesso à um menu lateral de ações|Média|
-|GI16|Eu, como pisicólogo, quero ter acesso à uma barra de navegação|Baixa|
+|US01|Eu, como psicólogo, quero ter um sistema de login de usuário no sistema|Alta|
+|US02|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de credenciais do paciente|Baixa|
+|US03|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de procedimentos usados|Baixa|
+|US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
+|US05|Eu, como pisicólogo, quero ter acesso à uma tabela para inserção da pontuação dos testes psicológicos e neuropsicológicos|Média|
+|US06|Eu, como pisicólogo, quero visualizar graficamente os resultados dos resultados ponderados||
+|US07|Eu, como pisicólogo, quero visualizar percentil resultante dos testes realizados|Baixa|
+|US08|Eu, como pisicólogo, quero classificar o paciente de acordo com o percentil|Média|
+|US09|Eu, como pisicólogo, quero ter a possibilidade de realizar uma correlação dos pontos ponderados dos subtestes realizados|Alta|
+|US10|Eu, como pisicólogo, quero ter a possibilidade de preenchimento da conclusão de relatórios|Baixa|
+|US11|Eu, como pisicólogo, quero ter acesso à sugestões de diagnósticos para o usuário|Baixa|
+|US12|Eu, como pisicólogo, quero um produto com uma interface gráfica com layout de cores adequada ao tema psicologia|Baixa|
+|US13|Eu, como pisicólogo, quero ter acesso à uma tabela com dados brutos, percentil e classificação do paciente de cada teste realizado|Baixa|
+|US14|Eu, como pisicólogo, quero ter acesso à uma página home|Alta|
+|US15|Eu, como pisicólogo, quero ter acesso à um menu lateral de ações|Média|
+|US16|Eu, como pisicólogo, quero ter acesso à uma barra de navegação|Baixa|
 |-|**Manter usuário**|-|
-|GI17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
-|GI18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
+|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
+|US18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
 
 
 #### Legenda:
 
-GI = Github issue.
+US = User story.
