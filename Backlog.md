@@ -15,7 +15,7 @@
 |US03|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de procedimentos usados|Baixa|
 |US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
 |US05|Eu, como pisicólogo, quero ter acesso à uma tabela para inserção da pontuação dos testes psicológicos e neuropsicológicos|Média|
-|US06|Eu, como pisicólogo, quero visualizar graficamente os resultados dos resultados ponderados||
+|US06|Eu, como pisicólogo, quero visualizar graficamente os resultados dos resultados ponderados|Médio|
 |US07|Eu, como pisicólogo, quero visualizar percentil resultante dos testes realizados|Baixa|
 |US08|Eu, como pisicólogo, quero classificar o paciente de acordo com o percentil|Média|
 |US09|Eu, como pisicólogo, quero ter a possibilidade de realizar uma correlação dos pontos ponderados dos subtestes realizados|Alta|
