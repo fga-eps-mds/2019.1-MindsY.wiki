@@ -11,7 +11,6 @@
 |13/04/2019|0.7.0|Adicionando versão 2 do DL|Amanda Pires|
 |13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
 |16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
-|21/04/2019|1.0.0|Pequenos ajustes e finalizando o documento|Amanda Pires|
 ---
 
 ## Documento de Arquitetura
