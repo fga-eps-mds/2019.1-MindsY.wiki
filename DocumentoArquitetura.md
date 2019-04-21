@@ -11,7 +11,7 @@
 |13/04/2019|0.7.0|Adiconando versão 2 do MER|Amanda Pires|
 |13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
 |16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
-
+|21/04/2019|1.0.0|Pequenos ajustes e finalizando o documento|Amanda Pires|
 ---
 
 ## Documento de Arquitetura
@@ -33,7 +33,7 @@ Este documento fornece uma visão geral arquitetural abrangente do sistema, util
 #### 1.2. Escopo
 
 <p align="justify">
-MindsY é um sistema em desenvolvimento que proporcionará a automatização de processos repetitivos para psicólogos e neuropsicólogos. Este documento aborda os padrões arquiteturais escolhidos para o desenvolvimento do projeto, com o objetivo de fornecer um método ágil e conclusivo para o acompanhamento de diagnósticos neuropsicológicos. Será exposto nesse documento toda a lógica de construção do sistema, como também, tecnologias utilizadas, implementação, ambientes de trabalho, frameworks.
+MindsY é um sistema em desenvolvimento que proporcionará a automatização de processos repetitivos para psicólogos e neuropsicólogos. Este documento aborda os padrões arquiteturais escolhidos para o desenvolvimento do projeto, com o objetivo de fornecer um método ágil e conclusivo para o acompanhamento de diagnósticos neuropsicológicos. Será exposto nesse documento toda a lógica de construção do sistema, como também, tecnologias utilizadas, implementação, ambientes de trabalho e frameworks.
 </p>
 
 
@@ -65,7 +65,7 @@ Google Cloud Platform. Disponível em: (https://cloud.google.com/). Acesso em: 0
 #### 1.5. Visão geral
 
 <p align="justify">
-O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui e a visão lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.
+O documento tem como intuito abordar de forma detalhada e clara sobre os requisitos do software MindsY, bem como as tecnologias utilizadas para o desenvolvimento do mesmo. Para isso, o documento se estrutura na apresentação do escopo, a definição de arquitetura das tecnologias utilizadas, as metas e restrições que o projeto possui, a visão de dados e lógica utilizada para a elaboração da arquitetura do projeto. Para melhor visibilidade, diagrama de dados e representações gráficas do caso de uso estão representados em seus respectivos tópicos.
 </p>
 
 
@@ -75,7 +75,7 @@ O documento tem como intuito abordar de forma detalhada e clara sobre os requisi
 
 <p align="justify">
 Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
-<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
+<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios neuropsicológicos. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
 </p> 
 
 
@@ -85,7 +85,7 @@ Descreve cada visão que esse documento tem, como a visão de caso de uso, lógi
 <p>
 
 ##### 3.1.1. Angular
-A implementação do front-end da MindsY será o Angular, possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
+A implementação do front-end da MindsY será em Angular, que possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
 
 * Component: 
 <p align="justify"> 
@@ -140,7 +140,7 @@ Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas princip
 
 
 #### 3.3. Arquitetura de Microservice
-<p align="justify">A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamentes, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, por exemplo.
+<p align="justify">A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamente, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, entre outros.
 </p>
 
 Veja mais em: [Microservice](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/Microservice)
@@ -168,8 +168,6 @@ A visão lógica engloba todos os componentes presentes no sistema assim como su
 <p align="center">
   <img src="./images/desenho-microservices.png">
 </p>
-
-#### 5.1. Definições de interface
 
 ### 6. Visão de dados
 
