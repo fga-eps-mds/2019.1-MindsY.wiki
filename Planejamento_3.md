@@ -1,12 +1,14 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 12/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+18/04/2019|1.0.1|Atualização da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
+18/04/2019|1.0.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 * Sprint Goal: Desenvolver cadastro e login de usuário e a home do projeto.
-* Scrum Master: João Carlos.
-* Product Owner: Matheus.
+* Scrum Master: [João Carlos](https://github.com/joao4018).
+* Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
 * Entrega prevista: 56 pontos.
 
 ## O que pode ser feito nessa sprint?
@@ -20,7 +22,7 @@ Devops -> Documento das ferramentas.
 
 ## Estratégia
 
-Estamos monitorando a semana de prova e ocupações dos membros da equipe, essa semana é uma semana puxada reduzimos nossa pontuação para uma mais próxima do nosso velocity atual que é de 53, esperamos cumprir todos esses pontos mesmo sendo a primeira semana de MDS com código.
+Estamos monitorando a semana de prova e ocupações dos membros da equipe, essa semana é uma semana puxada reduzimos nossa pontuação para uma mais próxima do nosso velocity atual que é de 53, esperamos cumprir todos esses pontos mesmo sendo a primeira semana de MDS com código. Durante essa sprint planejamos dar suporte para o time de MDS para diminuir as dificuldades relativas à tecnologia e entendimento da política de github, também pretendemos aproveitar esse período com muitas tarefas de outras disciplinas para monitorar e classificar os riscos de desenvolvimento do projeto que podem surgir.
 
 ## Quais issues serão feitas?
 

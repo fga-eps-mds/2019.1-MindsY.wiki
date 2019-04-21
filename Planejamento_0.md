@@ -1,17 +1,23 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+18/04/2019|1.0.1|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
+18/04/2019|1.0.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 * Sprint Goal: Conhecer o time e inicar treinamentos.
-* Scrum Master: João Carlos.
-* Product Owner: Matheus.
+* Scrum Master: [João Carlos](https://github.com/joao4018)
+* Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95)
 * Entrega prevista: 51 pontos.
 
 ## O que pode ser feito nessa sprint?
 
 Com a definição do tema e equipes, podemos dar inicio ao projeto com alguns passo importantes: Primeiro contato entre os membros da equipe,entrar em contato com o cliente e iniciar treinamentos com a equipe de desenvolvimento.
+
+## Estratégia
+
+Para esse início de projeto, esperamos estabelecer todas as ferramentas a serem usadas assim como sua correta instalação e configuração com o objetivo de deixar todo o time de MDS pronto para o trabalho a ser desenvolvido. Planejamos também fornecer treinamentos da metodologia Scrum e da ferramenta GitHub para MDS. Iremos planejar um encontro com o cliente o mais breve possível para podermos esclarecer dúvidas sobre nossa proposta de produto assim como os critérios de aceitação do cliente, para podermos assim iniciar a produção da documentação inicial do projeto.
 
 ## Quais issues serão feitas?
 

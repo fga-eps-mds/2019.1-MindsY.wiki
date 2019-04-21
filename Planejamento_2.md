@@ -1,18 +1,25 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 06/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+18/04/2019|1.1.0|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
+18/04/2019|1.1.1|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
+18/04/2019|1.1.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 * Sprint Goal: Desenvolver versões inicias dos protótipos de baixa e alta fidelidade.
-* Scrum Master: João Carlos.
-* Product Owner: Matheus.
+* Scrum Master: [João Carlos](https://github.com/joao4018).
+* Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
 * Entrega prevista: 75 pontos.
 
 ## O que pode ser feito nessa sprint?
 
 Decidimos entregar o TAP, desenvolver as primeiras issues do product backlog e principalmente desenvolver as primeiras versões dos protótipos.
 Tentaremos entregar 75 pontos nessa sprint, baseado que na passada conseguimos entregar 74 pontos, estamos em uma semana onde os membros terão mais tempo disponível para trabalhar no projeto e com o planejamento é notório que é possível desenvolver todos esses tópicos durante essa sprint.
+
+## Estratégia
+
+Para essa sprint pretendemos certificar que o time de MDS alcançou a correta compreensão da ideia do produto desejado pelo cliente através da realização dos protótipos de alta e baixa fidelidade, além de ajudar com a configuração de ambientes e ferramentas. Realizaremos um registro de compromissos de âmbos MDS e EPS a fim de podermos planejar melhor as próximas sprints e contornar os possíveis riscos e almejar uma entregar no correto prazo estipulado pela disciplina. Um treinamento de versionamento de documentos também é esperado por parte de EPS para deixar claro como os registros de alteração de documentação são feitos.
 
 ## Quais issues serão feitas?
 
