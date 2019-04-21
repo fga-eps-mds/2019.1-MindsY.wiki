@@ -8,6 +8,7 @@
 |27/03/2019|0.5.0|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
 |03/04/2019|0.6.0|Correção de indentação|Débora Vilela|
 |27/03/2019|0.7.0|Tópicos: 3, 3.1, 3.2|Pedro Miranda|
+|21/04/2019|1.0.0|Revisão e finalização do documento|Amanda Pires|
 ---
 
 ## Documento de Visão
@@ -15,14 +16,14 @@
 ### 1. Introdução
 
 #### 1.1. Propósito
-<p align="justify">Este documento tem como objetivo principal mostrar as características e propostas do desenvolvimento da Mindsy. Além disso, explicar a área de atuação do projeto.</p>
+<p align="justify">Este documento tem como objetivo principal mostrar as características e propostas do desenvolvimento da MindsY. Além disso, explicar a área de atuação do projeto.</p>
 
 #### 1.2. Escopo
-<p align="justify">Tempo, estudado por muitos desde a antiguidade. Atualmente deseja-se fazer várias atividades em tempos muito curtos, e isso nas mais diversas áreas, uma dessas áreas, a psicologia. A necessidade constante de aplicar testes é algo natural na vida de um psicólogo.</p>
+<p align="justify">Atualmente deseja-se fazer várias atividades em tempos muito curtos, e isso nas mais diversas áreas, uma dessas áreas, a psicologia. A necessidade constante de aplicar testes é algo natural na vida de um psicólogo.</p>
 
-<p align="justify">Para diagnosticar um paciente é necessário estudá-lo para saber o que de fato está acontecendo com o mesmo, e para isso, testes dos mais variados tipos são feitos. Déficit de atenção e dislexia são temas que geram dúvidas entre os profissionais da área, por exemplo, na elaboração dos testes pode haver dúvidas. Vidas humanas estão sobre análise, qualquer diagnóstico errado pode comprometer a integridade do paciente.</p>
+<p align="justify">Para diagnosticar um paciente é necessário estudá-lo para saber o que de fato está acontecendo com o mesmo, e para isso, testes dos mais variados tipos são feitos. Déficit de atenção e dislexia são temas que geram dúvidas entre os profissionais da área, por exemplo, na elaboração dos testes podem haver dúvidas. Vidas humanas estão sobre análise, qualquer diagnóstico errado pode comprometer a integridade do paciente.</p>
 
-<p align="justify">O projeto Mindsy vem para automatizar testes neuropsicológicos, inserindo dados e gerando correlações dos resultados para facilitar na realização de relatórios e posteriormente, no diagnóstico do paciente.</p>
+<p align="justify">O projeto MindsY vem para automatizar testes neuropsicológicos, inserindo dados e gerando correlações dos resultados para facilitar na realização de relatórios e posteriormente, no diagnóstico do paciente.</p>
 
 
 #### 1.3. Definições, acrônimos e abreviações
