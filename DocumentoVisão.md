@@ -9,7 +9,7 @@
 |03/04/2019|0.6.0|Correção de indentação|Débora Vilela|
 |27/03/2019|0.7.0|Tópicos: 3, 3.1, 3.2|Pedro Miranda|
 |21/04/2019|0.7.1|Revisão do documento|Amanda Pires|
-|23/04/2019|0.7.1|Tópicos 2.1 e 2.2|Lude Ribeiro|
+|23/04/2019|0.8.0|Tópicos 2.1 e 2.2|Lude Ribeiro|
 ---
 
 ## Documento de Visão
