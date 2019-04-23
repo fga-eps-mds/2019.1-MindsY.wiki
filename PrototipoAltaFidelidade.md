@@ -13,7 +13,7 @@
 
 ### 1. Introdução
 
-<p>O protótipo de alta fidelidade da Mindsy possui uma representação bem mais próxima do projeto a ser criado. Simulando o fluxo de funcionalidades de modo a medir a interação do usuário simulando o produto final, porém é claro, sem interação com nenhum banco de dados.
+<p>O protótipo de alta fidelidade da MindsY possui uma representação bem mais próxima do projeto a ser criado. Simulando o fluxo de funcionalidades de modo a medir a interação do usuário simulando o produto final, porém é claro, sem interação com nenhum banco de dados.
 
 Em termos de aparência visual já se aproxima do layout final, foi necessário o envolvimento da equipe de criação para produção de peças gráficas para deixar o protótipo com um design mais atrativo.</p>
 
@@ -25,7 +25,7 @@ Para criação do gif foi utilizado o "GIF Screen Recorder" para que houvesse a 
 
 ### 3. Escopo
 
-<p>Este documento possui a finalidade de esclarecer ao usuário o funcionamento do sistema Mindsy, o protótipo de alta fidelidade permite a demosntração das funcionalidades de forma interativa. Além disso, recebe o design mais semelhante ao sistema final, dessa forma, aproxima a experiencia do produto para o melhor entendimento do usuário.</p>
+<p>Este documento possui a finalidade de esclarecer ao usuário o funcionamento do sistema MindsY, o protótipo de alta fidelidade permite a demosntração das funcionalidades de forma interativa. Além disso, recebe o design mais semelhante ao sistema final, dessa forma, aproxima a experiencia do produto para o melhor entendimento do usuário.</p>
 
 ### 4. Objetivo
 
