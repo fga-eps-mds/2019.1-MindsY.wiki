@@ -3,6 +3,7 @@
 |15/04/2019|0.0.1|Criação do documento|Daniel de Sousa|
 |15/04/2019|0.1.0|Tópicos: 1, 2, 3|Daniel de Sousa|
 |23/04/2019|1.0.0|Tópicos: 1, 2, 3, 4|Daniel de Sousa|
+|23/04/2019|1.0.1|Tópicos: 2 |Daniel de Sousa|
 ---
 
 ## Protótipo de Baixa Fidelidade
@@ -18,10 +19,7 @@
 ### 3. Escopo
 
 <p align="justify">
-<p>Em um primeiro momento temos a tela de login e cadastro. A home page da Mindsy apresenta uma interface bastante clara e pragmática. Atalhos como gerar um novo teste e um novo paciente são as principais funções que o software deve conter, por isso dois botões principais estão situados no meio da tela. Abaixo podemos ver a home page, por exemplo. </p>
-<p align="center">
-  <img width="460" height="300" src="./images/HomePage.jpg">
-</p>
+<p>Em um primeiro momento temos a tela de login e cadastro. A home page da Mindsy apresenta uma interface bastante clara e pragmática. Atalhos como gerar um novo teste e um novo paciente são as principais funções que o software deve conter, por isso dois botões principais estão situados no meio da tela.</p>
 
 ### 3. Objetivo
 
