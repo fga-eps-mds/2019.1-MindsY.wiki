@@ -11,6 +11,7 @@
 |21/04/2019|0.7.1|Revisão do documento|Amanda Pires|
 |23/04/2019|0.8.0|Tópicos 2.1 e 2.2|Lude Ribeiro|
 |23/04/2019|0.8.1|Tópicos: 2.3|Pedro Miranda|
+|23/04/2019|0.9.1|Melhorando Tópicos: 2.1, 2.2, 2.3, 4.3 e 7.2|Débora Vilela|
 ---
 
 ## Documento de Visão
@@ -51,16 +52,18 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 
 #### 2.1. Oportunidade de Negócios
 
-<p align="justify">A partir da dificuldade de se analisar manualmente o agrupamento de dados com base em um alto número de casos, foi constatada a necessidade de se criar um sistema a fim de automatizar o processo que a partir de uma análise de um agrupamento de dados, estariam disponibilizadas informações úteis de um grupo mais variado de casos anteriormente analisados para que possa ser realizado um diagnóstico mais apurado e preciso a partir de uma amostragem maior, o que possibilitaria que um número maior de pacientes fossem atendidos com diagnósticos mais precisos, consequentemente mais qualificados, facilitando assim o pós diagnóstico, juntamente ao médico.
+<p align="justify">Tendo em vista a grande quantidade de consultas realizadas por um psicólogo, a análise manual dos testes torna o processo desgastante. Com isso, a MindsY objetiva automatizar o processo da análise dos agrupamentos de dados levantados em cada teste, o que possibilitaria que um número maior de pacientes fossem atendidos com diagnósticos mais precisos; consequentemente mais qualificados.
+</p>
 
 #### 2.2. Instrução do problema
 
-<p align="justify">O problema atual encontra-se no fator de tempo já que hoje é demandado uma grande porção para que seja realizado um relatório e a análise estatisticamente deste à mão (papel e caneta), o que afeta tanto o profissional, neste caso o psicólogo, dado o tempo gasto para gerar um único diagnóstico, assim como também afeta pacientes, pela alta demanda de pacientes atual o que com a perda de tempo demasiada torna impossível que novos pacientes em fila de espera possam ser atendidos. A solução pode estar na automatização do serviço por meio de um sistema que faça a interpretação dos casos antes analisados, gerando uma base de dados e estatisticas, a partir de gráficos e tabelas, tornando assim possível que o diagnóstico e o relatório sejam feitos de forma mais precisa e com um custo de tempo muito menor se comparado ao atual sistema, feito de forma manual.</p>
+<p align="justify">Atualmente grande parte do tempo de um psicólogo é tomado para a criação e elaboração de um relatório de análise estatística dos testes neuropsicológicos. Tal elaboração é realizada de forma manual, o que afeta tanto o profissional, tanto quanto os seus pacientes. Por um lado, o psicólogo demora na entrega de diagnósticos, e o paciente recebe tardiamente seus resultados. A solução do problema consiste na automatização do serviço de geração de gráficos e tabelas, com base em dados e estatísticas, tornando assim, possível que o diagnóstico e o relatório sejam feitos de formas mais precisas e com um custo de tempo menor comparado ao modelo atual.
+</p>
 
 #### 2.3. Instrução de Posição do Produto
 
-<p align="justify">Para um psicólogo o trabalho de gerar tabelas e analisar os dados por paciente é um tempo gasto a ser relatado. A MindsY é um software que além de gerar dados estatísticos como, por exemplo, Média Ponderada, Pontuação final, Tabelas e Gŕaficos, a partir de um dados comparativos, com base na amostragem geral de pacientes consultados.
-Primeiro o(a) psicólogo(a) criará o relatório do paciente de maneira manual e, posteriormente, conseguirá visualizar dados comparativos auxiliares, a fim de, tornar um diagnóstico mais preciso.</p>
+<p align="justify">Para um psicólogo, o trabalho de gerar tabelas e analisar os dados por paciente é um tempo gasto a ser relatado. A MindsY é um software que além de gerar dados estatísticos como, por exemplo, Média Ponderada, Pontuação final, Tabelas e Gŕaficos, tem o objetivo de facilitar o diagnóstico do neuropsicólogo.
+Primeiro o(a) psicólogo(a) levantará dados do paciente através de testes e, posteriormente, conseguirá gerar relatórios  com dados comparativos auxiliares, a fim de tornar o diagnóstico mais preciso.</p>
 
 
 ### 3. Descrição das partes interessadas
@@ -94,8 +97,15 @@ Primeiro o(a) psicólogo(a) criará o relatório do paciente de maneira manual e
 
 #### 4.3. Licenciamento e Instalação
 
-<p align="justify">Para a utilização do software, o acesso será restrito por meio de login com o CRP do usuário, garantindo segurança dos dados dos pacientes.
+<p align="justify">
+A MindsY utiliza da licença MIT disponível <a href="https://opensource.org/licenses/MIT">aqui</a>.
+Para instalar a MindsY no seu computador siga os passos abaixo:
 
+* Clone o repositório da [MindsY](https://github.com/fga-eps-mds/2019.1-MindsY)
+* Siga as orientações do [CONTRIBUTTING.MD](https://github.com/fga-eps-mds/2019.1-MindsY/blob/master/CONTRIBUTING.md)
+* Mais informações disponíveis no [README.MD](https://github.com/fga-eps-mds/2019.1-MindsY/blob/develop/README.md) do projeto
+
+</p>
 
 ### 5. Recursos do produto
 
