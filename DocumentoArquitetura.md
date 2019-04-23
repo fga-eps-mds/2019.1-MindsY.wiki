@@ -11,6 +11,7 @@
 |13/04/2019|0.7.0|Adicionando versão 2 do DL|Amanda Pires|
 |13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
 |16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
+|23/04/2019|1.0.0|Alterando tópico 2|Débora Vilela|
 ---
 
 ## Documento de Arquitetura
@@ -70,20 +71,12 @@ O documento tem como intuito abordar de forma detalhada e clara sobre os requisi
 
 ### 2. Representação da arquitetura 
 
-### 3. Metas e restrições da arquitetura
-
-<p align="justify">
-Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
-<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios neuropsicológicos. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
-</p> 
-
-
-#### 3.1. Definição arquitetural das tecnologias utilizadas
+#### 2.1. Definição arquitetural das tecnologias utilizadas
 <p align="justify">
 Descreve cada visão que esse documento tem, como a visão de caso de uso, lógica, de dados e de deploy.
 <p>
 
-##### 3.1.1. Angular
+##### 2.1.1. Angular
 A implementação do front-end da MindsY será em Angular, que possui uma arquitetura orientada a componentes. Alguns dos principais pilares do Angular são: 
 
 * Component: 
@@ -122,7 +115,7 @@ Para ilustrar melhor a arquitetura do angular temos a seguinte imagem:
   <img width="460" height="300" src="./images/andular_architecture.png">
 </p>
 
-##### 3.1.2. Flask
+##### 2.1.2. Flask
 Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas principais:
 * Jinja2: <p align="justify">É um template engine escrito em Python que possui a tarefa de renderizar templates. Possui a implementação da maioria das coisas necessárias na construção de templates html e além disso é muito fácil de ser customizado com template filters, macros, por exemplo.</p>
 
@@ -130,7 +123,7 @@ Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas princip
 
 * Good Intentions:<p align="justify"> Explora bem o mundo pythonico, nos quesitos de legibilidade ele também tenta seguir as premissas do Zen do Python e dentro dessas boas intenções nós temos o fato dele ser um micro-framework deixando que você tenha liberdade de estruturar seu app da maneira que desejar.</p>
 
-##### 3.1.3. MySQL
+##### 2.1.3. MySQL
 
 <p align="justify">
 É um dos bancos de dados mais utilizados do mundo em aplicações web, uma vez que é fácil de usar, possui alta confiabilidade e com alto desempenho. O MySQL Workbench é uma das ferramentas visuais utilizadas para manipulação de dados SQL. Com ela, os desenvolvedores possuem maior facilidade para visualização, modelagem, desenvolvimento e administração de dados, tornando possível também a conversão de dados para mais de um tipo de plataforma, como Windows, Linux e outros.</p>
@@ -138,11 +131,21 @@ Flask é uma micro-framework desenvolvida em Python baseada em 3 colunas princip
 </p>
 
 
-#### 3.3. Arquitetura de Microservice
+#### 2.3. Arquitetura de Microservice
 <p align="justify">A arquitetura de microsserviços se difere do sistema monolítico devido sua abordagem, que separa uma aplicação única em pequenos serviços independentes. Os serviços se comunicam entre si diretamente, possuindo assim, vantagens como a capacidade de se trabalhar em diferentes linguagens, deixar a manutenção do código mais fácil de ser executada, entre outros.
 </p>
 
 Veja mais em: [Microservice](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/Microservice)
+
+### 3. Metas e restrições da arquitetura
+
+<p align="justify">
+Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
+<p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios neuropsicológicos. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
+</p> 
+
+
+
 
 ### 4. Visão de caso de uso
 
