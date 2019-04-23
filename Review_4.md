@@ -26,7 +26,7 @@ O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scru
 
 ## Burndown
 
-O formato atípico do grafico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS, trabalharemos nisso para as futuras sprints.
+O formato atípico do grafico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS e alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção, trabalharemos nisso para as futuras sprints.
 
 [![](https://i.imgur.com/neOE3sf.png)](https://i.imgur.com/neOE3sf.png)
 
