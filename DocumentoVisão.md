@@ -141,7 +141,7 @@ Para instalar a MindsY no seu computador siga os passos abaixo:
 
 #### 7.2. Requisitos do Desempenho
 
-<p align="justify">O sistema deve gerar correlações e gráficos de testes que devem ser precisos para gerar diagnósticos conclusivos  aos psicólogos e neuropsicólogos.</p>
+<p align="justify">A MindsY deve estar disponível para uso nos principais browsers, sendo uma aplicação de retorno rápido para o usuário. Essa aplicação web deve reportar ao psicólogo dados complementares mais precisos por meio de tabelas e gráficos que irão mesclar mais de um teste de forma comparativa, como por exemplo estatísticas dos testes WISC. Além disso, a geração de relatórios será realizada de forma automatizada de forma a otimizar o tempo de produção de relatórios e diagnósticos. </p>
 
 #### 7.3.  Requisitos de Privacidade
 
