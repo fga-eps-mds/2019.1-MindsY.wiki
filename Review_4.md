@@ -94,7 +94,6 @@ RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que nece
 RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
 RN2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Houve dificuldades no pareamento
 RN4.2|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
-RN2.9|Ocorrido|Acompanhamento e sempre correndo atrás do membro faltante para saber os motivos da falta
-
+RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
