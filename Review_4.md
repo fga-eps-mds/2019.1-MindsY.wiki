@@ -56,6 +56,7 @@ Nessa sprint podemos notar um crescimento significativo no conhecimento de EPS q
 
 
 Somas das médias.
+
 |MDS|EPS|
 |---|---|
 |22,6|28|
@@ -75,7 +76,11 @@ RN4.2|Desiteresse do cliente ou cliente ocupado|A comunicação entre o cliente 
 |RN2.9|Tempo|Membro não conseguiu cumprir meta de horas|Filipe Dias|EPS|Aceitar
 
 Riscos Negativos = 64 + 6 + 40 + 15 = 125 pontos
+
+
 Riscos Positivos = 40 + 15 = 55 pontos
+
+
 Riscos = 125 + 55 = 180 pontos
 
 
@@ -90,8 +95,6 @@ RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros s
 RN2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Houve dificuldades no pareamento
 RN4.2|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
 RN2.9|Ocorrido|Acompanhamento e sempre correndo atrás do membro faltante para saber os motivos da falta
-
-
 
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
