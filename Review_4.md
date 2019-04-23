@@ -92,7 +92,7 @@ ID do risco|Status|Descrição|Lições de gerenciamento de risco
 RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
 RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
-RN2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Houve dificuldades no pareamento
+RN2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Sprint planning incompleta
 RN4.2|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
