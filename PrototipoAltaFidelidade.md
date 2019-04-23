@@ -2,10 +2,10 @@
 |----|------|---------|-----|
 |15/04/2019|0.0.1|Criação do documento|Daniel de Sousa|
 |16/04/2019|0.1.0|Tópico 1|Nathalia Lorena Cardoso|
-|16/04/2019|0.2.0|Tópico 2|Nathalia Lorena Cardoso|
-|16/04/2019|0.2.1|Tópico 2|Nathalia Lorena Cardoso|
-|23/04/2019|0.3.0|Topico 3, gif e alterações|Lude Yuri de Castro Ribeiro|
-|23/04/2019|0.4.0|Topico 2 e topico 4|Lude Yuri de Castro Ribeiro|
+|16/04/2019|0.2.0|Tópico 3|Nathalia Lorena Cardoso|
+|16/04/2019|0.2.1|Tópico 3|Nathalia Lorena Cardoso|
+|23/04/2019|0.3.0|Alterações e gif|Lude Yuri de Castro Ribeiro|
+|23/04/2019|0.4.0|Adicionando tópico de ferramentas e tópico 4|Lude Yuri de Castro Ribeiro|
 
 ---
 

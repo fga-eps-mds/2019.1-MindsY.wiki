@@ -9,6 +9,7 @@
 |03/04/2019|0.6.0|Correção de indentação|Débora Vilela|
 |27/03/2019|0.7.0|Tópicos: 3, 3.1, 3.2|Pedro Miranda|
 |21/04/2019|0.7.1|Revisão do documento|Amanda Pires|
+|23/04/2019|0.7.1|Tópicos 2.1 e 2.2|Lude Ribeiro|
 ---
 
 ## Documento de Visão
@@ -48,7 +49,13 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 ### 2. Posição
 
 #### 2.1. Oportunidade de Negócios
+
+<p align="justify">A partir da dificuldade de se analisar manualmente o agrupamento de dados com base em um alto número de casos, foi constatada a necessidade de se criar um sistema a fim de automatizar o processo que a partir de uma análise de um agrupamento de dados, estariam disponibilizadas informações úteis de um grupo mais variado de casos anteriormente analisados para que possa ser realizado um diagnóstico mais apurado e preciso a partir de uma amostragem maior, o que possibilitaria que um número maior de pacientes fossem atendidos com diagnósticos mais precisos, consequentemente mais qualificados, facilitando assim o pós diagnóstico, juntamente ao médico.
+
 #### 2.2. Instrução do problema
+
+<p align="justify">O problema atual encontra-se no fator de tempo já que hoje é demandado uma grande porção para que seja realizado um relatório e a análise estatisticamente deste à mão (papel e caneta), o que afeta tanto o profissional, neste caso o psicólogo, dado o tempo gasto para gerar um único diagnóstico, assim como também afeta pacientes, pela alta demanda de pacientes atual o que com a perda de tempo demasiada torna impossível que novos pacientes em fila de espera possam ser atendidos. A solução pode estar na automatização do serviço por meio de um sistema que faça a interpretação dos casos antes analisados, gerando uma base de dados e estatisticas, a partir de gráficos e tabelas, tornando assim possível que o diagnóstico e o relatório sejam feitos de forma mais precisa e com um custo de tempo muito menor se comparado ao atual sistema, feito de forma manual.</p>
+
 #### 2.3. Instrução de Posição do Produto
 
 
