@@ -10,6 +10,7 @@
 |27/03/2019|0.7.0|Tópicos: 3, 3.1, 3.2|Pedro Miranda|
 |21/04/2019|0.7.1|Revisão do documento|Amanda Pires|
 |23/04/2019|0.8.0|Tópicos 2.1 e 2.2|Lude Ribeiro|
+|23/04/2019|0.8.1|Tópicos: 2.3|Pedro Miranda|
 ---
 
 ## Documento de Visão
@@ -57,6 +58,9 @@ Disponível em: http://www2.ic.uff.br/~bianca/engsoft2/index_arquivos/trabalhopr
 <p align="justify">O problema atual encontra-se no fator de tempo já que hoje é demandado uma grande porção para que seja realizado um relatório e a análise estatisticamente deste à mão (papel e caneta), o que afeta tanto o profissional, neste caso o psicólogo, dado o tempo gasto para gerar um único diagnóstico, assim como também afeta pacientes, pela alta demanda de pacientes atual o que com a perda de tempo demasiada torna impossível que novos pacientes em fila de espera possam ser atendidos. A solução pode estar na automatização do serviço por meio de um sistema que faça a interpretação dos casos antes analisados, gerando uma base de dados e estatisticas, a partir de gráficos e tabelas, tornando assim possível que o diagnóstico e o relatório sejam feitos de forma mais precisa e com um custo de tempo muito menor se comparado ao atual sistema, feito de forma manual.</p>
 
 #### 2.3. Instrução de Posição do Produto
+
+<p align="justify">Para um psicólogo o trabalho de gerar tabelas e analisar os dados por paciente é um tempo gasto a ser relatado. A MindsY é um software que além de gerar dados estatísticos como, por exemplo, Média Ponderada, Pontuação final, Tabelas e Gŕaficos, a partir de um dados comparativos, com base na amostragem geral de pacientes consultados.
+Primeiro o(a) psicólogo(a) criará o relatório do paciente de maneira manual e, posteriormente, conseguirá visualizar dados comparativos auxiliares, a fim de, tornar um diagnóstico mais preciso.</p>
 
 
 ### 3. Descrição das partes interessadas
