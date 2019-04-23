@@ -34,6 +34,6 @@ Para criação do gif foi utilizado o "GIF Screen Recorder" para que houvesse a 
 A gif a seguir mostra o protótipo de alta fidelidade:</p>
 
 <p align="center">
-  <img width="640" height="380" src="./images/protótipo_alta_fid.gif">
+  <img width="640" height="380" src="./images/ezgif.com-crop.gif">
 </p>
 
