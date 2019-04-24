@@ -75,7 +75,6 @@ ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
 RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
 RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
-RN4.2|Desiteresse do cliente ou cliente ocupado|A comunicação entre o cliente e o Product Owner(Matheus Filipe) permanece não constante e com pendências de documentação importantes para o desenvolvimento do projeto|João Carlos|Matheus|Aceitar
 |RN2.9|Tempo|Membro não conseguiu cumprir meta de horas|Filipe Dias|EPS|Aceitar
 
 Riscos Negativos = 64 + 6 + 40 + 15 = 125 pontos
@@ -96,7 +95,6 @@ RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de ar
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
 RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
 RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
-RN4.2|Ocorrido|Cliente ocupado|Falta de contato
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
