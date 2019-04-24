@@ -77,13 +77,13 @@ RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudo
 RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
 |RN2.9|Tempo|Membro não conseguiu cumprir meta de horas|Filipe Dias|EPS|Aceitar
 
-Riscos Negativos = 64 + 6 + 40 + 15 = 125 pontos
+Riscos Negativos = 64 + 6 + 15 = 85 pontos.
 
 
-Riscos Positivos = 40 + 15 = 55 pontos
+Riscos Positivos = 40 + 15 = 55 pontos.
 
 
-Riscos = 125 + 55 = 180 pontos
+Riscos = 85 + 55 = 140 pontos.
 
 
 ## Análise e medidas tomadas
