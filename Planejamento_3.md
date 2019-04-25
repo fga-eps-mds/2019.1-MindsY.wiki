@@ -3,6 +3,8 @@ Data|Versão|Descrição|Autor
 12/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 18/04/2019|1.0.1|Atualização da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.0.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.0.3|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 
@@ -13,9 +15,9 @@ Data|Versão|Descrição|Autor
 
 ## O que pode ser feito nessa sprint?
 
-Decidimos desenvolver as funcionalidades do sprint goal pelo fato de termos os prótipos dessas telas já desenvolvido, então fica mais fácil abstrair e desenvolver um front-end do projeto.
-Todos os membros de EPS tem tarefas específicas sobre as suas resposabilidades.
-Scrum Master -> Gerenciamnto e Atualização do plano de riscos.
+Decidimos desenvolver as funcionalidades do sprint goal pelo fato de termos os protótipos dessas telas já desenvolvido, então fica mais fácil abstrair e desenvolver um front-end do projeto.
+Todos os membros de EPS tem tarefas específicas sobre as suas responsabilidades.
+Scrum Master -> Gerenciamento e Atualização do plano de riscos.
 Product Owner -> Contato com cliente e atualizar o TAP.
 Arquiteto -> Desenho dos microsserviços.
 Devops -> Documento das ferramentas.

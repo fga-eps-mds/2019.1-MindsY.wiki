@@ -5,6 +5,8 @@ Data|Versão|Descrição|Autor
 18/04/2019|1.1.1|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.1.2|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.1.3|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.1.3|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 
 ## Resumo
@@ -20,7 +22,7 @@ Essa sprint é a iniciação do projeto, deve ser feito uma reunião com a clien
 
 ## Estratégia
 
-O objetivo será obter métricas do conhecimento da equipe como um todo para podermos conhecer melhor as limitações e planejarmos a busca por aprendizagem nessessária para a realização do projeto. Além disso é esperado para essa sprint a documentação dos riscos bem como as formas que o time planeja contorná-los.
+O objetivo será obter métricas do conhecimento da equipe como um todo para podermos conhecer melhor as limitações e planejarmos a busca por aprendizagem necessária para a realização do projeto. Além disso é esperado para essa sprint a documentação dos riscos bem como as formas que o time planeja contorná-los.
 
 ## Quais issues serão feitas?
 

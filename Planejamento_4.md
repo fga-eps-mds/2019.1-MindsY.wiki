@@ -3,6 +3,8 @@ Data|Versão|Descrição|Autor
 16/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 17/04/2019|1.1.0|Atualização da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 17/04/2019|1.1.1|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.1.2|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 
@@ -13,9 +15,9 @@ Data|Versão|Descrição|Autor
 
 ## O que pode ser feito nessa sprint?
 
-Decidimos desenvolver a funcionalidade do sprint goal pelo fato de termos definido o banco de dados então seria mais fácil desenvolver o back-end para cadastro do usuário(psicólogo), também temos os prótipos dessas telas já desenvolvido, então será otimizado abstrair e desenvolver um front-end do cadastro do psicólogo.
-Todos os membros de EPS tem tarefas específicas sobre as suas resposabilidades.
-Scrum Master -> Gerenciamnto e Atualização do plano de riscos.
+Decidimos desenvolver a funcionalidade do sprint goal pelo fato de termos definido o banco de dados então seria mais fácil desenvolver o back-end para cadastro do usuário(psicólogo), também temos os protótipos dessas telas já desenvolvido, então será otimizado abstrair e desenvolver um front-end do cadastro do psicólogo.
+Todos os membros de EPS tem tarefas específicas sobre as suas responsabilidades.
+Scrum Master -> Gerenciamento e Atualização do plano de riscos.
 Product Owner -> Canvas e atualização do backlog.
 Arquiteto -> Corrigir falhas no banco de dados.
 Devops -> Integração continua.
@@ -41,7 +43,7 @@ Estamos monitorando a semana e notamos que é uma semana menos desocupada do que
 * #60 Acompanhamento e gerenciamento da equipe 
 * #61 Definir Stages da IC de Angular
 * #62 Versionar modelo físico do banco de dados
-* #63 Estudar Google Gloud Platform
+* #63 Estudar Google Cloud Platform
 
 ## Como o trabalho poderá ser feito?
 

@@ -4,6 +4,8 @@ Data|Versão|Descrição|Autor
 18/04/2019|1.1.0|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.1.1|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
 18/04/2019|1.1.2|Adição de hyperlinks|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.1.3|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 
@@ -28,8 +30,8 @@ Para essa sprint pretendemos certificar que o time de MDS alcançou a correta co
 * #27 Criar Product Backlog.
 * #28 Criar protótipo de baixa e alta fidelidade.
 * #29 Versionar documentos da wiki.
-* #30 Criar tabela para pesquiasa do custo de produção do projeto.
-* #31 Criar modelagem do bancod e dados para o projeto.
+* #30 Criar tabela para pesquisa do custo de produção do projeto.
+* #31 Criar modelagem do banco de dados para o projeto.
 * #32 Criar visão lógico e de deploy.
 * #33 Criar documento de versionamento.
 * #35 Criar planilha para preenchimento de datas de provas.
