@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 23/04/2019|1.1.0|Revisao|[João Carlos](https://github.com/joao4018)
-
+22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 
 ## Resumo
