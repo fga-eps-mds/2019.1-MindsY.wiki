@@ -172,7 +172,7 @@ De acordo com a seção que contém as tabelas de classificação de probabilida
 
 ![](https://imgur.com/9PAP9Xb.png)
 
-<a name="relacao-resposta"></a>
+
 ## Relação de impacto do projeto e resposta adequada
 
 ![](https://imgur.com/yu0vnzJ.png)
