@@ -25,7 +25,7 @@ Data|Versão|Descrição|Autor
 
 ## Análise do Scrum Master
 
-O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scrum master na sexta e sábado mas mesmo assim a equipe conseguiu progredir bastante com o desenvolvimento do projeto e finalizar as entregas planejadas durate a sprint planning. Algumas dificuldades com as tecnologias ainda são notáveis por parte de MDS mas o time de EPS continuou com o auxílio nas dúvidas que surgiram. 
+O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scrum master na sexta e sábado mas mesmo assim a equipe conseguiu progredir bastante com o desenvolvimento do projeto e finalizar as entregas planejadas durante a sprint planning. Algumas dificuldades com as tecnologias ainda são notáveis por parte de MDS mas o time de EPS continuou com o auxílio nas dúvidas que surgiram. 
 
 ## Burndown
 
@@ -45,7 +45,7 @@ Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apen
 
 [![](https://i.imgur.com/1dKENRI.png)](https://i.imgur.com/1dKENRI.png)
 
-Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxíliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
+Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
 
 ### EPS
 
