@@ -87,7 +87,7 @@ Riscos = 85 + 55 = 140 pontos.
 
 
 ## Análise e medidas tomadas
-
+Como planejado para essa sprint, conseguimos reduzir os riscos negativos que atrasam o progresso do projeto, houve uma redução substancial de 89 pontos nos riscos negativos, entretanto pode-se notar também uma queda de 25 pontos nos riscos positivos, como conclusão podemos afirmar que a diminuição dos riscos negativos se sobressaiu frente aos riscos positivos, se conseguirmos manter esse ritmos podemos ter uma boa perspectiva para o futuro do projeto.
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
