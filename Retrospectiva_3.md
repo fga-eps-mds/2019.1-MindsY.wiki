@@ -1,28 +1,30 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 13/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Quais os pontos positivos?
-* Tutorial para ajudar os membros de MDS
-* Ajuda entre os membros
+* Tutorial para ajudar os membros de MDS.
+* Ajuda entre os membros.
 * Ajuda do Daniel e Pedro no desenvolvimento.
-* Comprometimento
-* Eterna busca do conhecimento
+* Comprometimento.
+* Eterna busca do conhecimento.
 * Evolução em aprendizado, produto e comunicação.
 * Pareamento.
 * Disseminação de conhecimento.
 * Mais participação na daily.
 
 ## Quais os pontos negativos?
-* Dificiuldade na configuração do ambiente.
+* Dificuldade na configuração do ambiente.
 * Entregas com pendência(task).
 * Redução das horas trabalhadas.
-* Semana com pouco tempo
+* Semana com pouco tempo.
 * Semana de provas.
 * Membros desesperados com a introdução dos códigos.
 * 2 membros doentes.
 * Falta de conhecimento.
-* Atrasdo para começar a desenvolver as issues. 
+* Atrasado para começar a desenvolver as issues. 
   
 
 ## O que pode ser melhorado?
@@ -35,7 +37,7 @@ Data|Versão|Descrição|Autor
 ## Ações a ser tomadas para a próxima sprint:
 * Estudar mais.
 * Começar desenvolver mais cedo.
-* preencher as tabelas de métricas diariamente.
+* Preencher as tabelas de métricas diariamente.
 * Utilizar o docker.
 * Arrumar o docker.
-* Comprometimento do devops nas reuniões.
+* Comprometimento do Devops nas reuniões.

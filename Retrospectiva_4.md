@@ -1,12 +1,14 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
+22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)/Filipe
+25/04/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 
 ## Quais os pontos positivos?
 * Comunicação entre EPS e MDS
 * Sprint Review feita de forma remota
-* Backend melhor de ser trabalhado
+* Back-end melhor de ser trabalhado
 * Melhor entendimento da equipe em relação à tecnologia
 * Esforço da equipe de MDS
 * Pareamento
@@ -25,7 +27,7 @@ Data|Versão|Descrição|Autor
 * Dificuldades com CSS
 
 ## O que pode ser melhorado?
-* Maior comprometimento nas dailys
+* Maior comprometimento nas dailies
 * Problemas gerais podem ser falados no grupo para todos ficarem cientes
 * Tentar deixar mais claras as issues 
 * Separar issues de front-end e back-end

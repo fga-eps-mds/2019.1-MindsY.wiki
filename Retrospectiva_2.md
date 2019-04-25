@@ -2,16 +2,18 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 06/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 07/04/2019|1.1.0|Ajustes|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.1.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Quais os pontos positivos?
 
-* Comunicação
-* Tempo de trabalho
-* Dedicação
-* Estudo das tecnologias
-* Redução das faltas em dailys
-* Comprometimento
-* Protótipo bom
+* Comunicação.
+* Tempo de trabalho.
+* Dedicação.
+* Estudo das tecnologias.
+* Redução das faltas em dailies.
+* Comprometimento.
+* Protótipo bom.
 
 ## Quais os pontos negativos?
  
@@ -19,13 +21,13 @@ Data|Versão|Descrição|Autor
 * Atraso do protótipo(incompleto).
 * Tempo corrido.
 * Conhecimento insuficiente.
-* Utilização do zenhub.
+* Utilização do Zenhub.
   
 
 ## O que pode ser melhorado?
 
 * Preenchimento das planilhas, 
-* Acompanhemnto das issues.
+* Acompanhamento das issues.
 * Definição de tarefas das issues.
 
 
