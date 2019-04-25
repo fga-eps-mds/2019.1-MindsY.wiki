@@ -2,6 +2,8 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 13/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 14/04/2019|1.1.0|Atualizando|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.1.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 
 ## Resumo
@@ -24,7 +26,7 @@ Data|Versão|Descrição|Autor
 ## Análise do Scrum Master
 
 Por optarmos reduzir os pontos para chegarmos mais próximo do nosso velocity, foi um ponto certeiro para atingirmos 100% de entrega, a semana da sprint 3 para os membros de MDS e EPS estava sendo um pouco conturbada por ter muitas provas e entrega de trabalhos durante essa semana, a quantidade de pontos foi realmente menor mas foi melhor que não tivemos nenhum membro sobrecarregado.
-Tivemos muita dedicação dos membros de MDS, depois de terem se assustado no primeiro contato coma técnologia eles buscaram conhecer mais sobre ela e desenvolver as issues com êxito, os pareamentos também foram de grande relevância houve uma disseminação de conhecimento entre os membros, se destacaram o Daniel no Back-end e o Pedro no Front-end, ajudaram todos os outros membros da equipe e os ensinaram sobre a técnologia.
+Tivemos muita dedicação dos membros de MDS, depois de terem se assustado no primeiro contato coma tecnologia eles buscaram conhecer mais sobre ela e desenvolver as issues com êxito, os pareamentos também foram de grande relevância houve uma disseminação de conhecimento entre os membros, se destacaram o Daniel no Back-end e o Pedro no Front-end, ajudaram todos os outros membros da equipe e os ensinaram sobre a tecnologia.
 
 
 ## Burndown
@@ -46,13 +48,13 @@ Mais pontos que nosso velocity, com pouca pendência, apenas a utilização de b
 
 [![](./images/MDSHoras3.jpg)](./image/MDSHoras3.jpg)
 
-Todos membros cumpriram com as horas acordadas de no mínimo de 8 horas, o Daniel se destacou no pareamento apresentando ter adquirido mais conhecimento e também ter o disseminado entre o trio que ele compunha, cumpriu 26 horas de trabalho nessa sprint, a Débora contou para a equipe que esta aprendendendo sobre microsserviços na estágio cumpriu 18 horas de trabalho e estudo e dessas 18 horas, 6 foram focados em docker e microsserviços será de grande ajuda para o devops e a arquiteta nas próximas sprints, outro membro que demonstrou muito conhecimento em uma área foi o Pedro trouxe muita informação para a equipe sobre front-end e também se mostrou muito disposto em ensinar o que sabia durante o pareamento.
+Todos membros cumpriram com as horas acordadas de no mínimo de 8 horas, o Daniel se destacou no pareamento apresentando ter adquirido mais conhecimento e também ter o disseminado entre o trio que ele compunha, cumpriu 26 horas de trabalho nessa sprint, a Débora contou para a equipe que esta aprendendo sobre microsserviços na estágio cumpriu 18 horas de trabalho e estudo e dessas 18 horas, 6 foram focados em docker e microsserviços será de grande ajuda para o devops e a arquiteta nas próximas sprints, outro membro que demonstrou muito conhecimento em uma área foi o Pedro trouxe muita informação para a equipe sobre front-end e também se mostrou muito disposto em ensinar o que sabia durante o pareamento.
 
 ### EPS
 
 [![](./images/EPSHoras3.jpg)](./image/EPSHoras3.jpg)
 
-Os membros de EPS não demonstraram tanto empenho com o projeto nessa sprint, 2 membros não conseguiram bater a quantidade mínima de horas e tivemos o primeiro caso de membro ocioso, nosso Product Owner(Matheus), foi notável uma falha no planejamento já que em apenas 1:58 ele desenvolveu o que deveria ser desenvolvido por ele nessa semana, provavelmente ele não teve tempo, mas o ídeal seria completar essas 8 horas com estudo das técnologias já que tem pouca experiência com flas e angular, trabalharemos mais nisso para que não tenhamos outro caso.
+Os membros de EPS não demonstraram tanto empenho com o projeto nessa sprint, 2 membros não conseguiram bater a quantidade mínima de horas e tivemos o primeiro caso de membro ocioso, nosso Product Owner(Matheus), foi notável uma falha no planejamento já que em apenas 1:58 ele desenvolveu o que deveria ser desenvolvido por ele nessa semana, provavelmente ele não teve tempo, mas o ideal seria completar essas 8 horas com estudo das tecnologias já que tem pouca experiência com flas e angular, trabalharemos mais nisso para que não tenhamos outro caso.
 
 ## Quadro de conhecimento
 
@@ -83,7 +85,7 @@ RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que 
 RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
 RP2.14|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
 RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
-RN4.2|Desiteresse do cliente ou cliente ocupado|Product Owner(Matheus) ansioso e sentiu que o trabalho da sprint não foi bom, por não conseguir exercer 100% do que ele havia planejado|João Carlos|Matheus|Aceitar
+RN4.2|Desinteresse do cliente ou cliente ocupado|Product Owner(Matheus) ansioso e sentiu que o trabalho da sprint não foi bom, por não conseguir exercer 100% do que ele havia planejado|João Carlos|Matheus|Aceitar
 
 Riscos Negativos = 25+40+24+24+15+6+40 = 174 Pontos
 Riscos Positivos = 15+25+40 = 80 Pontos
@@ -91,7 +93,7 @@ Riscos = 174 + 80 = 254 Pontos
 
 ## Análise e medidas tomadas
 
-Tivemos uma potuação alta de impacto no nosso projeto um total de 254 pontos, o aspecto positivo é 80 deles ajudaram o nosso desenvolvimento e vamos trabalhar para reduzir os riscos negativos para a próxima sprint.
+Tivemos uma pontuação alta de impacto no nosso projeto um total de 254 pontos, o aspecto positivo é 80 deles ajudaram o nosso desenvolvimento e vamos trabalhar para reduzir os riscos negativos para a próxima sprint.
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
@@ -104,7 +106,7 @@ RN2.11|Ocorrido|Acompanhamento e sempre correndo atrás do membro faltante para 
 RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando os a desenvolver o Mindsy
 RP2.14|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando os a desenvolver o Mindsy
 RP2.17|Ocorrido|Continuar com respostas rápidas para ajudar a equipe|Conhecimento dos membros de MDS subiu
-RN4.2|Monitorando|Cliente ainda não responde nossas mensagens|Devemos continuar trabalhando mesmo sem validações do cliente.
+RN4.2|Monitorando|Cliente ainda não responde nossas mensagens|Devemos continuar trabalhando mesmo sem validações do cliente
 
 
 

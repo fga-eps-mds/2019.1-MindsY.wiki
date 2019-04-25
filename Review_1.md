@@ -2,7 +2,9 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 30/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 31/03/2019|1.1.0|Atualizando Burndown|[João Carlos](https://github.com/joao4018)
-12/04/2019|1.2.0|Atualizando dados(Méticas)|[João Carlos](https://github.com/joao4018)
+12/04/2019|1.2.0|Atualizando dados(Métricas)|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.2.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 ***
@@ -10,7 +12,7 @@ Data|Versão|Descrição|Autor
 |---|---|---|---|
 |#09|João Carlos|8|Entregue|
 |#10|EPS/MDS|1|Entregue|
-|#11|FIlipe, Matheus|9|Entregue|
+|#11|Filipe, Matheus|9|Entregue|
 |#12|Amanda|2|Entregue|
 |#13|Amanda|8|Entregue|
 |#15|Matheus|1|Entregue|
@@ -58,16 +60,16 @@ Soma das médias
 
 ## Gerenciamento de riscos
 
-* Requisitos definidos pela Juliana(Alteração do escopo) | Insiginficante - média = (3,Verde)
-* Abandodo de membro do equipe | Grande - Média = (24, Vermelho)
+* Requisitos definidos pela Juliana(Alteração do escopo) | Insignificante - média = (3,Verde)
+* Abandono de membro do equipe | Grande - Média = (24, Vermelho)
 * Tempo | Grande - Provável = (64, Vermelho)
-* Faltas em dailys | Baixa - Alta (10, Amarelo)
+* Faltas em dailies | Baixa - Alta (10, Amarelo)
 * Faltas em reunião | Grande - Baixa = (16, Amarelo)
 * atraso de entrega | Alto - Baixa  = (10, Amarelo)
 
 Total = 127 Pontos de Risco
 
-Apesar de termos mítigado o risco em alguns aspectos, durante essa sprint surgiram novos que
+Apesar de termos mitigado o risco em alguns aspectos, durante essa sprint surgiram novos que
 devemos gerenciá-los para reduzir para a próxima sprint.
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)

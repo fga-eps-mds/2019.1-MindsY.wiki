@@ -3,6 +3,8 @@ Data|Versão|Descrição|Autor
 27/03/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 31/03/2019|1.1.0|Adição Burndown|[João Carlos](https://github.com/joao4018)
 01/04/2019|1.2.0|Atualizando Métricas|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.2.1|Revisão|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 ***
@@ -51,7 +53,7 @@ Somas das médias.
 ## Gerenciamento de riscos
 
 * Contato com cliente | Grande - Baixa = (16, Amarelo)
-* Abandodo de membro do equipe | Grande - Provável = (64, Vermelho)
+* Abandono de membro do equipe | Grande - Provável = (64, Vermelho)
 * Falta em reunião | Grande - Baixa = (16, Amarelo)
 
 Total = 96 Pontos de risco.

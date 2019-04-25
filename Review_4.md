@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
-23/04/2019|1.1.0|Revisao|[João Carlos](https://github.com/joao4018)
+23/04/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -25,11 +25,11 @@ Data|Versão|Descrição|Autor
 
 ## Análise do Scrum Master
 
-O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scrum master na sexta e sábado mas mesmo assim a equipe conseguiu progredir bastante com o desenvolvimento do projeto e finalizar as entregas planejadas durate a sprint planning. Algumas dificuldades com as tecnologias ainda são notáveis por parte de MDS mas o time de EPS continuou com o auxílio nas dúvidas que surgiram. 
+O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scrum master na sexta e sábado mas mesmo assim a equipe conseguiu progredir bastante com o desenvolvimento do projeto e finalizar as entregas planejadas durante a sprint planning. Algumas dificuldades com as tecnologias ainda são notáveis por parte de MDS mas o time de EPS continuou com o auxílio nas dúvidas que surgiram. 
 
 ## Burndown
 
-O formato atípico do grafico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS e alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção, trabalharemos nisso para as futuras sprints.
+O formato atípico do gráfico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS e alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção, trabalharemos nisso para as futuras sprints.
 
 [![](https://i.imgur.com/neOE3sf.png)](https://i.imgur.com/neOE3sf.png)
 
@@ -94,7 +94,7 @@ ID do risco|Status|Descrição|Lições de gerenciamento de risco
 RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
 RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
-RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
+RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Retrospectiva feita por PO e Devops
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
