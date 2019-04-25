@@ -2,7 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 23/04/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
-
+25/04/2019|1.2.0|Revisão / Adicionando texto em análise|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 
 ## Resumo
@@ -45,7 +45,7 @@ Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apen
 
 [![](https://i.imgur.com/1dKENRI.png)](https://i.imgur.com/1dKENRI.png)
 
-Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxíliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
+Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
 
 ### EPS
 
@@ -87,14 +87,19 @@ Riscos = 85 + 55 = 140 pontos.
 
 
 ## Análise e medidas tomadas
-
+Como planejado para essa sprint, conseguimos reduzir os riscos negativos que atrasam o progresso do projeto, houve uma redução substancial de 89 pontos nos riscos negativos, entretanto pode-se notar também uma queda de 25 pontos nos riscos positivos, como conclusão podemos afirmar que a diminuição dos riscos negativos se sobressaiu frente aos riscos positivos, se conseguirmos manter esse ritmos podemos ter uma boa perspectiva para o futuro do projeto.
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
 RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
+<<<<<<< HEAD
 RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
 RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Retrospectiva feita por PO e Devops
+=======
+RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando-os a desenvolver o Mindsy
+RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
+>>>>>>> 5c5c3b01b8557df0a8a6e5ac567061b7147b940a
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
