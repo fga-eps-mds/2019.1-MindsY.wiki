@@ -86,7 +86,9 @@ RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhec
 RN4.2|Desiteresse do cliente ou cliente ocupado|Product Owner(Matheus) ansioso e sentiu que o trabalho da sprint não foi bom, por não conseguir exercer 100% do que ele havia planejado|João Carlos|Matheus|Aceitar
 
 Riscos Negativos = 25+40+24+24+15+6+40 = 174 Pontos
+
 Riscos Positivos = 15+25+40 = 80 Pontos
+
 Riscos = 174 + 80 = 254 Pontos
 
 ## Análise e medidas tomadas
