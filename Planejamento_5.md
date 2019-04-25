@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.1.0|Tópico "o que pode ser feito"|[João Carlos](https://github.com/joao4018)
 
 
 ## Resumo
@@ -12,12 +13,13 @@ Data|Versão|Descrição|Autor
 
 ## O que pode ser feito nessa sprint?
 
-Decidimos desenvolver a funcionalidade do sprint goal pelo fato de termos definido o banco de dados então seria mais fácil desenvolver o back-end para cadastro do usuário(psicólogo), também temos os protótipos dessas telas já desenvolvido, então será otimizado abstrair e desenvolver um front-end do cadastro do psicólogo.
+Decidimos desenvolver a funcionalidade do sprint goal por termos ambas as partes feitas do back e do front, faltando apenas a comunicação entre elas para que a funcionalidade esteja completamente desenvolvida, tanto de cadastro quanto de login.
+O grupo em geral está se preparando para a Release 1, então estamos desenvolvendo a apresentação e tentando passar os conhecimentos de cada papel para os membros de MDS, que já conhecem as responsabilidades desses papeis.
 Todos os membros de EPS tem tarefas específicas sobre as suas responsabilidades.
-Scrum Master -> Gerenciamento e Atualização do plano de riscos.
-Product Owner -> Canvas e atualização do backlog.
-Arquiteto -> Corrigir falhas no banco de dados.
-Devops -> Integração continua.
+Scrum Master -> Gerenciamento e criação da análise da sprint.
+Product Owner -> Criação da análise da sprint, atualizar identidade do produto.
+Arquiteto -> Comunicar o banco de dados com o back-end.
+Devops -> Monitoramento da equipe de MDS para a realização da comunicação entre front e back.
 
 ## Estratégia
 
