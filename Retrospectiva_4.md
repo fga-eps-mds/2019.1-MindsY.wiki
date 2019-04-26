@@ -4,7 +4,6 @@ Data|Versão|Descrição|Autor
 25/04/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
 
 
-
 ## Quais os pontos positivos?
 * Comunicação entre EPS e MDS.
 * Sprint Review feita de forma remota.
@@ -34,6 +33,7 @@ Data|Versão|Descrição|Autor
 * Dedicação maior no início da semana.
 
 ## Ações a ser tomadas para a próxima sprint:
+* Comprometimento com a Daily.
 * Comprometimento maior da equipe .
 * Continuar a busca por conhecimento.
 * Melhor planejamento das equipes.
