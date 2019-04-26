@@ -4,6 +4,8 @@ Data|Versão|Descrição|Autor
 23/04/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
 25/04/2019|1.2.0|Revisão / Adicionando texto em análise|[Matheus Filipe](https://github.com/MatheusFilipe95)
 25/04/2019|1.3.0|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.3.1|Adicionando velocity|[João Carlos](https://github.com/joao4018)
+
 
 
 
@@ -36,7 +38,7 @@ O formato atípico do gráfico do burndown se justifica pela ausência do uso da
 [![](https://i.imgur.com/neOE3sf.png)](https://i.imgur.com/neOE3sf.png)
 
 ## Velocity 
-
+Velocity: 55
 Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apenas uma issue não fechada, com alguma pendência.
 
 [![](https://i.imgur.com/1b7HIdK.png)](https://i.imgur.com/1b7HIdK.png)
