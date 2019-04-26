@@ -3,6 +3,8 @@ Data|Versão|Descrição|Autor
 22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 23/04/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
 25/04/2019|1.2.0|Revisão / Adicionando texto em análise|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.3.0|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
+
 
 
 ## Resumo
@@ -66,6 +68,17 @@ Somas das médias.
 
 [![](https://i.imgur.com/W6wFkuZ.png)](https://i.imgur.com/W6wFkuZ.png)
 
+## Quadro de Daily
+
+Tivemos uma queda na presença da daily na sprint 3, nossa meta era subir a presença novamente, mirando sempre em 90%.
+
+[![](./images/dailySprint4.jpg)](./image/dailySprint4.jpg)
+
+32 presenças / 13 faltas
+Porcentagem de presença: 71,1%
+
+Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos, porém algo curioso se repetiu, 0 presenças na daily de quarta feira, que por sinal é a única da semana que é presencial, decidimos mantela com a esperança de que a adesão dela na próxima sprint fosse maior como acordado com os membros. 
+
 ## Gerenciamento de riscos
 
 
@@ -93,13 +106,8 @@ ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
 RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
-<<<<<<< HEAD
-RN2.13|Ocorrido|Falta de planejamento para a distribuição de tarefas|Membros sem ter o que fazer
-RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Retrospectiva feita por PO e Devops
-=======
 RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando-os a desenvolver o Mindsy
 RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
->>>>>>> 5c5c3b01b8557df0a8a6e5ac567061b7147b940a
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
