@@ -64,7 +64,7 @@ Um reflexo do esforço de MDS é a soma das médias terem aumentado em 3.4, cheg
 Somas das médias.
 |MDS|EPS|
 |---|---|
-|21|24.2|
+|21|28|
 
 [![](./images/conhecimento2.jpg)](./image/conhecimento2.jpg)
 

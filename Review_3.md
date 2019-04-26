@@ -64,7 +64,7 @@ Os membros MDS continuam o empenho e estão cada vez mais próximos do conhecime
 Somas das médias.
 |MDS|EPS|
 |---|---|
-|21.6|24.2|
+|21.6|28.0|
 
 [![](./images/conhecimento3.jpg)](./image/conhecimento3.jpg)
 

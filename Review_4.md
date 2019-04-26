@@ -59,7 +59,7 @@ O trabalho dos membros de EPS ficou um pouco divido entre alguns membros trabalh
 
 ## Quadro de conhecimento
 
-Nessa sprint podemos notar um crescimento significativo no conhecimento de EPS que subiu quase 4 pontos na média do conhecimento desde a sprint passada isso se deve pelo estudo de alguns membros como a Amanda e o Felipe que tiveram que estudar tecnologias para fornecer treinamentos para MDS. Por outro lado o time de MDS teve um crescimento pequeno desde a sprint passada elevando sua média em apenas 1 ponto.
+EPS continua parado no conhecimento com uma soma das médias de 28. Por outro lado o time de MDS teve um crescimento pequeno desde a sprint passada elevando sua média em 1 ponto.
 
 
 Somas das médias.
