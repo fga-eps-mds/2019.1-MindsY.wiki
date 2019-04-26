@@ -40,4 +40,5 @@ Data|Versão|Descrição|Autor
 * Preencher as tabelas de métricas diariamente.
 * Utilizar o docker.
 * Arrumar o docker.
+* Comprometimento com a Daily.
 * Comprometimento do Devops nas reuniões.

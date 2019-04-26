@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 13/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 14/04/2019|1.1.0|Atualizando|[João Carlos](https://github.com/joao4018)
 25/04/2019|1.1.1|Revisão|[João Carlos](https://github.com/joao4018)
-
+25/04/2019|1.2.1|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
 
 
 ## Resumo
@@ -67,6 +67,17 @@ Somas das médias.
 |21.6|24.2|
 
 [![](./images/conhecimento3.jpg)](./image/conhecimento3.jpg)
+
+## Quadro de Daily
+
+Apesar de termos uma boa porcentagem na sprint 2, queríamos chegar a uma porcentagem de 90% para garantir que todos os membros tinham ciência do que estava acontecendo com os colegas de equipe durante a sprint.
+
+[![](./images/dailySprint3.jpg)](./image/dailySprint3.jpg)
+
+33 presenças / 12 faltas
+Porcentagem de presença: 73,3%
+
+Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos.
 
 
 ## Gerenciamento de riscos

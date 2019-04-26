@@ -22,12 +22,14 @@ Data|Versão|Descrição|Autor
 * Tempo corrido.
 * Conhecimento insuficiente.
 * Utilização do Zenhub.
+* Falta em dailies.
   
 
 ## O que pode ser melhorado?
 
 * Preenchimento das planilhas, 
 * Acompanhamento das issues.
+* Presença de 90% nas dailies.
 * Definição de tarefas das issues.
 
 
@@ -36,3 +38,4 @@ Data|Versão|Descrição|Autor
 * Melhorar o planejamento.
 * Comprometimento com as datas.
 * Começar a parte de codificação.
+* Comprometimento com a Daily.

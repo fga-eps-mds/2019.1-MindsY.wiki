@@ -3,6 +3,7 @@ Data|Versão|Descrição|Autor
 07/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 14/04/2019|1.1.0|Adicionando métricas de horas trabalhadas|[João Carlos](https://github.com/joao4018)
 25/04/2019|1.1.1|Revisão|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.2.1|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -67,7 +68,16 @@ Somas das médias.
 
 [![](./images/conhecimento2.jpg)](./image/conhecimento2.jpg)
 
+## Quadro de Daily
 
+Como estávamos abaixo de 70% e foi um ponto que foi discutido na reunião da sprint 1, o risco e o problema com a falta nas dailies decidimos que nossa meta era subir essa porcentagem.
+
+[![](./images/dailySprint2.jpg)](./image/dailySprint2.jpg)
+
+37 presenças / 8 faltas
+Porcentagem de presença: 82,2%
+
+Foi uma grande melhora para a sprint 2.
 
 ## Gerenciamento de riscos
 
