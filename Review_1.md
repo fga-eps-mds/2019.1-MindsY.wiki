@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 31/03/2019|1.1.0|Atualizando Burndown|[João Carlos](https://github.com/joao4018)
 12/04/2019|1.2.0|Atualizando dados(Métricas)|[João Carlos](https://github.com/joao4018)
 25/04/2019|1.2.1|Revisão|[João Carlos](https://github.com/joao4018)
+25/04/2019|1.3.1|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
 
 
 ## Resumo
@@ -57,6 +58,15 @@ Soma das médias
 |17.6|22.6|
 
 [![](./images/conhecimento1.jpg)](./image/conhecimento1.jpg)
+
+## Quadro de Daily
+
+Ainda não tínhamos definido a daily na segunda, por isso todas as faltas, porém não foi contabilizado para nossas métricas.
+
+[![](./images/dailySprint1.jpg)](./image/dailySprint1.jpg)
+
+25 presenças / 11 faltas
+Porcentagem de presença: 69,4%
 
 ## Gerenciamento de riscos
 
