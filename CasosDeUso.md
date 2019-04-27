@@ -5,6 +5,7 @@
 |26/04/2019|0.2.0|Adicionando tópico 3|Daniel de Sousa|
 |26/04/2019|0.3.0|Adicionando tópico 2|Lude Ribeiro|
 |27/04/2019|0.4.0|Adicionando tópicos 6 e 7|Débora Vilela|
+|27/04/2019|0.5.0|Adicionando tópicos 4 e 5|Débora Vilela, Nathália Lorena, Pedro Miranda e Lude Ribeiro|
 ---
 
 ## 1.Introdução
@@ -51,7 +52,50 @@ Nome do caso de uso|Efetuando Login|
 
 ## 4. Caminhos da side-bar
 
+|Nome do caso de uso|Caminhos da side-bar|
+|---|---|
+|Caso de uso geral|-|
+|Ator principal|Psicólogo|
+|Atores Secundários|-|
+|Resumo|Este caso de uso descreve as etapas percorridas por um psicólogo para utilizar a side-bar|
+|Pré-condição|Estar logado|
+|Pós-condição|-|
+|Ações do ator|Ações do sistema|
+|1.Home|-|
+|-|2.Redirecionar o usuário para a página principal|
+|3.Pacientes|-|
+|-|4.Abre as opções Geral e Novo|
+|5.Geral|-|
+|-|6.DIsponibiliza a lista de pacientes|
+|7.Novo|-|
+|-|8.Disponibiliza opções de criar novo teste e novo paciente|
+|9.Estatísticas|-|
+|-|10.Redireciona para a aba de estatíticas|
+
+---
+
 ## 5. Caminhos da nav-bar
+
+|Nome do caso de uso|Caminhos da side-bar|
+|---|---|
+|Caso de uso geral|-|
+|Ator principal|Psicólogo|
+|Atores Secundários|-|
+|Resumo|Este caso de uso descreve as etapas percorridas por um psicólogo para utilizar a nav-bar|
+|Pré-condição|Estar logado|
+|Pós-condição|-|
+|Ações do ator|Ações do sistema|
+|1.Logo|-|
+|-|2.Redireciona para o repositório no Github|
+|3.Ícone de perfil|-|
+|-|4.Disponibiliza opções de ver perfil, editar perfil e log out|
+|5.Ver perfil|-|
+|-|6.Redireciona para a aba de visualização de perfil|
+|7.Editar perfil|-|
+|-|8.Redireciona para a aba de editar perfil|
+|9.Log out|-|
+|-|10.Redireciona para a tela de login|
+
 
 ## 6. Visualizar perfil de usuário
 
