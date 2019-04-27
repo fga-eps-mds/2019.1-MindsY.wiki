@@ -19,6 +19,7 @@ Felizmente para essa sprint as equipes tanto de MDS quanto de EPS estão com a s
 
 ## Quais issues serão feitas?
 
+* #82 Criar instância do banco de dados na Google Cloud Platform
 * #78 Realizar planejamento e análise das sprints 0, 1, 2, 3 e 4
 * #76 Acompanhamento e gerenciamento da equipe 
 * #75 Estabelecer comunicação do back-end com o banco de dados real
@@ -35,6 +36,7 @@ Trabalho bem distribuido entre as equipes de MDS e EPS para o fechamento da prim
 
 |Issue|Membros|Pontos|
 |---|---|---|
+|#82|Amanda|5|
 |#78|João Carlos, Matheus|13|
 |#76|João Carlos|5|
 |#75|Amanda|8|
