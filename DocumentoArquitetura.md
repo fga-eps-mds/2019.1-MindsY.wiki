@@ -12,6 +12,7 @@
 |13/04/2019|0.8.0|Criando a visão lógica do sistema|Amanda Pires|
 |16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
 |23/04/2019|1.0.0|Alterando tópico 2|Débora Vilela|
+|27/04/2019|1.0.1|Retirando tópico visão de casos de uso|Daniel de Sousa|
 ---
 
 ## Documento de Arquitetura
@@ -144,26 +145,7 @@ Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve 
 <p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios neuropsicológicos. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
 </p> 
 
-
-
-
-### 4. Visão de caso de uso
-
-#### 4.1. Atores
-<p align="justify">
-Os atores do projeto em geral são: paciente e psicólogo. O psicólogo irá conduzir toda a operação do software. O usuário interage com todas as interfaces disponíveis para iniciar e monitorar todas as operações do aplicativo.
-</p>
-
-#### 4.2. Realização de caso de uso
-<p align="justify">
-Uma ideia inicial que representa o interação dos  atores com o projeto está representado a seguir na figura 1.1.
-</p>
-
-<p align="center">
-  <img width="460" height="300" src="./images/caso-de-uso.jpg">
-</p>
-
-### 5. Visão lógica
+### 4. Visão lógica
 
 A visão lógica engloba todos os componentes presentes no sistema assim como suas comunicações.
 
@@ -171,7 +153,7 @@ A visão lógica engloba todos os componentes presentes no sistema assim como su
   <img src="./images/desenho-microservices.png">
 </p>
 
-### 6. Visão de dados
+### 5. Visão de dados
 
 Diagrama Lógico (DL):
 
@@ -185,7 +167,7 @@ DL-V3
   <img src="./images/logico-v3.png">
 </p>
 
-### 7. Visão de deploy
+### 6 Visão de deploy
 
 O deploy das imagens docker dos microsserviços será feito na Google Cloud Platform por meio do Travis CI.
 
