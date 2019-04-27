@@ -2,6 +2,7 @@
 |----|------|---------|-----|
 |26/04/2019|0.0.1|Criação do documento|Daniel de Sousa|
 |26/04/2019|0.1.0|Adicionando tópico 1|Daniel de Sousa|
+|26/04/2019|0.1.0|Adicionando tópico 3|Daniel de Sousa|
 ---
 
 ## 1.Introdução
@@ -14,17 +15,20 @@ Este documento apresenta uma visão geral dos casos de uso do software Mindsy, r
 ## 3. Efetuando o login
 Nome do caso de uso|Efetuando Login|
 |---|---|
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
-|||
+|Caso de Uso Geral||
+|Ator Principal|Psicólogo|
+|Atores Secundários|-|
+|Resumo|Este caso de uso descreve as etapas percorridas por um psicólogo para fazer o login|
+|Pré-condição|O psicólogo deve estár cadastrado|
+|Pós-condição|-|
+|Ações do ator|Ações do Sistema|
+|1. Preencher campos com CRP e senha do psicólogo||
+||2. Verificar o crp e a senha cadastrada|
+|3. Solicitar redefinição de senha||
+||4. Mandar um e-mail para redefinição e atualizar senha|
+|5. Criar uma conta cacso não for registrado|||
+||6. Redirecionar o psicólogo para a aba de cadastro|
+---
 
 ## 4. Caminhos da side-bar
 

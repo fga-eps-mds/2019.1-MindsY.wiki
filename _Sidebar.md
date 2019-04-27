@@ -32,6 +32,7 @@
 * [Backlog do Produto](Backlog)
 * [Protótipo de Baixa Fidelidade](PrototipoBaixaFidelidade)
 * [Protótipo de Alta Fidelidade](PrototipoAltaFidelidade)
+* [Casos de uso](CasosDeUsos)
 
 ***
 
