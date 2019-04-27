@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
+25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)/[João Carlos](https://github.com/joao4018)
+26/04/2019|1.0.1|Correção na coleta de métricas|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -92,14 +93,14 @@ Nivel conhecimento total: 40,6
 #### Sprint 01
 
 Nível de conhecimento MDS: 18,2   
-Nível conhecimento EPS: 22,6   
-Nivel conhecimento total: 40,8
+Nível conhecimento EPS: 25,2   
+Nivel conhecimento total: 43,4
 
 #### Sprint 02
 
 Nível de conhecimento MDS: 21    
-Nível conhecimento EPS: 24,2    
-Nivel conhecimento total: 45,2
+Nível conhecimento EPS: 28    
+Nivel conhecimento total: 49
 
 #### Sprint 03
 
