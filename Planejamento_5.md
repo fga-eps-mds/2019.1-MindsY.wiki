@@ -1,14 +1,14 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/joao4018)
-
+27/04/2019|1.0.1|Atualizando Planejamento|[João Carlos](https://github.com/joao4018)
 
 ## Resumo
 
 * Sprint Goal: Requisição https.
 * Scrum Master: [João Carlos](https://github.com/joao4018).
 * Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
-* Entrega prevista: 29 pontos.
+* Entrega prevista: 68 pontos.
 
 ## O que pode ser feito nessa sprint?
 
@@ -20,6 +20,7 @@ Felizmente para essa sprint as equipes tanto de MDS quanto de EPS estão com a s
 ## Quais issues serão feitas?
 
 * #82 Criar instância do banco de dados na Google Cloud Platform
+* #79 Configurar Sonarqube ao Projeto
 * #78 Realizar planejamento e análise das sprints 0, 1, 2, 3 e 4
 * #76 Acompanhamento e gerenciamento da equipe 
 * #75 Estabelecer comunicação do back-end com o banco de dados real
@@ -37,12 +38,13 @@ Trabalho bem distribuido entre as equipes de MDS e EPS para o fechamento da prim
 |Issue|Membros|Pontos|
 |---|---|---|
 |#82|Amanda|5|
+|#79|Filipe|13|
 |#78|João Carlos, Matheus|13|
 |#76|João Carlos|5|
 |#75|Amanda|8|
-|#73|MDS, EPS|-|
+|#73|MDS, EPS|8|
 |#72|MDS|-|
-|#71|MDS|-|
+|#71|MDS|13|
 |#70|MDS|-|
 |#68|MDS|-|
 |#69|Matheus|3|
