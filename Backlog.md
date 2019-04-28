@@ -5,6 +5,8 @@
 |06/04/2019|1.1.0|Novas Issues|João Carlos|
 |19/04/2019|1.2.0|Melhoria da padronização do backlog|Matheus Filipe|
 |20/04/2019|1.2.1|Mudança de nomenclatura dos ID|Matheus Filipe|
+|28/04/2019|1.2.1|Adição de novas histórias de usuário|Matheus Filipe|
+
 
   
  <br /><br /><br />
