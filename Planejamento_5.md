@@ -12,6 +12,11 @@ Data|Versão|Descrição|Autor
 
 ## O que pode ser feito nessa sprint?
 
+Decidimos desenvolver a funcionalidade do sprint goal por termos ambas as partes feitas do back e do front, faltando apenas a comunicação entre elas para que a funcionalidade esteja completamente desenvolvida, tanto de cadastro quanto de login. O grupo em geral está se preparando para a Release 1, então estamos desenvolvendo a apresentação e tentando passar os conhecimentos de cada papel para os membros de MDS, que já conhecem as responsabilidades desses papeis. Todos os membros de EPS tem tarefas específicas sobre as suas responsabilidades. 
+Scrum Master -> Gerenciamento e criação da análise da sprint. 
+Product Owner -> Criação da análise da sprint, atualizar identidade do produto. 
+Arquiteto -> Comunicar o banco de dados com o back-end. 
+Devops -> Monitoramento da equipe de MDS para a realização da comunicação entre front e back.
 
 ## Estratégia
 
@@ -33,7 +38,7 @@ Felizmente para essa sprint as equipes tanto de MDS quanto de EPS estão com a s
 
 ## Como o trabalho poderá ser feito?
 
-Trabalho bem distribuido entre as equipes de MDS e EPS para o fechamento da primeira metade do escopo do projeto.
+Trabalho bem distribuído entre as equipes de MDS e EPS para o fechamento da primeira metade do escopo do projeto.
 
 |Issue|Membros|Pontos|
 |---|---|---|
