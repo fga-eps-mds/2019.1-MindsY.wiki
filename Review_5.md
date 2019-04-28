@@ -1,12 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-22/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
-23/04/2019|1.1.0|Revisão|[João Carlos](https://github.com/joao4018)
-25/04/2019|1.2.0|Revisão / Adicionando texto em análise|[Matheus Filipe](https://github.com/MatheusFilipe95)
-25/04/2019|1.3.0|Adicionando tópico daily|[João Carlos](https://github.com/joao4018)
-25/04/2019|1.3.1|Adicionando velocity|[João Carlos](https://github.com/joao4018)
-
-
+27/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 
 
 ## Resumo
@@ -14,17 +8,18 @@ Data|Versão|Descrição|Autor
 ***
 |Issue|Membros|Pontos|Status|
 |---|---|---|---|
-|#63|Amanda|8|Pendente|
-|#62|Amanda|3|Entregue|
-|#61|Filipe|8|Entregue|
-|#55|Débora, Pedro, Nathália|13|Entregue|
-|#52|Débora, Daniel, Lude, Daniel, Nathália|5|Entregue|
-|#49|Matheus|5|Entregue|
-|#53|Nathália, Pedro, Débora|1|Entregue|
-|#60|João Carlos|5|Entregue|
-|#51|Matheus|2|Entregue|
-|#28|Daniel, Pedro, Nathália, Débora, Lude|13|Entregue|
-|#59|João Carlos|3|Entregue|
+|#82|Amanda|5|Entregue|
+|#79|Filipe|13|Entregue|
+|#78|João Carlos, Matheus|13|Entregue|
+|#76|João Carlos|5|Entregue|
+|#75|Amanda|8|Pendente|
+|#73|MDS, EPS|8|Entregue|
+|#72|MDS|-|Entregue|
+|#71|MDS|13|Pendente|
+|#70|MDS|-|Entregue|
+|#68|MDS|-|Entregue|
+|#69|Matheus|3|Entregue|
+
 
 
 ## Análise do Scrum Master
@@ -35,25 +30,25 @@ O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scru
 
 O formato atípico do gráfico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS e alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção, trabalharemos nisso para as futuras sprints.
 
-[![](https://i.imgur.com/neOE3sf.png)](https://i.imgur.com/neOE3sf.png)
+[![](./images/burndownSprint5.jpg)](./image/burndownSprint5.jpg)
 
 ## Velocity 
 Velocity: 55
 Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apenas uma issue não fechada, com alguma pendência.
 
-[![](https://i.imgur.com/1b7HIdK.png)](https://i.imgur.com/1b7HIdK.png)
+[![](./images/velocitySprint5.jpg)](./image/velocitySprint5.jpg)
 
 ## Quadro de horas
 
 ### MDS
 
-[![](https://i.imgur.com/1dKENRI.png)](https://i.imgur.com/1dKENRI.png)
+[![](./images/MDSHoras5.jpg)](./image/MDSHoras5.jpg)
 
 Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
 
 ### EPS
 
-[![](https://i.imgur.com/6iImvZk.png)](https://i.imgur.com/6iImvZk.png)
+[![](./images/EPSHoras5.jpg)](./image/EPSHoras5.jpg)
 
 O trabalho dos membros de EPS ficou um pouco divido entre alguns membros trabalhando mais que a meta semanal como foi o caso da Amanda e o restante do time um pouco abaixo do esperado mas a participação do scrum master João Carlos foi justificada por motivos pessoais.
 
@@ -68,13 +63,13 @@ Somas das médias.
 |---|---|
 |22,6|28|
 
-[![](https://i.imgur.com/W6wFkuZ.png)](https://i.imgur.com/W6wFkuZ.png)
+[![](./images/conhecimento5.jpg)](./image/conhecimento5.jpg)
 
 ## Quadro de Daily
 
 Tivemos uma queda na presença da daily na sprint 3, nossa meta era subir a presença novamente, mirando sempre em 90%.
 
-[![](./images/dailySprint4.jpg)](./image/dailySprint4.jpg)
+[![](./images/dailySprint5.jpg)](./image/dailySprint5.jpg)
 
 32 presenças / 13 faltas
 Porcentagem de presença: 71,1%
