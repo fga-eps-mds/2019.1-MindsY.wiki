@@ -66,7 +66,7 @@ Somas das médias.
 
 |MDS|EPS|
 |---|---|
-|22,6|28|
+|21,6|28|
 
 [![](https://i.imgur.com/W6wFkuZ.png)](https://i.imgur.com/W6wFkuZ.png)
 

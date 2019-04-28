@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
-
+27/04/2019||Análise Scrum Master| [Débora Vilela] (https://github.com/deborapvilela)
 
 ## Resumo
 
@@ -24,17 +24,17 @@ Data|Versão|Descrição|Autor
 
 ## Análise do Scrum Master
 
-O trabalho dessa sprint ficou um pouco desequilibrado devido a ausência do scrum master na sexta e sábado mas mesmo assim a equipe conseguiu progredir bastante com o desenvolvimento do projeto e finalizar as entregas planejadas durante a sprint planning. Algumas dificuldades com as tecnologias ainda são notáveis por parte de MDS mas o time de EPS continuou com o auxílio nas dúvidas que surgiram. 
+O trabalho dessa sprint ficou prejudicado devido a dificuldade na integração do front-end com o back-end. A meta principal do grupo, que eram as requisições Http, não foi conclúida; essa falha grave resultou em um retardo no desenvolvimento do projeto uma vez que essa era a nossa Sprint Go. Algumas dificuldades com as tecnologias foram observadas tanto por parte de MDS como por EPS, porém o time de EPS continuou com o suporte nas dúvidas que surgiram. 
 
 ## Burndown
 
-O formato atípico do gráfico do burndown se justifica pela ausência do uso da ferramenta zenhub pelos integrantes de MDS e alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção, trabalharemos nisso para as futuras sprints.
+O formato do gráfico do burndown se justifica pela demora na atualização do zenhub e uso do mesmo somente nos últimos dias da sprint. Houve alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção e falta de planejamento; trabalharemos nisso para as futuras sprints.
 
 [![](./images/burndownSprint5.jpg)](./image/burndownSprint5.jpg)
 
 ## Velocity 
-Velocity: 55
-Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apenas uma issue não fechada, com alguma pendência.
+Velocity: 53.67
+Foram fechados 47 de 68 pontos na Sprint 5. Menos pontos que nosso velocity anterior e duas issues não fechadas, com pendências.
 
 [![](./images/velocitySprint5.jpg)](./image/velocitySprint5.jpg)
 
@@ -44,37 +44,37 @@ Foram fechado 58 de 66 pontos na Sprint 4. Mais pontos que nosso velocity e apen
 
 [![](./images/MDSHoras5.jpg)](./image/MDSHoras5.jpg)
 
-Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com alguns membros se destacando como o Daniel e a Débora que se dedicaram mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas.
+Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com um membro se destacando, como o Daniel que se dedicou mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas. Apesar de não conseguir contribuir muito com a parte de front-end, a desenvolvedora Débora conseguiu resolver as pendências nos documentos da wiki. Entretanto, os esforços para a integração entre front e back end não foram suficientes em meio às dificuldades com as tecnologias, o que impediu parte do planejamento dessa sprint.
 
 ### EPS
 
 [![](./images/EPSHoras5.jpg)](./image/EPSHoras5.jpg)
 
-O trabalho dos membros de EPS ficou um pouco divido entre alguns membros trabalhando mais que a meta semanal como foi o caso da Amanda e o restante do time um pouco abaixo do esperado mas a participação do scrum master João Carlos foi justificada por motivos pessoais.
+O trabalho dos membros de EPS ficou um pouco divido entre alguns membros trabalhando mais que a meta semanal como foi o caso da Amanda e do Matheus e o restante do time manteve a média de horas semanais em relação a sprint anterior.
 
 ## Quadro de conhecimento
 
-EPS continua parado no conhecimento com uma soma das médias de 28. Por outro lado o time de MDS teve um crescimento pequeno desde a sprint passada elevando sua média em 1 ponto.
+EPS subiu pouco no nível de conhecimento passando a soma das médias de 28 para 28,5. Por outro lado o time de MDS teve um crescimento maior em relação a sprint passada, elevando sua média em quase 2 pontos.
 
 
 Somas das médias.
 
 |MDS|EPS|
 |---|---|
-|22,6|28|
+|23|28,5|
 
 [![](./images/conhecimento5.jpg)](./image/conhecimento5.jpg)
 
 ## Quadro de Daily
 
-Tivemos uma queda na presença da daily na sprint 3, nossa meta era subir a presença novamente, mirando sempre em 90%.
+Tivemos uma aumento na presença da daily na sprint 5, com assiduidade da equipe em 80%; a meta para sprints posteriores continua sendo 90%.
 
 [![](./images/dailySprint5.jpg)](./image/dailySprint5.jpg)
 
-32 presenças / 13 faltas
-Porcentagem de presença: 71,1%
+36 presenças / 9 faltas
+Porcentagem de presença: 80%
 
-Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos, porém algo curioso se repetiu, 0 presenças na daily de quarta feira, que por sinal é a única da semana que é presencial, decidimos mantela com a esperança de que a adesão dela na próxima sprint fosse maior como acordado com os membros. 
+Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos. Devido as faltas na daily presencial das sprints anteriores, foi acordado entre os membro de para a daily presencial para uma remota, diminuindo assim a incidência de faltas.
 
 ## Gerenciamento de riscos
 
