@@ -5,6 +5,8 @@
 |06/04/2019|1.1.0|Novas Issues|João Carlos|
 |19/04/2019|1.2.0|Melhoria da padronização do backlog|Matheus Filipe|
 |20/04/2019|1.2.1|Mudança de nomenclatura dos ID|Matheus Filipe|
+|28/04/2019|1.2.1|Adição de novas histórias de usuário|Matheus Filipe|
+
 
   
  <br /><br /><br />
@@ -12,9 +14,6 @@
 |ID|User Story|Prioridade|
 |--|----------|----------|
 |US01|Eu, como psicólogo, quero ter um sistema de login de usuário no sistema|Alta|
-|US02|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de credenciais do paciente|Baixa|
-|US03|Eu, como pisicólogo, quero ter a possibilidade de criar uma área para preenchimento de procedimentos usados|Baixa|
-|US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
 |US05|Eu, como pisicólogo, quero ter acesso à uma tabela para inserção da pontuação dos testes psicológicos e neuropsicológicos|Média|
 |US06|Eu, como pisicólogo, quero visualizar graficamente os resultados dos resultados ponderados|Médio|
 |US07|Eu, como pisicólogo, quero visualizar percentil resultante dos testes realizados|Baixa|
@@ -30,6 +29,12 @@
 |-|**Manter usuário**|-|
 |US17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
 |US18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
+|-|**Manter paciente**|-|
+|US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Alta|
+|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente|Alta|
+|US18|Eu, como pisicólogo, quero ter a possibilidade de visualizar o perfil de um paciente|Alta| 
+|-|**Manter avaliação**|-|
+
 
 
 #### Legenda:

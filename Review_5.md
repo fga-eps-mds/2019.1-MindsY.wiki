@@ -2,6 +2,8 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 27/04/2019||Análise Scrum Master| [Débora Vilela] (https://github.com/deborapvilela)
+28/04/2019|1.1.0|Adicionando Riscos/Resumo|[João Carlos](https://github.com/joao4018)
+
 
 ## Resumo
 
@@ -81,30 +83,35 @@ Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos. Devid
 
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 :--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-|RN1.10|Problemas com equipamentos usados no desenvolvimento|Membros tiveram que formatar máquinas utilizadas para realização do projeto|Lude|MDS|Mitigar
-RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
-RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
-RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
-|RN2.9|Tempo|Membro não conseguiu cumprir meta de horas|Filipe Dias|EPS|Aceitar
+|RN2.3|Problemas de saúde|João Carlos/Nathália/Débora|João Carlos/Nathália/Débora|Aceitar
+|RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
+|RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
+|RP2.15|EPS realizou uma apresentação de tudo que aconteceu até a R1 para os membros de MDS|EPS|EPS/MDS|Aceitar
+|RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
+|RN4.2|Cliente não responde o PO e não envia documento necessários para o desenvolvimento do projeto|Matheus|PO|Mitigar
 
-Riscos Negativos = 64 + 6 + 15 = 85 pontos.
-
-
-Riscos Positivos = 40 + 15 = 55 pontos.
+Riscos Negativos = 24 + 6 + 40 + 40  = 110 pontos.
 
 
-Riscos = 85 + 55 = 140 pontos.
+Riscos Positivos = 40 + 15 + 9 = 64 pontos.
+
+
+Riscos = 110 + 64 = 174 pontos.
 
 
 ## Análise e medidas tomadas
-Como planejado para essa sprint, conseguimos reduzir os riscos negativos que atrasam o progresso do projeto, houve uma redução substancial de 89 pontos nos riscos negativos, entretanto pode-se notar também uma queda de 25 pontos nos riscos positivos, como conclusão podemos afirmar que a diminuição dos riscos negativos se sobressaiu frente aos riscos positivos, se conseguirmos manter esse ritmos podemos ter uma boa perspectiva para o futuro do projeto.
+Nessa sprint houve sérios problemas com entrega das issues e a mais importante nao foi entregue, por esse motivo trouxemos um risco de 40 pontos negativos, e voltamos a subir nossa soma de riscos negativos, por outro lado também trouxemos outro ponto positivo subindo mais 9 pontos desde a ultima sprint mas de qualquer forma temos muito trabalho para reduzir os riscos negativos para a proxima sprint.
+
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
-RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
+RN2.3|Ocorrido|Membros tiveram problemas de saúde durante a sprint|Problema de saúde afeta o desenvolvimento
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
 RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando-os a desenvolver o Mindsy
-RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
+RP2.17|Ocorrido|Continuar no auxílio do aprendizado|Superação de dificuldades com a tecnologia usada
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
+RP2.15|Ocorrido|Houve uma apresentação realizada pelo Filipe Dias|Membros adquiriram conhecimentos para a apresentação da R1
+RN4.2|Monitorando|Falta de documentos para issues de prioridade alta|Trabalho atrasado.
+
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
