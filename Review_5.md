@@ -1,8 +1,9 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 27/04/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
-27/04/2019||Análise Scrum Master| [Débora Vilela] (https://github.com/deborapvilela)
-28/04/2019|1.1.0|Adicionando Riscos/Resumo|[João Carlos](https://github.com/joao4018)
+27/04/2019|1.1.0|Análise Scrum Master| [Débora Vilela](https://github.com/deborapvilela)
+28/04/2019|1.2.0|Adicionando Riscos/Resumo|[João Carlos](https://github.com/joao4018)
+28/04/2019|1.2.1|Revisão|[João Carlos](https://github.com/joao4018)
 
 
 ## Resumo
@@ -26,7 +27,7 @@ Data|Versão|Descrição|Autor
 
 ## Análise do Scrum Master
 
-O trabalho dessa sprint ficou prejudicado devido a dificuldade na integração do front-end com o back-end. A meta principal do grupo, que eram as requisições Http, não foi conclúida; essa falha grave resultou em um retardo no desenvolvimento do projeto uma vez que essa era a nossa Sprint Go. Algumas dificuldades com as tecnologias foram observadas tanto por parte de MDS como por EPS, porém o time de EPS continuou com o suporte nas dúvidas que surgiram. 
+O trabalho dessa sprint ficou prejudicado devido a dificuldade na integração do front-end com o back-end. A meta principal do grupo, que eram as requisições Http, não foi concluída; essa falha grave resultou em um retardo no desenvolvimento do projeto uma vez que essa era o nosso Sprint Goal. Algumas dificuldades com as tecnologias foram observadas tanto por parte de MDS como por EPS, porém o time de EPS continuou com o suporte nas dúvidas que surgiram. 
 
 ## Burndown
 
