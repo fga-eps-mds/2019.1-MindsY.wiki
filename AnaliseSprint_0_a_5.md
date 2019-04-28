@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)/[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.1|Correção na coleta de métricas|[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.2|Coleta de métricas|[João Carlos](https://github.com/joao4018)
-
+28/04/2019|1.0.8|Coleta de métricas Sprint 6|[João Carlos](https://github.com/joao4018)/[Debora](https://github.com/deborapvilela)
 
 
 
@@ -49,6 +49,14 @@ Story Points Remanescentes: 8
 
 [![](https://i.imgur.com/neOE3sf.png)](https://i.imgur.com/neOE3sf.png)
 
+#### Sprint 05
+
+Total de Story Points: 68  
+Story Points Completas: 47    
+Story Points Remanescentes: 11
+
+[![](./images/burndownSprint5.jpg)](./image/burndownSprint5.jpg)
+
 ## Velocity
 
 #### Sprint 00
@@ -80,6 +88,14 @@ Story Points Remanescentes: 8
 55 pontos de velocity.
 
 [![](https://i.imgur.com/1b7HIdK.png)](https://i.imgur.com/1b7HIdK.png)
+
+#### Sprint 05
+
+53,67 pontos de velocity.
+
+[![](./images/velocitySprint5.jpg)](./image/velocitySprint5.jpg)
+
+
 
 ## Horas totais trabalhadas
 
@@ -154,6 +170,14 @@ Nivel conhecimento total: 50,6
 
 [![](https://i.imgur.com/W6wFkuZ.png)](https://i.imgur.com/W6wFkuZ.png)
 
+#### Sprint 05
+
+Nível de conhecimento MDS: 23   
+Nível conhecimento EPS: 28,5   
+Nivel conhecimento total: 51,5
+
+[![](./images/conhecimento3.jpg)](./image/conhecimento3.jpg)
+
 ## Riscos negativos
 
 #### Sprint 00
@@ -176,6 +200,9 @@ Nivel conhecimento total: 50,6
 
 85 pontos de risco negativos
 
+#### Sprint 05
+
+110 pontos de risco negativos
 
 
 ## Riscos positivos
@@ -200,6 +227,9 @@ Nivel conhecimento total: 50,6
 
 55 pontos de risco positivos
 
+#### Sprint 05
+
+64 pontos de risco positivos
 
 ## Presenças/Faltas em daily
 
@@ -238,4 +268,12 @@ Porcentagem de presença: 73,3%.
 Porcentagem de presença: 71%.
 
 [![](./images/dailySprint4.jpg)](./image/dailySprint4.jpg)
+
+#### Sprint 05
+
+36 presenças.  
+9 faltas.  
+Porcentagem de presença: 80%.
+
+[![](./images/dailySprint5.jpg)](./image/dailySprint5.jpg)
 
