@@ -109,7 +109,7 @@ ID do risco|Status|Descrição|Lições de gerenciamento de risco
 RN1.10|Ocorrido|Problemas nas máquinas|Preparar máquina reserva / Backup de arquivos
 RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
 RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando-os a desenvolver o Mindsy
-RP2.17|Ocorrido|Membro do grupo se ausentou por um curto período|Review e Restrospectiva feita por PO e Devops
+RP2.17|Ocorrido|Continuar com o monitoramento do aprendizado|Conhecimento dos membros de MDS subiu levemente
 RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
