@@ -2,7 +2,7 @@
 |----|------|---------|-----|
 |26/03/2019|0.0.1|Criação do documento|Amanda Pires|
 |27/03/2019|0.1.0|Tópicos: 1.1, 1.2, 1.3, 1.4, 1.5|Daniel de Sousa|
-|28/03/2019|0.2.0|Tópicos: 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
+|28/03/2019|0.2.0|Tópicos: 5, 6.1, 6.2, 6.3|Nathalia Lorena Cardoso|
 |29/03/2019|0.3.0|Tópicos: 7.1, 7.2, 7.3|Nathalia Lorena Cardoso|
 |27/03/2019|0.4.0|Tópicos: 2.1, 2.2|Lude Ribeiro|
 |27/03/2019|0.5.0|Tópicos: 4.1, 4.2, 4.3|Débora Vilela|
