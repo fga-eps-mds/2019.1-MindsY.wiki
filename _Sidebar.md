@@ -39,6 +39,7 @@
 ### EPS
 * [Termo de Abertura do Projeto](TermoDeAberturaDeProjeto)
 * [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
+* [Metodologia](metodologia)
 * [Gerenciamento de Riscos](gerenciamentoRiscos)
   - [Registro dos Riscos](registroRiscos)
 * [Arquitetura de Microsserviços](Microservice)
