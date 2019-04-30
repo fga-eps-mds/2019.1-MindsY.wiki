@@ -133,6 +133,10 @@ Nome do caso de uso|Efetuando Login|
 
 ### 6.1. Diagrama de caso de uso
 
+<p align="center">
+  <img width="460" height="300" src="./images/d_VerPerfil.png">
+</p>
+
 ## 7. Editar perfil do usuário
 
 |Nome do caso de uso|Editar perfil do usuário|
@@ -155,3 +159,7 @@ Nome do caso de uso|Efetuando Login|
 ---
 
 ### 7.1. Diagrama de caso de uso
+
+<p align="center">
+  <img width="460" height="300" src="./images/d_Editar.png">
+</p>
