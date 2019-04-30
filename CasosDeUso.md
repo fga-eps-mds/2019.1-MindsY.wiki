@@ -7,6 +7,7 @@
 |27/04/2019|0.4.0|Adicionando tópicos 6 e 7|Débora Vilela|
 |27/04/2019|0.5.0|Adicionando tópicos 4 e 5|Débora Vilela, Nathália Lorena, Pedro Miranda e Lude Ribeiro|
 |29/04/2019|0.6.0|Adicionando tópico 3.1, 4.1, 5.1|Daniel de Sousa, Lude Ribeiro, Pedro Henrique|
+|29/04/2019|0.6.0|Adicionando tópico 6.1, 7.1|Daniel de Sousa, Lude Ribeiro, Pedro Henrique|
 ---
 
 ## 1.Introdução
