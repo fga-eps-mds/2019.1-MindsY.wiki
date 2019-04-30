@@ -4,6 +4,7 @@ Data|Versão|Descrição|Autor
 26/04/2019|1.0.1|Correção na coleta de métricas|[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.2|Coleta de métricas|[João Carlos](https://github.com/joao4018)
 28/04/2019|1.0.8|Coleta de métricas Sprint 5|[João Carlos](https://github.com/joao4018)/[Debora](https://github.com/deborapvilela)
+29/04/2019|1.1.0|Análise|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -135,7 +136,7 @@ O velocity da equipe sempre teve em ascensão, melhorando a cada sprint mesmo du
 [![](https://i.imgur.com/6iImvZk.png)](https://i.imgur.com/6iImvZk.png)
 
 ## Análise
-Nossa meta de trabalho sempre foi 8 horas semanais para cada membro, sem contar a reunião de sábado e presença em dailies, assim somando assim 72 horas de trabalho geral da equipe, porém sempre fizemos mais de 100 horas registradas, ao analisarmos de forma geral estamos muito bem, a equipe se mostra motivada e interessada no desenvolvimento do projeto.
+Nossa meta de trabalho sempre foi 8 horas semanais para cada membro, sem contar a reunião de sábado e presença em dailies, assim somando 72 horas de trabalho geral da equipe, porém sempre fizemos mais de 100 horas registradas, ao analisarmos de forma geral estamos muito bem, a equipe se mostra motivada e interessada no desenvolvimento do projeto.
 
 ## Quadro de conhecimento
 
@@ -189,11 +190,11 @@ Nivel conhecimento total: 51,5
 
 ## Análise
 Ao analisar a equipe de EPS, tivemos uma ascensão de 5,4 pontos da sprint 0 até a sprint 2, após isso ficamos estagnados em 28 pontos até a sprint 5 onde subimos mais 0,5 pontos, já na equipe de MDS tivemos uma ascensão leve e continua durante todo o desenvolvimento, não chegaram no mesmo nível de EPS mais teve uma porcentagem maior de aprendizado.
-Sprint 0 até 5:
+#### Sprint 0 até 5:
  - MDS subiu 27,7% no conhecimento.
  - EPS subiu 26,1%
  - Equipe Geral: 26,84%
-Foi um crescimento significativo esperamos que MDS possa aumentar muito mais seu conhecimento até o final do projeto, já EPS por ter uma bagagem maior do conhecimento veremos um crescimento baixo em relação a MDS até o fim do projeto.
+Foi um crescimento significativo esperamos que MDS possa aumentar muito mais seu conhecimento até o final do projeto, já EPS por ter uma bagagem maior de conhecimento veremos um crescimento baixo em relação a MDS até o fim do projeto.
 
 ## Riscos negativos
 
@@ -303,4 +304,4 @@ Porcentagem de presença: 80%.
 ## Análise
 
 Ao analisamos nossos registro de dailies tivemos apenas um ponto crítico que é nossas  dailies as quartas e notamos esse furo antes de realizarmos a análise geral, que é notório que o dia de quarta a adesão ao comparecimento da daily é baixo, o motivo é que era nossa única daily presencial, na sprint 4 foi falado sobre a importância da presença da quarta e que tentássemos comparecer nela na sprint 5, porém novamente apesar de melhorar a taxa de membros presentes, a de membros faltantes foi maior.
-Nossa decisão juntamente como equipe foi passar a daily de quarta para daily remota como todas as outras, e esperamos que com isso o problema da daily de quarta seja resolvido nas próximas sprints.
+Nossa decisão como equipe foi passar a daily de quarta para daily remota como todas as outras, e esperamos que com isso o problema da daily de quarta seja resolvido nas próximas sprints.
