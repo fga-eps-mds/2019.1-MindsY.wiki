@@ -7,6 +7,7 @@
 |27/04/2019|0.4.0|Adicionando tópicos 6 e 7|Débora Vilela|
 |27/04/2019|0.5.0|Adicionando tópicos 4 e 5|Débora Vilela, Nathália Lorena, Pedro Miranda e Lude Ribeiro|
 |29/04/2019|0.6.0|Adicionando tópico 3.1, 4.1, 5.1|Daniel de Sousa, Lude Ribeiro, Pedro Henrique|
+|29/04/2019|0.6.0|Adicionando tópico 6.1, 7.1|Daniel de Sousa, Lude Ribeiro, Pedro Henrique|
 ---
 
 ## 1.Introdução
@@ -133,6 +134,10 @@ Nome do caso de uso|Efetuando Login|
 
 ### 6.1. Diagrama de caso de uso
 
+<p align="center">
+  <img width="460" height="300" src="./images/d_VerPerfil.png">
+</p>
+
 ## 7. Editar perfil do usuário
 
 |Nome do caso de uso|Editar perfil do usuário|
@@ -155,3 +160,7 @@ Nome do caso de uso|Efetuando Login|
 ---
 
 ### 7.1. Diagrama de caso de uso
+
+<p align="center">
+  <img width="460" height="300" src="./images/d_Editar.png">
+</p>
