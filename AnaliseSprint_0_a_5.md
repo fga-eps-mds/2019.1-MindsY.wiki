@@ -135,6 +135,13 @@ O velocity da equipe sempre teve em ascensão, melhorando a cada sprint mesmo du
 [![](https://i.imgur.com/1dKENRI.png)](https://i.imgur.com/1dKENRI.png)
 [![](https://i.imgur.com/6iImvZk.png)](https://i.imgur.com/6iImvZk.png)
 
+#### Sprint 05
+
+111,30 horas.
+
+[![](./images/MDSHoras5.jpg)](./image/MDSHoras5.jpg)
+[![](./images/EPSHoras5.jpg)](./image/EPSHoras5.jpg)
+
 ## Análise
 Nossa meta de trabalho sempre foi 8 horas semanais para cada membro, sem contar a reunião de sábado e presença em dailies, assim somando 72 horas de trabalho geral da equipe, porém sempre fizemos mais de 100 horas registradas, ao analisarmos de forma geral estamos muito bem, a equipe se mostra motivada e interessada no desenvolvimento do projeto.
 
@@ -305,3 +312,14 @@ Porcentagem de presença: 80%.
 
 Ao analisamos nossos registro de dailies tivemos apenas um ponto crítico que é nossas  dailies as quartas e notamos esse furo antes de realizarmos a análise geral, que é notório que o dia de quarta a adesão ao comparecimento da daily é baixo, o motivo é que era nossa única daily presencial, na sprint 4 foi falado sobre a importância da presença da quarta e que tentássemos comparecer nela na sprint 5, porém novamente apesar de melhorar a taxa de membros presentes, a de membros faltantes foi maior.
 Nossa decisão como equipe foi passar a daily de quarta para daily remota como todas as outras, e esperamos que com isso o problema da daily de quarta seja resolvido nas próximas sprints.
+
+#### Commits x Horas
+[![](./images/commits_x_horas_geral.jpg)](./image/commits_x_horas_geral.jpg)
+
+Com esse gráficos nós buscamos tentar entender como eles estão utilizando as horas através de métricas quantitativas.
+* Débora => 0,071 Commits/hora
+* Pedro => 0,31 Commits/hora
+* Daniel => 0,33 Commits/hora
+* Lude => 0,18 Commits/hora
+* Nathália => 0,36 Commits/hora
+## Análise
