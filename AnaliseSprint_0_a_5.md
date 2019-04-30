@@ -186,7 +186,7 @@ Nível de conhecimento MDS: 23
 Nível conhecimento EPS: 28,5   
 Nivel conhecimento total: 51,5
 
-[![](./images/conhecimento3.jpg)](./image/conhecimento3.jpg)
+[![](./images/conhecimento5.jpg)](./image/conhecimento5.jpg)
 
 ## Análise
 Ao analisar a equipe de EPS, tivemos uma ascensão de 5,4 pontos da sprint 0 até a sprint 2, após isso ficamos estagnados em 28 pontos até a sprint 5 onde subimos mais 0,5 pontos, já na equipe de MDS tivemos uma ascensão leve e continua durante todo o desenvolvimento, não chegaram no mesmo nível de EPS mais teve uma porcentagem maior de aprendizado.
