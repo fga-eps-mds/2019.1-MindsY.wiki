@@ -77,7 +77,7 @@ Nome do caso de uso|Efetuando Login|
 |3. Pacientes|-|
 |-|4. Abre as opções Geral e Novo|
 |5. Geral|-|
-|-|6. DIsponibiliza a lista de pacientes ou |
+|-|6. Disponibiliza a lista de pacientes ou |
 |7. Novo|-|
 |-|8. Disponibiliza opções de criar novo teste e novo paciente|
 |9. Estatísticas|-|
