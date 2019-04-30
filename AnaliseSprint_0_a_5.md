@@ -3,7 +3,7 @@ Data|Versão|Descrição|Autor
 25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)/[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.1|Correção na coleta de métricas|[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.2|Coleta de métricas|[João Carlos](https://github.com/joao4018)
-28/04/2019|1.0.8|Coleta de métricas Sprint 6|[João Carlos](https://github.com/joao4018)/[Debora](https://github.com/deborapvilela)
+28/04/2019|1.0.8|Coleta de métricas Sprint 5|[João Carlos](https://github.com/joao4018)/[Debora](https://github.com/deborapvilela)
 
 
 
@@ -53,9 +53,13 @@ Story Points Remanescentes: 8
 
 Total de Story Points: 68  
 Story Points Completas: 47    
-Story Points Remanescentes: 11
+Story Points Remanescentes: 21
 
 [![](./images/burndownSprint5.jpg)](./image/burndownSprint5.jpg)
+
+## Análise
+ Ao analisarmos todas as métricas relacionadas aos story points conseguimos perceber a evolução no uso do zenhub da sprint 0 até a sprint 3, foi muito falado sobre a importância do uso do zenhub pelos membros para termos métricas concisas de tudo que estava sendo executado durante a sprint, na sprint 0 tudo foi feito nas pressas para a entrega de sábado, nessa sprint todos os membros de EPS tinham 0 conhecimento de como usar as ferramentas para gerenciar e de como fazer os artefatos planejados para aquela sprint, resultando em pouca entrega e as entregas que foram feitas, foram feitas de última hora, após isso na sprint 1 todos os membros de MDS começaram a produzir artefatos e foi muito positivo começamos a utilizar o zenhub da forma correta e disso até a sprint 3 podíamos prever como seria realizado as issues durante a sprint, apesar da sprint 3 apresentar um gráfico que as atividades começaram a ser finalizadas perto do fim da sprint isso era esperado já que coletamos as semanas de prova dos membros e essa sprint os membros tinham prova de EDA, Física e entregas de outras disciplinas importantes, isso explica o fato de termos baixado os pontos de entrega dessa semana.
+ Da sprint 4 e 5 voltamos a ter problemas com entregas tardias e na sprint 5, onde membros tiveram prova de fac e preparação para R1 tivemos desde a sprint 0 a maior falta de pontos entregues incluindo o sprint goal que não foi realizado.
 
 ## Velocity
 
@@ -95,7 +99,9 @@ Story Points Remanescentes: 11
 
 [![](./images/velocitySprint5.jpg)](./image/velocitySprint5.jpg)
 
+## Análise
 
+O velocity da equipe sempre teve em ascensão, melhorando a cada sprint mesmo durante sprints conturbadas o velocity não teve queda a até a sprint 5, única queda registrada onde perdemos 1,33 de velocity, não é preocupante porém vamos voltar a planejar de forma que consigamos manter o velocity oscilando próximo a 54, que é uma quantidade de pontos consideráveis para cada sprint e que tenhamos uma entrega final de qualidade.
 
 ## Horas totais trabalhadas
 
@@ -127,6 +133,9 @@ Story Points Remanescentes: 11
 
 [![](https://i.imgur.com/1dKENRI.png)](https://i.imgur.com/1dKENRI.png)
 [![](https://i.imgur.com/6iImvZk.png)](https://i.imgur.com/6iImvZk.png)
+
+## Análise
+Nossa meta de trabalho sempre foi 8 horas semanais para cada membro, sem contar a reunião de sábado e presença em dailies, assim somando assim 72 horas de trabalho geral da equipe, porém sempre fizemos mais de 100 horas registradas, ao analisarmos de forma geral estamos muito bem, a equipe se mostra motivada e interessada no desenvolvimento do projeto.
 
 ## Quadro de conhecimento
 
@@ -178,6 +187,14 @@ Nivel conhecimento total: 51,5
 
 [![](./images/conhecimento3.jpg)](./image/conhecimento3.jpg)
 
+## Análise
+Ao analisar a equipe de EPS, tivemos uma ascensão de 5,4 pontos da sprint 0 até a sprint 2, após isso ficamos estagnados em 28 pontos até a sprint 5 onde subimos mais 0,5 pontos, já na equipe de MDS tivemos uma ascensão leve e continua durante todo o desenvolvimento, não chegaram no mesmo nível de EPS mais teve uma porcentagem maior de aprendizado.
+Sprint 0 até 5:
+ - MDS subiu 27,7% no conhecimento.
+ - EPS subiu 26,1%
+ - Equipe Geral: 26,84%
+Foi um crescimento significativo esperamos que MDS possa aumentar muito mais seu conhecimento até o final do projeto, já EPS por ter uma bagagem maior do conhecimento veremos um crescimento baixo em relação a MDS até o fim do projeto.
+
 ## Riscos negativos
 
 #### Sprint 00
@@ -204,6 +221,8 @@ Nivel conhecimento total: 51,5
 
 110 pontos de risco negativos
 
+## Análise
+O fator mais difícil no gerenciamento de um projeto é gerenciar os riscos, apesar de sempre tentarmos reduzir os riscos o time sempre sofreu com algum tipo de doença ou dificuldade em falar com o cliente, riscos esses que de uma forma é muito difícil de se reduzir, porém atualmente estamos com 110 pontos de risco e que olhando por um bom lado não é o nosso pior momento em relação aos riscos negativos.
 
 ## Riscos positivos
 
@@ -213,11 +232,11 @@ Nivel conhecimento total: 51,5
 
 #### Sprint 01
 
-0 pontos de risco positivos
+(- Não definido -)
 
 #### Sprint 02
 
-0 pontos de risco positivos
+(- Não definido -)
 
 #### Sprint 03
 
@@ -230,6 +249,10 @@ Nivel conhecimento total: 51,5
 #### Sprint 05
 
 64 pontos de risco positivos
+
+## Análise
+
+Riscos positivos, apesar de começarmos a trabalhar com riscos positivos na sprint 2, temos 3 métricas e conseguimos notar que os riscos positivos são altos comparados aos negativos, já que temos 26 tipos de riscos negativos contra 8 positivos em nossos registros de riscos esperados, então assim estamos sempre trazendo riscos onde nos ajudam a desenvolver o projeto com uma maior qualidade.
 
 ## Presenças/Faltas em daily
 
@@ -277,3 +300,7 @@ Porcentagem de presença: 80%.
 
 [![](./images/dailySprint5.jpg)](./image/dailySprint5.jpg)
 
+## Análise
+
+Ao analisamos nossos registro de dailies tivemos apenas um ponto crítico que é nossas  dailies as quartas e notamos esse furo antes de realizarmos a análise geral, que é notório que o dia de quarta a adesão ao comparecimento da daily é baixo, o motivo é que era nossa única daily presencial, na sprint 4 foi falado sobre a importância da presença da quarta e que tentássemos comparecer nela na sprint 5, porém novamente apesar de melhorar a taxa de membros presentes, a de membros faltantes foi maior.
+Nossa decisão juntamente como equipe foi passar a daily de quarta para daily remota como todas as outras, e esperamos que com isso o problema da daily de quarta seja resolvido nas próximas sprints.
