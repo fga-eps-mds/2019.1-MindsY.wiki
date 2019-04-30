@@ -2,10 +2,12 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 25/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)/[João Carlos](https://github.com/joao4018)
 26/04/2019|1.0.1|Correção na coleta de métricas|[João Carlos](https://github.com/joao4018)
-26/04/2019|1.0.2|Coleta de métricas|[João Carlos](https://github.com/joao4018)
+26/04/2019|1.0.2|Coleta de métrcas|[João Carlos](https://github.com/joao4018)
 28/04/2019|1.0.8|Coleta de métricas Sprint 5|[João Carlos](https://github.com/joao4018)/[Debora](https://github.com/deborapvilela)
 29/04/2019|1.1.0|Análise|[João Carlos](https://github.com/joao4018)
-
+30/04/2019|1.1.1|Análise commitsxhora|[João Carlos](https://github.com/joao4018)
+30/04/2019|1.1.2|Metricas|[João Carlos](https://github.com/joao4018)/[Matheus Filipe](https://github.com/MatheusFilipe95)
+30/04/2019|1.2.0|Análise commitsxhora / conhecimentoxhora|[João Carlos](https://github.com/joao4018)
 
 
 ## Burndown
@@ -103,6 +105,8 @@ Story Points Remanescentes: 21
 ## Análise
 
 O velocity da equipe sempre teve em ascensão, melhorando a cada sprint mesmo durante sprints conturbadas o velocity não teve queda a até a sprint 5, única queda registrada onde perdemos 1,33 de velocity, não é preocupante porém vamos voltar a planejar de forma que consigamos manter o velocity oscilando próximo a 54, que é uma quantidade de pontos consideráveis para cada sprint e que tenhamos uma entrega final de qualidade.
+
+[![](./images/velocity_x_pontos.jpg)](./image/velocity_x_pontos.jpg)
 
 ## Horas totais trabalhadas
 
@@ -322,4 +326,38 @@ Com esse gráficos nós buscamos tentar entender como eles estão utilizando as 
 * Daniel => 0,33 Commits/hora
 * Lude => 0,18 Commits/hora
 * Nathália => 0,36 Commits/hora
-## Análise
+  
+### Análise
+
+Temos 3 membros que estão utilizando a maior parte das horas trabalhadas para de fato trabalhar(Desenvolver código) no projeto, destaques: Nathália, Daniel, Pedro.
+
+#### Conhecimento x Horas
+
+[![](./images/Daniel_horas_x_conhecimento.jpg)](./image/Daniel_horas_x_conhecimento.jpg)
+
+* 0,052 conhecimento/hora
+
+[![](./images/Pedro_horas_x_conhecimento.jpg)](./image/Pedro_horas_x_conhecimento.jpg)
+
+
+* 0,12 conhecimento/hora
+
+[![](./images/Nathalia_horas_x_conhecimento.jpg)](./image/Nathalia_horas_x_conhecimento.jpg)
+
+
+* 0,105 conhecimento/hora
+
+[![](./images/Lude_horas_x_conhecimento.jpg)](./image/Lude_horas_x_conhecimento.jpg)
+
+
+* 0,16 conhecimento/hora
+
+[![](./images/Debora_horas_x_conhecimento.jpg)](./image/Debora_horas_x_conhecimento.jpg)
+
+* 0,085 conhecimento/hora
+
+### Análise
+Lude se destacou nesse quesito em relação ao outros membros, notamos que utilizou muito do seu tempo para adquirir conhecimento.
+
+## Análise Conhecimento x Horas - Commits x Horas
+Tivemos pontos positivos ao analisar as horas trabalhadas, como por exemplo o Daniel, Pedro e Nathália utilizou muito do tempo trabalhado para desenvolver, porém ao analisarmos o quesito conhecimento o Daniel teve o pior aprimoramento das habilidades, para não deixa-lo estagnado nesse nível de conhecimento vamos utilizar uma estratégia específica pra ele e iremos passar ele para trabalhar com o front-end, já que ele é o nosso membro com maior propriedade no back-end e o deixamos nas últimas sprints de desenvolvimento no back e o Lude adquiriu muita experiencia sendo seu pareamento. Já a Nathália não tinha conhecimento nem sobre back nem front, alocamos ela para trabalhar no front e ela aprendeu muito durante esse processo, o Pedro apesar de ser o membro com maior conhecimento em html e css, aprendeu bastante no front utilizando uma tecnologia desconhecida por ele "Angular 6", o Lude deu bastante assistência para o Daniel e usou seu tempo para aprender durante as sprints tendo o maior rendimento das horas trabalhas pelo conhecimento, vamos mantê-lo no back para que possa usar o conhecimento adquirido, a Débora teve dificuldade tanto para desenvolver como para adquirir conhecimento tendo os rendimentos mais baixos da equipe de desenvolvimento, mas vamos adotar novas estratégias para ela como sabemos ela dedicou bastante do tempo trabalhado para aprender sobre microsserviços, podemos explorar esse lado dela e deixar que ela ajude a arquiteta e também foi alocada para trabalhar juntamente com o Scrum Master na Sprint 6 com a intenção de que assuma o papel em breve.
