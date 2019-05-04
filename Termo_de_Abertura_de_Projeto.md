@@ -1,4 +1,3 @@
-# Termo de Abertura do Projeto
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
@@ -6,6 +5,7 @@
 |02/04/2019|1.1.0|Adição de links do sumário|Matheus Filipe|
 |10/04/2019|1.1.1|Corrigindo tabela de custos|Matheus Filipe|
 |10/04/2019|1.1.2|Corrigindo tabela de custos|Matheus Filipe|
+|03/05/2019|1.1.3|Corrigindo página|Matheus Filipe|
 
 ## Sumário
 1. [Introdução](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/TermoDeAberturaDeProjeto#1-introdu%C3%A7%C3%A3o)
