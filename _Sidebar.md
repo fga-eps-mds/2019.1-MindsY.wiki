@@ -37,8 +37,9 @@
 ***
 
 ### EPS
-* [Termo de Abertura do Projeto](TermoDeAberturaDeProjeto)
-* [Estrutura Analítica do Projeto](EstruturaAnaliticadoProjeto)
+* [Termo de Abertura do Projeto](Termo_de_Abertura_de_Projeto)
+* [Estrutura Analítica do Projeto](Estrutura_Analitica_do_Projeto)
+* [ROI](ROI)
 * [Metodologia](metodologia)
 * [Gerenciamento de Riscos](gerenciamentoRiscos)
   - [Registro dos Riscos](registroRiscos)

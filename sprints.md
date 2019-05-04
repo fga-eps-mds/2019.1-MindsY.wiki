@@ -30,3 +30,7 @@
   - [Planejamento da Sprint](Planejamento_5)
   - [Review da Sprint](Review_5)
   - [Retrospectiva da Sprint](Retrospectiva_5)  
+
+* Sprint 6
+  - [Planejamento da Sprint](Planejamento_6)
+  - [Retrospectiva da Sprint](Retrospectiva_6)  

@@ -34,6 +34,7 @@
 |US17|Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente|Alta|
 |US18|Eu, como pisicólogo, quero ter a possibilidade de visualizar o perfil de um paciente|Alta| 
 |-|**Manter avaliação**|-|
+|US19|Eu, como pisicólogo, quero ter a possibilidade de criar uma avaliação(teste)|Alta|
 
 
 
