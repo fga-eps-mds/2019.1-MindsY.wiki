@@ -1,4 +1,3 @@
-
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |31/03/2019|1.0.0|Criação do documento|Matheus Filipe|
