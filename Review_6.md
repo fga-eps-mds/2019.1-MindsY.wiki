@@ -1,6 +1,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+05/05/2019|1.1.0|Riscos|[João Carlos](https://github.com/joao4018)
+
 
 
 ## Resumo
@@ -81,35 +83,33 @@ Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos. Devid
 
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 :--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-|RN2.3|Problemas de saúde|João Carlos/Nathália/Débora|João Carlos/Nathália/Débora|Aceitar
+|RN1.6|Falta de deploy continuo|Filipe Dias|Filipe Dias|Evitar
+|RN1.8|Falta de testes|João Carlos|MDS|Evitar
+|RN2.3|Problemas de saúde|Débora|Débora|Aceitar
+|RN2.9|Membros ocupados com provas de outras disciplinas|João Carlos|MDS/EPS|Mitigar
 |RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
-|RP2.13|Equipe de EPS conseguiu mostrar a importância do projeto|horas de estudos pelos membros de MDS|João Carlos|MDS|Melhorar
-|RP2.15|EPS realizou uma apresentação de tudo que aconteceu até a R1 para os membros de MDS|EPS|EPS/MDS|Aceitar
-|RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
-|RN4.2|Cliente não responde o PO e não envia documento necessários para o desenvolvimento do projeto|Matheus|PO|Mitigar
+|RN2.12|Atraso de entrega|João Carlos|MDS/Amanda|Reduzir
 
-Riscos Negativos = 24 + 6 + 40 + 40  = 110 pontos.
+Riscos Negativos = 16 + 24 + 24 + 15 + 40 + 6 = 125 pontos.
 
 
-Riscos Positivos = 40 + 15 + 9 = 64 pontos.
+Riscos Positivos = 0 = 0 pontos.
 
 
-Riscos = 110 + 64 = 174 pontos.
+Riscos = 110 + 0 = 125 pontos.
 
 
 ## Análise e medidas tomadas
-Nessa sprint houve sérios problemas com entrega das issues e a mais importante nao foi entregue, por esse motivo trouxemos um risco de 40 pontos negativos, e voltamos a subir nossa soma de riscos negativos, por outro lado também trouxemos outro ponto positivo subindo mais 9 pontos desde a ultima sprint mas de qualquer forma temos muito trabalho para reduzir os riscos negativos para a proxima sprint.
-
+Nessa sprint houve sérios problemas com entrega das issues, por esse motivo trouxemos um risco de 40 pontos negativos, e voltamos a subir nossa soma de riscos negativos, pela primeira vez não tivemos nenhum risco positivo, demonstrando assim uma baixa na entrega dos incrementos desenvolvidos pelos membros, nossa soma dos ponto de risco foi de 125 pontos, pode parecer pouco mas é apenas risco negativo, trazendo assim só baixa na qualidade da entrega do produto.
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:
+RN1.6|Ocorrido|Problema grave apontado durante a R1|Para demonstrar que o produto pode ser executado temos que efetuar o deploy
+RN1.8|Monitorando|Desenvolvimento sem teste|baixa qualidade na entrega.
 RN2.3|Ocorrido|Membros tiveram problemas de saúde durante a sprint|Problema de saúde afeta o desenvolvimento
-RN2.11|Monitorando|Treinamentos e ajuda aos membro com problemas sempre que necessário|Atraso no desenvolvimento
-RP2.13|Ocorrido|Membros trabalhando a mais por vontade própria|Continuar incentivando-os a desenvolver o Mindsy
-RP2.17|Ocorrido|Continuar no auxílio do aprendizado|Superação de dificuldades com a tecnologia usada
-RN2.9|Ocorrido|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
-RP2.15|Ocorrido|Houve uma apresentação realizada pelo Filipe Dias|Membros adquiriram conhecimentos para a apresentação da R1
-RN4.2|Monitorando|Falta de documentos para issues de prioridade alta|Trabalho atrasado.
+RN2.9|Monitorando|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
+RN2.11|Monitorando|Acompanhamento e sempre correndo atrás do membro faltante para saber os motivos da falta|
+RN2.12|Ocorrido|Acompanhamento para verificar se a equipe esta trabalhando, atipicamente ocorreu esse problema que a equipe estacionou na sprint|baixa no velocity, débito técnico.
 
 
 [![](./images/matrizRiscos.jpg)](./image/matrizRiscos.jpg)
