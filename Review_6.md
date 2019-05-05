@@ -10,17 +10,15 @@ Data|Versão|Descrição|Autor
 ***
 |Issue|Membros|Pontos|Status|
 |---|---|---|---|
-|#82|Amanda|5|Entregue|
-|#79|Filipe|13|Entregue|
-|#78|João Carlos, Matheus|13|Entregue|
-|#76|João Carlos|5|Entregue|
-|#75|Amanda|8|Pendente|
-|#73|MDS, EPS|8|Entregue|
-|#72|MDS|-|Entregue|
-|#71|MDS|13|Pendente|
-|#70|MDS|-|Entregue|
-|#68|MDS|-|Entregue|
-|#69|Matheus|3|Entregue|
+|#95|Matheus Filipe, João Carlos|5|Entregue
+|#94|Matheus Filipe, João Carlos|8|Entregue
+|#91|João Carlos|5|Entregue
+|#90|Matheus Filipe|5|Entregue
+|#87|Pedro, Débora, Nathália|8|Pendente
+|#86|Lude, Daniel|8|Pendente
+|#75|Amanda|8|Pendente
+|#71|MDS|13|Entregue
+
 
 
 
