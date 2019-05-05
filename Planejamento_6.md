@@ -1,11 +1,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/joao4018),[João Carlos](https://github.com/joao4018)
-<<<<<<< HEAD
 05/04/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
 
-=======
->>>>>>> c5a42bd32a5632adcb3cf1ad2979a69451deec8d
 ## Resumo
 
 * Sprint Goal: Manter Paciente.
