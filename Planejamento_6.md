@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-02/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/joao4018)
-
+02/04/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/joao4018),[João Carlos](https://github.com/joao4018)
+05/04/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
 
 ## Resumo
 
@@ -30,8 +30,8 @@ Para essa sprint decidimos focar no desenvolvimento de todas as funcionalidades 
 * #94 Gerar gráficos para análise das sprints 00 até 05.
 * #91 Acompanhamento e gerenciamento da equipe.
 * #90 Documento ROI.
-* #87 [US17] Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente.
-* #86 [US17] Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente.
+* #87 [US17] Eu, como psicólogo, quero ter a possibilidade de cadastrar um paciente.
+* #86 [US17] Eu, como psicólogo, quero ter a possibilidade de cadastrar um paciente.
 * #75 Estabelecer comunicação do back-end com o banco de dados real.
 * #71 Estabelecer comunicação entre o front-end e o back-end
 
