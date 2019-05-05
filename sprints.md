@@ -33,4 +33,5 @@
 
 * Sprint 6
   - [Planejamento da Sprint](Planejamento_6)
+  - [Review da Sprint](Review_6)
   - [Retrospectiva da Sprint](Retrospectiva_6)  
