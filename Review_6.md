@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018), [Nathalia Lorena Cardoso](https://github.com/Natilorens)
 05/05/2019|1.1.0|Riscos|[João Carlos](https://github.com/joao4018)
+11/05/2019|1.1.1|Revsão|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -67,7 +68,7 @@ Somas das médias.
 
 ## Quadro de Daily
 
-Tivemos uma redução na presença da daily na sprint 6, com assiduidade da equipe em 75,55% a meta para sprints posteriores continua sendo 90%.
+Tivemos uma redução na presença da daily na sprint 6,a adesão pela sprint de quarta remota mostrou-se bem positiva com 100% de presença, com assiduidade da equipe em 75,55% a meta para sprints posteriores continua sendo 90%.
 
 [![](./images/dailySprint6.jpg)](./image/dailySprint6.jpg)
 
