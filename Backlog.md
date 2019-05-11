@@ -30,11 +30,14 @@
 |US17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
 |US18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
 |-|**Manter paciente**|-|
-|US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Alta|
+|US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
 |US17|Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente|Alta|
 |US18|Eu, como pisicólogo, quero ter a possibilidade de visualizar o perfil de um paciente|Alta| 
 |-|**Manter avaliação**|-|
-|US19|Eu, como pisicólogo, quero ter a possibilidade de criar uma avaliação(teste)|Alta|
+|US19|Eu, como pisicólogo, quero ter a possibilidade de criar uma avaliação|Alta|
+|US20|Eu, como pisicólogo, quero ter a possibilidade de editar uma avaliação|Alta|
+|US21|Eu, como pisicólogo, quero ter a possibilidade de excluir uma avaliação|Alta|
+|US22|Eu, como pisicólogo, quero ter a possibilidade de visualizar uma avaliação|Alta|
 
 
 
