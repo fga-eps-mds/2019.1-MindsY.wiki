@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-05/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+05/05/2019|1.0.0|Documento Inicial|[Nathalia Lorena Cardoso](https://github.com/Natilorens)
 05/05/2019|1.1.0|Riscos|[João Carlos](https://github.com/joao4018)
 
 
@@ -23,18 +23,18 @@ Data|Versão|Descrição|Autor
 
 
 ## Análise do Scrum Master
+<p> O foco dessa sprint foi o preparo dos membros para a apresentação da Release 1 e a entrega da conexão entre front-end e back-end que já tinha sido uma pendência da sprint passada, no entanto, a equipe conseguiu realizar a comunicação. Após a Release 1 observou-se tanto uma dificuladade do time de MDS quanto o de EPS de dar continuidade às histórias de usuário definidas para essa sprint que resultou num atraso do desenvolvimento do projeto.
 
-O trabalho dessa sprint ficou prejudicado devido a dificuldade na integração do front-end com o back-end. A meta principal do grupo, que eram as requisições Http, não foi concluída; essa falha grave resultou em um retardo no desenvolvimento do projeto uma vez que essa era o nosso Sprint Goal. Algumas dificuldades com as tecnologias foram observadas tanto por parte de MDS como por EPS, porém o time de EPS continuou com o suporte nas dúvidas que surgiram. 
 
 ## Burndown
 
-O formato do gráfico do burndown se justifica pela demora na atualização do zenhub e uso do mesmo somente nos últimos dias da sprint. Houve alguns atrasos devido dificuldades com algumas tecnologias envolvidas na produção e falta de planejamento; trabalharemos nisso para as futuras sprints.
+O formato do gráfico do burndown se justifica pela intensa atividade das equipes antes da Release 1 e um déficit de desenvolvimento dos times após a apresentação da Release 1. Houve alguns atrasos devido dificuldades com a integração entre front-end e back-end.
 
 [![](./images/burndownSprint6.jpg)](./image/burndownSprint6.jpg)
 
 ## Velocity 
-Velocity: 53.67
-Foram fechados 47 de 68 pontos na Sprint 5. Menos pontos que nosso velocity anterior e duas issues não fechadas, com pendências.
+Velocity: 51.14
+Foram fechados 36 de 60 pontos na Sprint 6. Menos pontos que nosso velocity anterior e duas issues não fechadas, com pendências.
 
 [![](./images/velocitySprint6.jpg)](./image/velocitySprint6.jpg)
 
@@ -44,17 +44,17 @@ Foram fechados 47 de 68 pontos na Sprint 5. Menos pontos que nosso velocity ante
 
 [![](./images/MDSHoras6.jpg)](./image/MDSHoras6.jpg)
 
-Assim como na sprint passada todos os membros de MDS conseguiram cumprir a meta de horas semanais recomendadas com um membro se destacando, como o Daniel que se dedicou mais de 20 horas ao final da sprint. O esforço da equipe está sendo um ponto muito positivo durante o decorrer da disciplina. O integrante Pedro segue bem na área do front-end sempre auxiliando e liderando o aprendizado dos outros membros, além disso o Lude juntamente com o Daniel demonstram grandes avanços na parte do back-end e banco de dados, a desenvolvedora Nathália se esforça ao máximo na busca do conhecimento necessário mesmo durante semanas atarefadas. Apesar de não conseguir contribuir muito com a parte de front-end, a desenvolvedora Débora conseguiu resolver as pendências nos documentos da wiki. Entretanto, os esforços para a integração entre front e back end não foram suficientes em meio às dificuldades com as tecnologias, o que impediu parte do planejamento dessa sprint.
+<p> Nessa sprint o time de MDS no geral trabalhou bem menos do que a meta de horas semanais recomendadas e do que na sprint anterior, dessa forma, pode-se considerar um aspecto negativo da sprint. No entanto, os membros Pedro e Daniel ainda se destacaram com mais horas trabalhadas. Os membros focaram na finalização da documentação do projeto e na preparação para a Release 1. E apesar do atraso e dificuldades na sprint passada em realizar a comunicação entre front-end e back-end a equipe obteve sucesso e conseguiu solucionar a pendência. Infere-se também a partir da tabela que após a Release 1 a equipe apresentou débito em relação a continuação das histórias de usuário.
 
 ### EPS
 
 [![](./images/EPSHoras6.jpg)](./image/EPSHoras6.jpg)
 
-O trabalho dos membros de EPS ficou um pouco divido entre alguns membros trabalhando mais que a meta semanal como foi o caso da Amanda e do Matheus e o restante do time manteve a média de horas semanais em relação a sprint anterior.
+O time de EPS no geral esteve abaixo da meta de horas semanais recomendadas e da sprint passada, no entanto, os membros João Carlos e Matheus se destacaram com mais horas trabalhadas nessa sprint. Amanda teve menos horas trabalhadas em relação aos demais, no entando, ela utilizou todo o seu tempo para auxiliar o time de MDS na comunicação front-end e back-end.
 
 ## Quadro de conhecimento
 
-EPS subiu pouco no nível de conhecimento passando a soma das médias de 28 para 28,5. Por outro lado o time de MDS teve um crescimento maior em relação a sprint passada, elevando sua média em quase 2 pontos.
+ Nessa sprint concluiu-se que o nível de conhecimento dos times de MDS e EPS se mantiveram os mesmos.
 
 
 Somas das médias.
@@ -67,14 +67,14 @@ Somas das médias.
 
 ## Quadro de Daily
 
-Tivemos uma aumento na presença da daily na sprint 5, com assiduidade da equipe em 80%; a meta para sprints posteriores continua sendo 90%.
+Tivemos uma redução na presença da daily na sprint 6, com assiduidade da equipe em 75,55% a meta para sprints posteriores continua sendo 90%.
 
 [![](./images/dailySprint6.jpg)](./image/dailySprint6.jpg)
 
-36 presenças / 9 faltas
-Porcentagem de presença: 80%
+34 presenças / 11 faltas
+Porcentagem de presença: 75,55%
 
-Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos. Devido as faltas na daily presencial das sprints anteriores, foi acordado entre os membro de para a daily presencial para uma remota, diminuindo assim a incidência de faltas.
+Foi uma queda e novamente o risco RN2.11 aparece nos registros dos riscos. A falta de comprometimento dos dois times proporcionou uma daily com 100% de ausência dos membros. 
 
 ## Gerenciamento de riscos
 
