@@ -94,7 +94,7 @@ Riscos Negativos = 16 + 24 + 24 + 15 + 40 + 6 = 125 pontos.
 Riscos Positivos = 0 = 0 pontos.
 
 
-Riscos = 110 + 0 = 125 pontos.
+Riscos = 125 + 0 = 125 pontos.
 
 
 ## Análise e medidas tomadas
