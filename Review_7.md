@@ -21,7 +21,9 @@ Data|Versão|Descrição|Autor
 
 
 ## Análise do Scrum Master
-<p> O foco dessa sprint foi o preparo dos membros para a apresentação da Release 1 e a entrega da conexão entre front-end e back-end que já tinha sido uma pendência da sprint passada, no entanto, a equipe conseguiu realizar a comunicação. Após a Release 1 observou-se tanto uma dificuladade do time de MDS quanto o de EPS de dar continuidade às histórias de usuário definidas para essa sprint que resultou num atraso do desenvolvimento do projeto.
+Durante a sprint tivemos vários problemas, falta de repostas nas issues, falta de uso do zenhub, cobrança para os membros preencherem as tabelas, para usarem o zenhub, para comentar em issues, ou seja nesse dado momento do desenvolvimento, já deveria ser algo natural para os membros, porém não foi bem assim nessa sprint.
+A ausência de um membro devido a problemas de saúde gerou atrasado, mas analisando a sprint anterior certamente esse problema não foi o maior responsável pela falta de entregas, já que sprint passada tinhamos todos os membros presentes e ainda sim tivemos, queda no velocity, queda na presença de daily, mal uso do zenhub e etc.
+Pontos positivos foram, como conversado com o time, MDS vai assumir para a sprint 8, PO e SM; Membros adquiriram conhecimento durante essa sprint, foi ocasionado pelo fato de EPS entrar no desenvolvimento, assim elevando o conhecimento de alguns membros de EPS na tecnologia trabalhada.
 
 
 ## Burndown
