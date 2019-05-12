@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
   * Assitente SM: Nathália
 * Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
   * Assistente PO: Lude
-* Entrega prevista: 60 pontos.
+* Entrega prevista: 69 pontos.
 
 ## O que pode ser feito nessa sprint?
 
