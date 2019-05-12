@@ -46,13 +46,13 @@ sobrecarregar os membros.
 
 [![](./images/MDSHoras7.jpg)](./image/MDSHoras7.jpg)
 
-<p> Nessa sprint o time de MDS no geral trabalhou bem menos do que a meta de horas semanais recomendadas e do que na sprint anterior, dessa forma, pode-se considerar um aspecto negativo da sprint. No entanto, os membros Pedro e Daniel ainda se destacaram com mais horas trabalhadas. Os membros focaram na finalização da documentação do projeto e na preparação para a Release 1. E apesar do atraso e dificuldades na sprint passada em realizar a comunicação entre front-end e back-end a equipe obteve sucesso e conseguiu solucionar a pendência. Infere-se também a partir da tabela que após a Release 1 a equipe apresentou débito em relação a continuação das histórias de usuário.
+Débora teve um problema de saúde e precisou ser internada, isso justifica o quadro de horas, o Daniel no entanto conseguiu trabalhar 18 horas sendo um destaque do time, o restante do time cumpriu as horas estipuladas, apenas a Nathália não coneguiu.
 
 ### EPS
 
 [![](./images/EPSHoras7.jpg)](./image/EPSHoras7.jpg)
 
-O time de EPS no geral esteve abaixo da meta de horas semanais recomendadas e da sprint passada, no entanto, os membros João Carlos e Matheus se destacaram com mais horas trabalhadas nessa sprint. Amanda teve menos horas trabalhadas em relação aos demais, no entando, ela utilizou todo o seu tempo para auxiliar o time de MDS na comunicação front-end e back-end.
+Metade de ESP não bateu a meta, porém o Filipe e o Matheus conseguiram trabalhar a mais, e assim compensar o trabalho dos outros.
 
 ## Quadro de conhecimento
 
