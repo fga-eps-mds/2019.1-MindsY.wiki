@@ -39,3 +39,4 @@
 * Sprint 7
   - [Planejamento da Sprint](Planejamento_7)
   - [Review da Sprint](Review_7)
+  - [Retrospectiva da Sprint](Retrospectiva_7) 
