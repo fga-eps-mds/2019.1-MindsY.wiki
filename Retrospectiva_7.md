@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor
 * Ausência do ajuste de tarefas do zenhub por alguns membros.
 * Membro hospitalizado.
 * Falta de comentários nas issues.
-* Issues incoerentes.
+* Issues incoerentes. 
 * Acúmulo de mais tarefas com pendências.
 
 
