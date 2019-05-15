@@ -161,7 +161,7 @@ Diagrama Lógico (DL):
 
 [DL-V2](./images/logico-v2.png)
 
-DL-V3
+DL-V3:
 
 <p align="center">
   <img src="./images/logico-v3.png">
