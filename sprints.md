@@ -43,4 +43,7 @@
 
 * Sprint 8
   - [Planejamento da Sprint](Planejamento_8)
+  - [Review da Sprint](Review_8)
+  - [Retrospectiva da Sprint](Retrospectiva_8) 
+
  
