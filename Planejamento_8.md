@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 13/05/2019|1.0.0|Documento Inicial|[Natilorens](https://github.com/Natilorens)
+17/05/2019|1.1.0|Atualizando Planejamento|[Lude Ribeiro](https://github.com/luderibeiro)
 
 ## Resumo
 
@@ -19,7 +20,7 @@ Arquiteto -> Comunicar o banco de dados com o back-end.
 
 ## Estratégia
 
-*******************************PO ATUALIZAR!!!******************************************************************************************************************************************************Para essa sprint decidimos focar no desenvolvimento de todas as funcionalidades referentes à manter um paciente. Decidimos ainda manter os mesmos pareamentos da sprint passada por essa sprint ser a última antes da release 01, achamos melhor manter a mesma configuração de times tanto para front-end quanto para back-end, outro motivo foi optarmos esperar o resultado da banca avaliadora para termos um feedback mais objetivo sobre a nossa metodologia. A comunicação do back com o front-end ainda esta pendente a muito tempo portanto ainda faz parte do objetivo dessa sprint. Pretendemos mudar os pareamentos nas seguintes sprints. **************************************************************************************************************************************************************************************
+Para esta sprint decidimos focar na melhoria das funcinalidades e microservices. Decidimos que seriam feitos pareamentos por grupo, um relacionado diretamente ao back end e banco de dados, outro relacionado ao front end, assim temos [Daniel Sousa](https://github.com/dansousamelo) e [Lude Ribeiro](https://github.com/luderibeiro), de MDS, e [Amanda Vieira Pires](amandoca_779@hotmail.com) e [Matheus Felipe](mafieu666@hotmail.com) de EPS, reponsáveis pelo processo de melhoria de funcionalidades e microservices na parte do back-end, na parte do front-end temos [Pedro Miranda](https://github.com/pedroMiranda7410) e [Débora Viela](https://github.com/deborapvilela), e [João Carlos Porto dos Reis](joao4018@gmail.com) e [Filipe Dias Soares Lima](lipao.dias@hotmail.com) de EPS. Acreditamos que esta Sprint alocada desta maneira fará com que tudo o que já foi produzido estará funcional, permitindo assim, após esta Sprint o deploy contínuo do produto. Prentendemos realocar os pareamentos na próxima Sprint.
 
 ## Quais issues serão feitas?
 
