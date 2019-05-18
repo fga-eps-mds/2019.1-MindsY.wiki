@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-11/05/2019|1.0.0|Documento Inicial|[Nathalia Lorena](https://github.com/Natilorens)
+18/05/2019|1.0.0|Documento Inicial|[Nathalia Lorena](https://github.com/Natilorens)
 
 
 ## Quais os pontos positivos?
