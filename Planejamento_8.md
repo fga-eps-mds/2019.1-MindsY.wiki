@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 13/05/2019|1.0.0|Documento Inicial|[Natilorens](https://github.com/Natilorens)
 17/05/2019|1.1.0|Atualizando Planejamento|[Lude Ribeiro](https://github.com/luderibeiro)
+18/05/2019|1.1.1|Revisão|[Nathalia Lorena](https://github.com/Natilorens)
 
 ## Resumo
 
@@ -27,8 +28,10 @@ Para esta sprint decidimos focar na melhoria das funcinalidades e microservices.
 * #118 Corrigir erros nos métodos GET e EDIT no microserviço de psicólogo.
 * #115 Gerar autenticação no login.
 * #114 [US22] Eu, como psicólogo, quero ter a possibilidade de visualizar um avaliação.
+* #113 Corrigir o componente de routes.
 * #112 Estabelecer conexão com o back-end em todos os microservices.
 * #111 Melhorar a navegabilidade do sistema.
+* #110 Corrigir os nomes dos componentes.
 * #109 Correção da tela de listangem de pacientes.
 * #108 [US5]Implementar swagger para todos os microservices.
 * #107 Realizar correções no banco de dados.
@@ -47,8 +50,10 @@ Trabalho bem distribuído entre as equipes de MDS e EPS para o fechamento da pri
 |#118|Daniel|-|
 |#115|Filipe, Pedro|13|
 |#114|Filipe, Pedro|13|
+|#113|João, Felipe|-|
 |#112|Filipe, Pedro, João, Débora|-|
 |#111|João, Débora|-|
+|#110|João, Débora|-|
 |#109|Filipe, Pedro|-|
 |#108|Amanda, Matheus, Lude, Daniel|13|
 |#107|Amanda, Matheus|-|
