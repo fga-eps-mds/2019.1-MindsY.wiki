@@ -6,6 +6,7 @@
 |19/04/2019|1.2.0|Melhoria da padronização do backlog|Matheus Filipe|
 |20/04/2019|1.2.1|Mudança de nomenclatura dos ID|Matheus Filipe|
 |28/04/2019|1.2.1|Adição de novas histórias de usuário|Matheus Filipe|
+|22/05/2019|1.3.0|Criação de tabela de histórias concluídas|Lude Ribeiro|
 
 
   
@@ -23,17 +24,8 @@
 |US11|Eu, como pisicólogo, quero ter acesso à sugestões de diagnósticos para o usuário|Baixa|
 |US12|Eu, como pisicólogo, quero um produto com uma interface gráfica com layout de cores adequada ao tema psicologia|Baixa|
 |US13|Eu, como pisicólogo, quero ter acesso à uma tabela com dados brutos, percentil e classificação do paciente de cada teste realizado|Baixa|
-|US14|Eu, como pisicólogo, quero ter acesso à uma página home|Alta|
-|US15|Eu, como pisicólogo, quero ter acesso à um menu lateral de ações|Média|
-|US16|Eu, como pisicólogo, quero ter acesso à uma barra de navegação|Baixa|
-|-|**Manter usuário**|-|
-|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
-|US18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
 |-|**Manter paciente**|-|
 |US04|Eu, como pisicólogo, quero visualizar uma lista de pacientes em atendimento|Média|
-|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente|Alta|
-|US18|Eu, como pisicólogo, quero ter a possibilidade de visualizar o perfil de um paciente|Alta| 
-|US23| Eu, como psicólogo, quero ter a possibilidade de editar o perfil de um paciente|Média|
 |-|**Manter avaliação**|-|
 |US19|Eu, como pisicólogo, quero ter a possibilidade de criar uma avaliação|Alta|
 |US20|Eu, como pisicólogo, quero ter a possibilidade de editar uma avaliação|Alta|
@@ -41,6 +33,20 @@
 |US22|Eu, como pisicólogo, quero ter a possibilidade de visualizar uma avaliação|Alta|
 
 
+|Histórias finalizadas|
+|---------------------|
+|ID|User Story|Prioridade|
+|--|----------|----------|
+|US14|Eu, como pisicólogo, quero ter acesso à uma página home|Alta|
+|US15|Eu, como pisicólogo, quero ter acesso à um menu lateral de ações|Média|
+|US16|Eu, como pisicólogo, quero ter acesso à uma barra de navegação|Baixa|
+|-|**Manter usuário**|-|
+|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastro no sistema através do número de CRP(habilitação)|Alta|
+|US18|Eu, como pisicólogo, quero poder visualizar meu perfil de usuário do sistema|Baixa|
+|-|**Manter paciente**|-|
+|US17|Eu, como pisicólogo, quero ter a possibilidade de cadastrar um paciente|Alta|
+|US18|Eu, como pisicólogo, quero ter a possibilidade de visualizar o perfil de um paciente|Alta| 
+|US23|Eu, como psicólogo, quero ter a possibilidade de editar o perfil de um paciente|Média|
 
 #### Legenda:
 
