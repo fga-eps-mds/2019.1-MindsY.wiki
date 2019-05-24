@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autor
 * Acúmulo de mais tarefas com pendências.
 * Familiar hospitalizado ocasionando ausência de membro na reunião.
 * Dificuldade de integração com back-end.
-* Membro ausente na reunião.
+
 
 
 ## O que pode ser melhorado?
