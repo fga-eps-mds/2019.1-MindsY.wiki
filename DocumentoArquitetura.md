@@ -13,6 +13,7 @@
 |16/04/2019|0.9.0|Adicionando a versão 3 do MER|Amanda Pires|
 |23/04/2019|1.0.0|Alterando tópico 2|Débora Vilela|
 |27/04/2019|1.0.1|Retirando tópico visão de casos de uso|Daniel de Sousa|
+|27/05/2019|1.1.0|Adicionando versão 4 do DL|Amanda Pires, Daniel Sousa e Matheus Filipe|
 ---
 
 ## Documento de Arquitetura
@@ -161,10 +162,12 @@ Diagrama Lógico (DL):
 
 [DL-V2](./images/logico-v2.png)
 
-DL-V3:
+[DL-V3](./images/logico-v3.png)
+
+DL-V4
 
 <p align="center">
-  <img src="./images/logico-v3.png">
+  <img src="./images/logico-v4.png">
 </p>
 
 ### 6 Visão de deploy
