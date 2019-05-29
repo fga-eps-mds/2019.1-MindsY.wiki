@@ -18,9 +18,9 @@ Nosso objetivo é começar a trabalhar com mais tasks visando a qualidade do sof
 * #128 Reunião com cliente. 
 * #126 Criar API Gateway para orquestrar os microsserviços.
 * #124 Criptografar senha no banco de dados. 
-* #123 [US21] - Eu, como pisicólogo, quero ter a possibilidade de excluir uma avaliação.
-* #122 [US 20] - Eu, como pisicólogo, quero ter a possibilidade de editar uma avaliação.
-* #121 [US - 19] Eu, como pisicólogo, quero ter a possibilidade de criar uma avaliação
+* #123 [US21] - Eu, como psicólogo, quero ter a possibilidade de excluir uma avaliação.
+* #122 [US 20] - Eu, como psicólogo, quero ter a possibilidade de editar uma avaliação.
+* #121 [US - 19] Eu, como psicólogo, quero ter a possibilidade de criar uma avaliação
 * #120 [TS] - Testar components existentes.
 * #115 Gerar autenticação no login.
 * #112 Estabelecer conexão com o back-end em todos os microservices.
