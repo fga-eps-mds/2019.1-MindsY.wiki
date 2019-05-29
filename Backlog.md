@@ -7,6 +7,7 @@
 |20/04/2019|1.2.1|Mudança de nomenclatura dos ID|Matheus Filipe|
 |28/04/2019|1.2.1|Adição de novas histórias de usuário|Matheus Filipe|
 |22/05/2019|1.3.0|Criação de tabela de histórias concluídas|Lude Ribeiro|
+|29/05/2019|1.3.1|Criação de tabela de histórias concluídas|Matheus Filipe|
 
 
   
@@ -33,7 +34,7 @@
 |US22|Eu, como psicólogo, quero ter a possibilidade de visualizar uma avaliação|Alta|
 
 
-Histórias finalizadas
+<h3>Histórias finalizadas</h3>
 
 |ID|User Story|Prioridade|
 |--|----------|----------|
