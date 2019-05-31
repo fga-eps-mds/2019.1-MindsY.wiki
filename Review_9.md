@@ -11,21 +11,19 @@ Data|Versão|Descrição|Autor
 |---|---|---|---|
 |Issue|Membros|Pontos|
 |---|---|---|
-|#118|Daniel|-|Entregue |
-|#115|Filipe, Pedro|13|Pendente |
-|#114|Filipe, Pedro|13|Entregue |
-|#113|João, Felipe|-|Entregue |
-|#112|Filipe, Pedro, João, Débora|-|Pendente |
-|#111|João, Débora|-|Entregue |
-|#110|João, Débora|-|Entregue |
-|#109|Filipe, Pedro|-|Pendente |
-|#108|Amanda, Matheus, Lude, Daniel|13|Pendente |
-|#107|Amanda, Matheus|-|Entregue |
-|#106|Lude, Daniel|-|Entregue |
-|#105|Amanda, Daniel|-|Pendente |
-|#102|Filipe, Pedro|8|Entregue |
-|#87|João, Débora|8(Débito)|Entregue |
-|#75|Amanda|8(Débito)|Pendente |
+|#128|Matheus|-|Entregue
+|#126|Daniel, Amanda|-|Pendente
+|#124|Daniel, Amanda|-|Entregue
+|#123|Nathália, Débora|-|Pendente
+|#122|Nathália, Débora|8|Pendente
+|#121|Filipe, Pedro|5|Pendente
+|#120|João|8|Entregue
+|#115|Filipe, Pedro|-(Débito)|Entregue
+|#112|Filipe, Pedro, João, Débora|-(Débito|Pendente
+|#109|Filipe, Pedro|-(Débito)|Entregue
+|#108|Amanda, Matheus, Lude, Daniel|13(Débito)|Pendente
+|#105|Amanda, Daniel|-(Débito)|Entregue
+|#75|Amanda, Daniel|8(Débito)|Entregue
 
 
 ## Análise do Scrum Master
@@ -91,27 +89,25 @@ Porcentagem de presença: 57,77%
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 :--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
 
-|RN1.8|Falta de testes|Entrega com baixa cobertura|Nathalia Lorena|MDS/EPS|Mitigar
-|RN2.8|Falta em reunião|Membro sem saber o que aconteceu|Nathalia Lorena|Pedro|Evitar
-|RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|Nathalia Lorena|MDS/EPS|Mitigar
-|RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|Nathalia Lorena|MDS/EPS|Mitigar
-|RN2.12|Atraso de entrega|Débitos novamente não entregues|Nathalia Lorena|MDS/EPS|Reduzir
-|RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|Nathalia Lorena|EPS/MDS|Melhorar
+|RN1.8|Falta de testes|Entrega com baixa cobertura|João Carlos|MDS/EPS|Mitigar
+|RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|João Carlos|MDS/EPS|Mitigar
+|RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
+|RN2.12|Atraso de entrega|Débitos novamente não entregues|João Carlos|MDS/EPS|Reduzir
+|RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
 |RP2.14|Membros interessados|Equipe buscando conhecimento|MDS/EPS|MDS/ESP|Melhorar
 
-Riscos Negativos =  24 + 10 + 15 + 6 + 40 = 95 pontos.
+Riscos Negativos =  24 + 10 + 15 + 6 = 55 pontos.
 
 
 Riscos Positivos = 25 + 40 = 65 pontos.
 
 
-Riscos = 95 + 65 = 160 pontos.
+Riscos = 95 + 65 = 110 pontos.
 
 
 ## Análise e medidas tomadas
 
-Nessa sprint pode-se ver que houve diminuição dos riscos negativos comparados a sprint anterior, demonstrando maior desempenho da equipe. Além disso, os membros continuaram a adquirir conhecimento e a realizar bons pareamentos mantendo, dessa forma, a pontuação de riscos positivos.
-Nessa sprint ainda tivemos issues pendentes, por esse fator trouxemos um risco de 40 pontos negativos, no entanto, como dito antes os riscos negativos tiveram decréscimo de pontos, um fator bastante positivo para a equipe. 
+
 
 ID do risco|Status|Descrição|Lições de gerenciamento de risco
 :--------:|:--------:|:--------:|:--------:

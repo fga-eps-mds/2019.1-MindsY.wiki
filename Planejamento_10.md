@@ -36,7 +36,7 @@ issue sem ponto "-" = Task.
 |#135|Daniel|-|
 |#134|Daniel, Amanda|-|
 |#126|Amanda|-|
-|#139|Matheus|5|
+|#139|Daniel, Matheus|5|
 |#138|Nathália, Débora|8
 |#137|Filipe, Pedro|5|
 |#136|João|8|
