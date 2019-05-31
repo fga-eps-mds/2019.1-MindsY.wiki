@@ -30,9 +30,8 @@ Data|Versão|Descrição|Autor
 
 ## Análise do Scrum Master
 
-Durante a sprint 8 tivemos membros de MDS assumindo efetivamente a função de SM e PO e colocando em prática conhecimentos passados através de membros de EPS. Pode-se observar que nessa sprint ainda persistiu o uso irregular do zenhub, no entanto, houve diminuição de comentários nas issues sem resposta, tornando-se quase ausente.
-De forma geral a equipe teve nessa sprint um aumento de horas trabalhadas, assim como aumento de presença nas dailys ao comparar-se com a sprint anterior, todavia, ainda obtivemos queda no velocity e issues pendentes.
-Nessa sprint o time de EPS seguiu desenvolvendo juntamente com o time de MDS, obtendo aumento de conhecimento e nivelamento entre os pareamentos.
+Estamos vindo com muitas difículdades a algum tempo, isso vem derrubando nosso velocity, notamos que muito das justificativas para a falta de entrega era a integração entre o Back e o Front, durante essa sprint tomamos a decisão de focar na finalização do front para a próxima sprint, e assim aliviando a difículdade em desenvolver o front com clareza, esperamos que com o back bem feito e terminado, desenvolver o front seja mais simples e intuítivo.
+Outro fator que não temos como melhorar é o fim do semestre que sobrecarrega os membros. 
 
 
 ## Burndown
@@ -43,10 +42,11 @@ O formato do gráfico do burndown se justifica pelo atraso da finalização de t
 
 ## Velocity 
 
-Velocity: 42,29
-Foram fechados 29 de 63 pontos na Sprint 8. Menos pontos que nosso velocity anterior e seis issues não fechadas, com pendências.
+Velocity: 36,57
+ Menos pontos que nosso velocity anterior e seis issues não fechadas, com pendências.
 Observou-se que o Velocity está reduzindo a cada sprint. Fato bastante preocupante para a equipe, vamos tentar reduzir os pontos na próxima para algo em torno do velocity atual, visando não
 sobrecarregar os membros.
+Decisão para a próxima sprint será finalizar o back, para que as issues do front sejam desenvolvidas e entregues.
 
 [![](./images/velocitySprint9.jpg)](./image/velocitySprint9.jpg)
 
@@ -56,13 +56,12 @@ sobrecarregar os membros.
 
 [![](./images/MDSHoras9.jpg)](./image/MDSHoras9.jpg)
 
-Nessa sprint o time de MDS conseguiu cumprir a meta de horas semanais trabalhadas, o membro Daniel segue em destaque trabalhando 20 horas nessa sprint, Nathalia trabalhou abaixo da média em relação aos demais, no entanto, nessa sprint assumiu papel de SM.
+Nessa sprint o time de MDS conseguiu cumprir a meta de horas semanais trabalhadas, o membro Daniel segue em destaquel, o membro Lude anda desaparecido já entramos em contato e sempre falamos sobre esse fato com ele, pode acabar sobrecarregando outros membros, mas são variáveis que não é possível ajustar.
 
 ### EPS
 
 [![](./images/EPSHoras9.jpg)](./image/EPSHoras9.jpg)
 
-Metade do time de EPS não bateu a meta semanal, porém, João e Filipe conseguiram trabalhar a mais, e assim compensar o trabalho dos outros.
 
 ## Quadro de conhecimento
 
@@ -78,15 +77,13 @@ Somas das médias.
 [![](./images/conhecimento9.jpg)](./image/conhecimento9.jpg)
 
 ## Quadro de Daily
-
-Tivemos um aumento na presença da daily na sprint 8 comparado a sprint anterior, com assiduidade da equipe em 73,33% a meta para sprints posteriores continua sendo 90%.
+Maior queda nas presenças, vamos voltar a falar sobre a importância da daily, talvez esse fato seja um indicador da falta de entrega.
 
 [![](./images/dailySprint9.jpg)](./image/dailySprint9.jpg)
 
-33 presenças / 12 faltas
-Porcentagem de presença: 73,33%
+26 presenças / 19 faltas
+Porcentagem de presença: 57,77%
 
-Obtivemos mais comprometimento com as dailys nessa sprint, apresentando uma queda do risco RN2.11. No entanto, seguimos com a meta de 80%. 
 
 ## Gerenciamento de riscos
 
