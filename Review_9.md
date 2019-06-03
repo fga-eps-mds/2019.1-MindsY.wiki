@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-19/05/2019|1.0.0|Documento Inicial|João Carlos](https://github.com/joao4018)
+19/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -63,14 +63,14 @@ Nessa sprint o time de MDS conseguiu cumprir a meta de horas semanais trabalhada
 
 ## Quadro de conhecimento
 
-Como nessa sprint houve bons pareamentos e os membros voltaram a mostrar interesse em desenvolver, tanto EPS quanto MDS conseguiram progredir o nível de conhecimento.
+Como nessa sprint houve bons pareamentos e os membros voltaram a mostrar interesse em desenvolver,MDS conseguiu progredir o nível de conhecimento.
 
 
 Somas das médias.
 
 |MDS|EPS|
 |---|---|
-|24|29,50|
+|24,4|29,50|
 
 [![](./images/conhecimento9.jpg)](./image/conhecimento9.jpg)
 
