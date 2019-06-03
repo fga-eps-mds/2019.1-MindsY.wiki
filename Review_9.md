@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-19/05/2019|1.0.0|Documento Inicial|[Nathalia Lorena](https://github.com/Natilorens)
+19/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 
 
 
