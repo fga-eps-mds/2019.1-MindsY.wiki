@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 
 * Sprint Goal: Finalizar Back.
 * Scrum Master: [João Carlos](https://github.com/joao4018).
-* Entrega prevista: 31 pontos.
+* Entrega prevista: 47 pontos.
 
 ## O que pode ser feito nessa sprint?
 
