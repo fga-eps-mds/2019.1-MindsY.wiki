@@ -1,6 +1,8 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/06/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+04/06/2019|1.1.0|Inserção resumo, análise|[João Carlos](https://github.com/joao4018)
+
 
 
 
@@ -11,40 +13,35 @@ Data|Versão|Descrição|Autor
 |---|---|---|---|
 |Issue|Membros|Pontos|
 |---|---|---|
-|#128|Matheus|-|Entregue
-|#126|Daniel, Amanda|-|Pendente
-|#124|Daniel, Amanda|-|Entregue
-|#123|Nathália, Débora|-|Pendente
-|#122|Nathália, Débora|8|Pendente
-|#121|Filipe, Pedro|5|Pendente
-|#120|João|8|Entregue
-|#115|Filipe, Pedro|-(Débito)|Entregue
-|#112|Filipe, Pedro, João, Débora|-(Débito|Pendente
-|#109|Filipe, Pedro|-(Débito)|Entregue
-|#108|Amanda, Matheus, Lude, Daniel|13(Débito)|Pendente
-|#105|Amanda, Daniel|-(Débito)|Entregue
-|#75|Amanda, Daniel|8(Débito)|Entregue
+|#135|Daniel|-|Entregue
+|#134|Daniel, Amanda|-|Entregue
+|#126|Amanda|-|Entregue
+|#139|Daniel, Matheus|5|Entregue
+|#138|Nathália, Débora|8|Entregue
+|#137|Filipe, Pedro|5|Entregue
+|#136|João|8|Entregue
+|#140|João|5|Entregue
+|#132|Filipe, Pedro, João, Débora|-(Débito|Entregue
 
 
 ## Análise do Scrum Master
 
-Estamos vindo com muitas difículdades a algum tempo, isso vem derrubando nosso velocity, notamos que muito das justificativas para a falta de entrega era a integração entre o Back e o Front, durante essa sprint tomamos a decisão de focar na finalização do front para a próxima sprint, e assim aliviando a difículdade em desenvolver o front com clareza, esperamos que com o back bem feito e terminado, desenvolver o front seja mais simples e intuítivo.
-Outro fator que não temos como melhorar é o fim do semestre que sobrecarrega os membros. 
+Após algumas sprint onde estávamos com problemas de entrega, queda no velocity, queda na presença de Daily, que no aumento do conhecimento; Trouxemos novas estratégias parada esses pontos que no fim resultou em um aumento na quantidade de pontos entregues. 
+Medidas tomadas quano a Daily, devido a baixa presença na daily viemos com uma nova tentativa de mudar esse quadro, aplicando daily remota por telegram, Sucesso!
+Com essa iniciativa creio eu que engajou os membros ao notar que os outros estavam trabalhando, e logo no dia seguinte tinha mis gente trabalhando e da metade para o fim da sprint estavam todos trabalhando, assim houve uma grande quantidade de pontos entregues(de 90%), subindo o velocity.
+Outro ponto bem positivo, após termos falados com o Lude sobre sua "não presença" no projeto, ele retornou entregando pontos, subindo conhecimento e participando ativamente do trabalho.
 
 
 ## Burndown
 
-O formato do gráfico do burndown se justifica pelo atraso da finalização de tarefas e preenchimento irregular do zenhub. Membros esquecendo de fechar a issue imediatamente após finalizá-la.
+O Gráfico aponta o formato cascata ao fim do projeto, porém temos 2 pontos, 1 no ínico e outro no meio, indicadores de entrega de issues não pontuas e pontos de transição entre sprint backlog para in progress.
 
 [![](./images/burndownSprint10.jpg)](./image/burndownSprint10.jpg)
 
 ## Velocity 
 
-Velocity: 36,57
- Menos pontos que nosso velocity anterior e seis issues não fechadas, com pendências.
-Observou-se que o Velocity está reduzindo a cada sprint. Fato bastante preocupante para a equipe, vamos tentar reduzir os pontos na próxima para algo em torno do velocity atual, visando não
-sobrecarregar os membros.
-Decisão para a próxima sprint será finalizar o back, para que as issues do front sejam desenvolvidas e entregues.
+Velocity: 37,57
+Velocity subiu, após algumas quedas, indícios de que as novas medidas foram promissoras e gerou bons resultados.
 
 [![](./images/velocitySprint10.jpg)](./image/velocitySprint10.jpg)
 
@@ -54,7 +51,7 @@ Decisão para a próxima sprint será finalizar o back, para que as issues do fr
 
 [![](./images/MDSHoras10.jpg)](./image/MDSHoras10.jpg)
 
-Nessa sprint o time de MDS conseguiu cumprir a meta de horas semanais trabalhadas, o membro Daniel segue em destaquel, o membro Lude anda desaparecido já entramos em contato e sempre falamos sobre esse fato com ele, pode acabar sobrecarregando outros membros, mas são variáveis que não é possível ajustar.
+Membros tiveram grande entregas mas podemos notar que já estão deixando de estarem sobrecarregados, como o Lude(MDS), Nathália(MDS), Débora(MDS) e o Filípe(EPS), claro que não podemos de maneira brusca frear o modo de trabalho dos membros, então alguns ainda permaneceram trabalhando grande quantidades de tempo, vamos trabalhar nisso para reduzir esse tempo.
 
 ### EPS
 
@@ -63,7 +60,7 @@ Nessa sprint o time de MDS conseguiu cumprir a meta de horas semanais trabalhada
 
 ## Quadro de conhecimento
 
-Como nessa sprint houve bons pareamentos e os membros voltaram a mostrar interesse em desenvolver, tanto EPS quanto MDS conseguiram progredir o nível de conhecimento.
+Como os pareamentos foram um ponto chave para uma sprint bem sucedida não me surpreende que em meio a tantos êxitos em uma sprint também aumentariamos o conhecimento, e assim ocorreu com o time de MDS.
 
 
 Somas das médias.
@@ -75,12 +72,12 @@ Somas das médias.
 [![](./images/conhecimento10.jpg)](./image/conhecimento10.jpg)
 
 ## Quadro de Daily
-Maior queda nas presenças, vamos voltar a falar sobre a importância da daily, talvez esse fato seja um indicador da falta de entrega.
+Como na sprint anterios constatamos que esse indicador era um ponto forte para a falta de entregas, a solução dele demonstrou que sim era um ponto forte, com o aumento da presença da daily tivemos uma grande quantia de entregas.
 
 [![](./images/dailySprint10.jpg)](./image/dailySprint10.jpg)
 
-26 presenças / 19 faltas
-Porcentagem de presença: 57,77%
+38 presenças / 7 faltas
+Porcentagem de presença: 84,44%
 
 
 ## Gerenciamento de riscos
