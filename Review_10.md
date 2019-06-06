@@ -84,36 +84,32 @@ Porcentagem de presença: 84,44%
 
 
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
-:--------:|:--------:|:--------:|:--------:|:--------:|:--------:|
-
+--------|--------|--------|--------|--------|--------|
+RN1.6|Falta de deploy continuo|Deploy não implementado|Filipe Dias|Devops, Arquiteto|Evitar
 |RN1.8|Falta de testes|Entrega com baixa cobertura|João Carlos|MDS/EPS|Mitigar
+RN2.8|Falta em reunião|Membro perdido na sprint e sem saber o que aconteceu|Matheus Filipe|Matheus Filipe|Mítigar
 |RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|João Carlos|MDS/EPS|Mitigar
-|RN2.11|Esquecimento, Ocupado durante a daily|Falta de comunicação sobre o que estava sendo feito|João Carlos|MDS/EPS|Mitigar
-|RN2.12|Atraso de entrega|Débitos novamente não entregues|João Carlos|MDS/EPS|Reduzir
 |RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|João Carlos|EPS/MDS|Melhorar
 |RP2.14|Membros interessados|Equipe buscando conhecimento|MDS/EPS|MDS/ESP|Melhorar
 
-Riscos Negativos =  24 + 10 + 15 + 6 = 55 pontos.
+Riscos Negativos =  16 + 24 + 10 + 15 = 65
 
 
 Riscos Positivos = 25 + 40 = 65 pontos.
 
 
-Riscos = 95 + 65 = 110 pontos.
+Riscos = 65 + 65 = 130 pontos.
 
 
 ## Análise e medidas tomadas
 
 
-
-ID do risco|Status|Descrição|Lições de gerenciamento de risco
-:--------:|:--------:|:--------:|:--------:
-
+ID do risco|Status|Descrição|Lições de gerenciamento de risco|
+-------|--------|--------|--------|
+RN1.6|Monitorando|falta de Deploy|Dificuldade em mostrar os sistema para o cliente e validar a viabilidade.
 RN1.8|Monitorando|Desenvolvimento sem teste|baixa qualidade na entrega.
-RN2.8|Ocorrido|Membro de MDS ausente em reunião|Dificuldades de acompanhar o andamento do projeto.
+RN2.8|Ocorrido|Membro perdido com os ocorridos da sprint review|atraso na continuação do projeto.
 RN2.9|Monitorando|Dificuldade no cumprimento da meta de trabalho semanal|Pendências ao longo do projeto
-RN2.11|Monitorando|Acompanhamento e sempre correndo atrás do membro faltante para saber os motivos da falta|Porcentagem presença da daily baixa.
-RN2.12|Ocorrido|Acompanhamento para verificar se a equipe esta trabalhando e entregando funcionalidades de acordo com a meta|baixa no velocity, débito técnico.
 RP2.17|Ocorrido|Continuar no auxílio do aprendizado|Pareamentos eficientes com disseminação de conhecimento
 RP2.14|Ocorrido|Buscando conhecimento por conta própria|Superação de dificuldades com a tecnologia usada
 
