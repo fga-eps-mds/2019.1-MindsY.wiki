@@ -6,7 +6,7 @@ Data|Versão|Descrição|Autor
 
 ## Resumo
 
-* Sprint Goal: *******************************(PO ATUALIZARR)************************************* .
+* Sprint Goal: Correções/Melhoria de funcionalidades.
 * Scrum Master: [Nathalia Lorena](https://github.com/Natilorens).
   * Assitente SM: Débora Vilela
 * Product Owner: [Lude Yuri](https://github.com/luderibeiro).
@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autor
 
 ## O que pode ser feito nessa sprint?
 
-Decidimos desenvolver uma interação entre paciente e psicólogo, como também entregar algumas correções e melhorias da sprint anterior, como cadastrar paciente, visualizar, listar pacientes, editar perfil de paciente.
+Decidimos desenvolver uma interação entre paciente e psicólogo, como também entregar algumas correções e melhorias da sprint anterior, como cadastrar paciente,visualizar, listar pacientes, editar perfil de paciente.
 Scrum Master -> Gerenciamento e criação da análise da sprint. 
 Arquiteto -> Comunicar o banco de dados com o back-end. 
 

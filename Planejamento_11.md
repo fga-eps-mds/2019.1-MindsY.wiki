@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor
 
 * Sprint Goal: Estabelecer a comunicação do Back-End com o Front-End.
 * Scrum Master: [Matheus Filipe](https://github.com/MatheusFilipe95).
+* Product Owner: [João Carlos](https://github.com/joao4018).
 * Entrega prevista: 49 pontos.
 
 ## O que pode ser feito nessa sprint?

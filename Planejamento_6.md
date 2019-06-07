@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 02/05/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/joao4018),[João Carlos](https://github.com/joao4018)
 05/05/2019|1.0.1|Revisão|[João Carlos](https://github.com/joao4018)
+07/06/2019|1.0.2|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
@@ -22,7 +23,7 @@ Devops -> Monitoramento da equipe de MDS para a realização da comunicação en
 
 ## Estratégia
 
-Para essa sprint decidimos focar no desenvolvimento de todas as funcionalidades referentes à manter um paciente. Decidimos ainda manter os mesmos pareamentos da sprint passada por essa sprint ser a última antes da release 01, achamos melhor manter a mesma configuração de times tanto para front-end quanto para back-end, outro motivo foi optarmos esperar o resultado da banca avaliadora para termos um feedback mais objetivo sobre a nossa metodologia. A comunicação do back com o front-end ainda esta pendente a muito tempo portanto ainda faz parte do objetivo dessa sprint. Pretendemos mudar os pareamentos nas seguintes sprints. 
+Para essa sprint decidimos focar no desenvolvimento de todas as funcionalidades referentes à manter um paciente. Decidimos ainda manter os mesmos pareamentos da sprint passada por essa sprint ser a última antes da release 01, achamos melhor manter a mesma configuração de times tanto para front-end quanto para back-end, outro motivo foi optarmos por esperar o resultado da banca avaliadora para termos um feedback mais objetivo sobre a nossa metodologia. A comunicação do back com o front-end ainda esta pendente a muito tempo portanto ainda faz parte do objetivo dessa sprint. Pretendemos mudar os pareamentos nas seguintes sprints mas não sabemos ainda como isso irá impactar no andamento do projeto. 
 
 ## Quais issues serão feitas?
 

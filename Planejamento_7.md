@@ -1,10 +1,11 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 11/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+07/06/2019|1.0.1|Revisão/Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
-* Sprint Goal: *******************************(PO ATUALIZARR)************************************* .
+* Sprint Goal: Funcionalidades restantes acerca de manter paciente.
 * Scrum Master: [João Carlos](https://github.com/joao4018).
   * Assitente SM: Nathália
 * Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95).
@@ -19,7 +20,7 @@ Arquiteto -> Comunicar o banco de dados com o back-end.
 
 ## Estratégia
 
-********************************PO ATUALIZAR!!!******************************************************************************************************************************************************Para essa sprint decidimos focar no desenvolvimento de todas as funcionalidades referentes à manter um paciente. Decidimos ainda manter os mesmos pareamentos da sprint passada por essa sprint ser a última antes da release 01, achamos melhor manter a mesma configuração de times tanto para front-end quanto para back-end, outro motivo foi optarmos esperar o resultado da banca avaliadora para termos um feedback mais objetivo sobre a nossa metodologia. A comunicação do back com o front-end ainda esta pendente a muito tempo portanto ainda faz parte do objetivo dessa sprint. Pretendemos mudar os pareamentos nas seguintes sprints. **************************************************************************************************************************************************************************************
+Trabalho planejado com o objetivo de finalizar funcionalidades pendentes sobre manter paciente. Decidimos por manter as mesmas equipes de pareamento da sprint passada para não prejudicar o rítmo do time visto que recebemos muitas críticas por falta de apresentação do produto almejado na release 01. Optamos também por abandonar a produção de artefatos e focar inteiramente no desenvolvimento de funcionalidades novas que agregam valor e progresso para o projeto.
 
 ## Quais issues serão feitas?
 

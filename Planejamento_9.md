@@ -1,17 +1,23 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 19/05/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
+07/06/2019|1.0.1|Adição da estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 * Sprint Goal: Manter avaliação.
 * Scrum Master: [João Carlos](https://github.com/joao4018).
+* Product Owner: [Matheus Filipe](https://github.com/MatheusFilipe95)
 * Entrega prevista: 42 pontos.
+
 
 ## O que pode ser feito nessa sprint?
 
 Estamos reduzindo o ritimo de trabalho da equipe, pois notamos que não estamos dando conta de entregar todas as issues a cada sprint, então nessa sprint trouxemos os débitos da sprint passada e adcionamos poucos pontos, com isso esperamos uma entrega total das issues e uma menor sobrecarga dos membros.
 Nosso objetivo é começar a trabalhar com mais tasks visando a qualidade do software e a partir daí iremos reduzir nosso escopo.
+
+## Estratégia
+Como já mensionado, o ritimo foi reduzido para melhorar a consistência das entregas do time, o back-end está muito atrasado em relação ao front-end, planejamos corrigir isso muito em breve após a finalização do microserviço de avaliação. Essa sprint e a próxima serão as últimas com o pareamento usual. As entregas dessa sprint necessitarão de um pouco de estudo portanto não poderemos extender muito o escopo.
 
 ## Quais issues serão feitas?
 
