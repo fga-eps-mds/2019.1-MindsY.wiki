@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/06/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
-05/06/2019|2.0.0|Adição de pontos positivo, negativos e melhorias|[Matheus Filipe](https://github.com/MatheusFilipe95)
+08/06/2019|2.0.0|Adição de pontos positivo, negativos e melhorias|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 
 ## Quais os pontos positivos?
