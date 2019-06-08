@@ -2,17 +2,13 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 01/06/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 04/06/2019|1.1.0|Inserção resumo, análise|[João Carlos](https://github.com/joao4018)
-
-
-
+08/06/2019|1.1.1|Revisão|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
 ***
 |Issue|Membros|Pontos|Status|
-|---|---|---|---|
-|Issue|Membros|Pontos|
-|---|---|---|
+|---|---|---|--------|
 |#135|Daniel|-|Entregue
 |#134|Daniel, Amanda|-|Entregue
 |#126|Amanda|-|Entregue
