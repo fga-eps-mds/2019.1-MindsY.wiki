@@ -79,8 +79,8 @@ ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 |RN1.8|Falta de testes|Entrega com baixa cobertura|João Carlos|MDS/EPS|Mitigar
 |RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|João Carlos|MDS/EPS|Mitigar
 |RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|Matheus Filipe|EPS/MDS|Melhorar
-|RN1.4|Falta de maturidade técnica por parte dos membros|MDS|MDS|Mitigar
-|RN2.3|Problemas de saúde de membro|Filipe Dias|Filipe Dias|Mitigar
+|RN1.4|Falta de maturidade técnica por parte dos membros|Dificuldade no trabalho|MDS/EPS|MDS|Mitigar
+|RN2.3|Problemas de saúde de membro|Atraso no trabalho|Filipe Dias|Filipe Dias|Mitigar
 
 
 ## Análise e medidas tomadas
