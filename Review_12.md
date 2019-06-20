@@ -8,14 +8,14 @@ Data|Versão|Descrição|Autor
 
 |Issue|Membros|Pontos|Status|
 |---|---|---|----|
-|#152|Matheus|5|Entregue
-|#145|Lude, Amanda|8|Pendente
-|#144|Daniel, Pedro|5|Pendente
-|#143|Nathália, Débora|5|Pendente
-|#141|João, Filipe, Amanda|8|Entregue
-|#123|Lude|5|Pendente
-|#121|Débora, Nathália|5|Pendente
-|#153|João|5|Entregue
+|#145|Lude, Amanda|8(Débito)|Pendente
+|#144|Daniel, Pedro|5(Débito)|Pendente
+|#143|Nathália, Débora|5(Débito)|Pendente
+|#141|João, Filipe, Amanda|8(Débito)|Entregue
+|#123|Lude|5(Débito)|Pendente|Pendente
+|#121|Débora, Nathália|5(Débito)|Pendente
+|#152|Matheus|5|Entregue|Entregue
+|#153|João|5|Entregue|Entregue
 
 
 ## Análise do Scrum Master
@@ -40,13 +40,12 @@ Velocity:
 
 ### MDS
 
-[![](./images/)](./image/)
-
+[![](./images/MDSHoras12.jpg)](./image/MDSHoras12.jpg)
 
 
 ### EPS
 
-[![](./images/)](./image/)
+[![](./images/EPSHoras12.jpg)](./image/EPSHoras12.jpg)
 
 
 
@@ -60,14 +59,15 @@ Somas das médias.
 |---|---|
 |||
 
-[![](./images/)](./image/)
+[![](./images/conhecimento12.jpg)](./image/conhecimento12.jpg)
 
 ## Quadro de Daily
 
 
-[![](./images/)](./image/)
 
-X presenças / X faltas  
+[![](./images/dailySprint12.jpg)](./image/dailySprint12.jpg)
+
+ presenças /  faltas  
 Porcentagem de presença: 
 
 ## Gerenciamento de riscos
