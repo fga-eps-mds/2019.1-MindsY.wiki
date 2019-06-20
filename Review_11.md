@@ -2,6 +2,7 @@ Data|Versão|Descrição|Autor
 -----|------|---------|-------
 05/06/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 12/06/2019|2.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
+20/06/2019|2.0.1|Revisão|[João Carlos](https://github.com/joao4018)
 
 
 
@@ -66,7 +67,7 @@ Somas das médias.
 
 A incidência de faltas foi exatamente a mesma que a sprint 10, podemos inferir que a estratégia de dailys por mensagens continua se provando efetiva e capaz de solucionar o problema de faltas registrado em sprints anteriores a aplicação dessa atuação.
 
-[![](./images/dailySprint10.jpg)](./image/dailySprint10.jpg)
+[![](./images/dailySprint11.jpg)](./image/dailySprint11.jpg)
 
 38 presenças / 7 faltas  
 Porcentagem de presença: 84,44%
