@@ -76,11 +76,19 @@ Porcentagem de presença: 84,44%
 ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 --------|--------|--------|--------|--------|--------|
 |RN1.6|Falta de deploy continuo|Deploy não implementado|Filipe Dias|Devops, Arquiteto|Evitar
-|RN1.8|Falta de testes|Entrega com baixa cobertura|João Carlos|MDS/EPS|Mitigar
-|RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|João Carlos|MDS/EPS|Mitigar
+|RN1.8|Falta de testes|Entrega com baixa cobertura de testes|João Carlos|MDS/EPS|Mitigar
+|RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|MDS/EPS|MDS/EPS|Mitigar
 |RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|Matheus Filipe|EPS/MDS|Melhorar
 |RN1.4|Falta de maturidade técnica por parte dos membros|MDS|MDS|Mitigar
-|RN2.3|Problemas de saúde de membro|Filipe Dias|Filipe Dias|Mitigar
+|RN2.3|Problemas de saúde de membro|Redução das atividades|Filipe Dias|Filipe Dias|Mitigar
+
+Riscos Negativos =  16 + 24 + 15 + 40 + 24 = 119
+
+
+Riscos Positivos = 40 = 40 pontos.
+
+
+Riscos = 119 + 40 = 159 pontos.
 
 
 ## Análise e medidas tomadas
