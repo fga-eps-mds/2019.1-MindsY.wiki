@@ -82,7 +82,7 @@ ID do risco|Causa|Resultado|Responsável|Envolvidos|Tipo de resposta|
 |RN1.8|Falta de testes|Entrega com baixa cobertura de testes|João Carlos|MDS/EPS|Mitigar
 |RN2.9|Membros ocupados com provas e atividades de outras disciplinas|Débito técnico|MDS/EPS|MDS/EPS|Mitigar
 |RP2.17|Membros buscando aprender e a ensinar entre eles|Disseminação de conhecimento|Matheus Filipe|EPS/MDS|Melhorar
-|RN1.4|Falta de maturidade técnica por parte dos membros|MDS|MDS|Mitigar
+|RN1.4|Falta de maturidade técnica por parte dos membros|Dificuldades no desenvolvimento|MDS|EPS/MDS|Mitigar
 |RN2.3|Problemas de saúde de membro|Redução das atividades|Débora, Daniel|Débora, Daniel|Mitigar
 |RN2.8|Problemas de deslocamento até local de trabalho|Comunicação disforme|Amanda|Amanda|Evitar
 
