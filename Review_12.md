@@ -1,6 +1,6 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
-13/06/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
+13/06/2019|1.0.0|Documento Inicial|[João Carlos](https://github.com/joao4018)
 20/06/2019|2.0.0|Adição dos tópicos|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 
