@@ -52,6 +52,7 @@
 * [RoadMap Arquiteta](RoadmapArquiteta)
 * [Style Guide](StyleGuide)
 * [Sprints](sprints)
+* [Teste Usabilidade](TesteUsabilidade)
 
 ***
 ### Análise
