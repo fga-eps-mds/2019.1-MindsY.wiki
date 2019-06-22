@@ -4,8 +4,6 @@ Data|Versão|Descrição|Autor
 12/06/2019|2.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
 20/06/2019|2.0.1|Revisão|[João Carlos](https://github.com/joao4018)
 
-
-
 ## Resumo
 
 |Issue|Membros|Pontos|Status|

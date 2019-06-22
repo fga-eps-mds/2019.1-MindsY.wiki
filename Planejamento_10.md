@@ -18,7 +18,7 @@ Devops -> Deploy Continuo.
 SM -> Gerenciamento da equipe, Configuração dos testes.
 
 ## Estratégia
-Planejamos reorganizar a equipe e alocar todo mundo para o Back-end a fim de finalizar todas as pendências e configurações para a comunicação com o front-end visto que a carência de informações provenientes do back esta impossibilitando a realização de testes e implementações do front, as próximas etapas do projeto não serão possíveis caso essas tarefas não forem concluídas portanto essa sprint é de extrema importância para o projeto e deve ser entregue por completo urgêntimente. Esperamos conseguir completar todo o trabalho com a nossa atenção totalmente voltada para o back-end. 
+Planejamos reorganizar a equipe e alocar todo mundo para o Back-end a fim de finalizar todas as pendências e configurações para a comunicação com o front-end visto que a carência de informações provenientes do back esta impossibilitando a realização de testes e implementações do front, as próximas etapas do projeto não serão possíveis caso essas tarefas não forem concluídas portanto essa sprint é de extrema importância para o projeto e deve ser entregue por completo urgentemente. Esperamos conseguir completar todo o trabalho com a nossa atenção totalmente voltada para o back-end. 
 
 ## Quais issues serão feitas?
 
