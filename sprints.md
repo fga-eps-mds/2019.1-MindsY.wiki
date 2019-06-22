@@ -65,4 +65,9 @@
   - [Planejamento da Sprint](Planejamento_12)
   - [Review da Sprint](Review_12)
   - [Retrospectiva da Sprint](Retrospectiva_12)
+
+* Sprint 13
+  - [Planejamento da Sprint](Planejamento_13)
+  - [Review da Sprint](Review_13)
+  - [Retrospectiva da Sprint](Retrospectiva_13)
  
