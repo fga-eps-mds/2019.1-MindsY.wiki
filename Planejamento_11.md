@@ -1,6 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 03/06/2019|1.0.0|Documento Inicial|[Matheus Filipe](https://github.com/MatheusFilipe95)
+22/06/2019|1.0.1|Adição de estratégia|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 ## Resumo
 
@@ -12,6 +13,10 @@ Data|Versão|Descrição|Autor
 ## O que pode ser feito nessa sprint?
 
 Foi planejado para essa sprint a correta interpretação das requisições do Back-end desenvolvido por parte do Front-end, tendo ainda como preocupação o prazo definido de trabalho na disciplina, estamos sempre visando a redução do escopo para uma entrega consistente. Toda a equipe será alocada para o Front-End uma vez que o objetivo de escopo do Back-End foi alcançado na sprint passada, algumas dificuldades e inexperiência com Front-End são previstas para essa sprint.
+
+## Estratégia
+
+Para essa sprint decidimos continuar com toda a equipe no front-end para poder estabelecer a conecção com o back-end para a realização dos testes de funcionalidade, no estado atual do projeto não existe nenhum retorno ou requisição do back-end para ser resgatado pelo front. Com toda a equipe ainda alocada na mesma área pretendemos solucionar esse aspecto para dar início a testes de comunicação dos retornos do back.
 
 ## Quais issues serão feitas?
 
