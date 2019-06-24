@@ -1,7 +1,7 @@
 Data|Versão|Descrição|Autor
 -----|------|---------|-------
 20/06/2019|1.0.0|Criação do documento|[Matheus Filipe](https://github.com/MatheusFilipe95), [João Carlos](https://github.com/joao4018)
-20/06/2019|1.1.0|Término do desenvolvimento dos tópicos|[Matheus Filipe](https://github.com/MatheusFilipe95)
+24/06/2019|1.1.0|Término do desenvolvimento dos tópicos|[Matheus Filipe](https://github.com/MatheusFilipe95)
 
 
 ## Resumo
