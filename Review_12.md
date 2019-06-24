@@ -50,9 +50,7 @@ Apesar de todos os membros de MDS terem um trabalho superior a oito horas durant
 
 A dedicação de EPS para a sprint também ficou bastante abaixo do esperado por ser uma semana de provas e trabalhos finais, esses compromissos entretanto não foram uma surpresa para a equipe pois estivemos monitorando as atividades de todos os integrantes desde o começo do semestre, um dos nossos maiores desafios está sendo apenas na tomada de decisões para contornar esses eventos.
 
-[![](./images/EPShoras12.jpeg)](./image/EPShoras12.jpeg.jpeg)
-
-
+[![](./images/EPShoras12.jpeg)](./image/EPShoras12.jpeg)
 
 ## Quadro de conhecimento
 

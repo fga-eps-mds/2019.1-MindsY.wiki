@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor
 * Scrum Master: [Matheus Filipe](https://github.com/MatheusFilipe95).
   * Assistente Scrum Master: [João Carlos](https://github.com/joao4018).
 * Product Owner: [João Carlos](https://github.com/joao4018).
-* Entrega prevista: 49 pontos.
+* Entrega prevista: 55 pontos.
 
 ## O que pode ser feito nessa sprint?
 
@@ -31,6 +31,7 @@ O time veio estudando para conseguir entregar a conexão do back e do front, ond
 * #143 Realizar conexão Front e Back para o Login.
 * #123 [US21] - Eu, como psicólogo, quero ter a possibilidade de excluir uma avaliação.
 * #121 [US - 19] Eu, como psicólogo, quero ter a possibilidade de criar uma avaliação.  
+* #155 Elaborar teste de usabilidade do Mindsy
 
 ## Como o trabalho poderá ser feito?
 
@@ -46,4 +47,5 @@ issue sem ponto "-" = Task.
 |#143|Nathália, Débora|5(Débito)|
 |#123|Lude|5(Débito)|
 |#121|Débora, Nathália|5(Débito)|
-|#154|João, Matheus|5|
+|#154|João, Matheus|3|
+|#155|Matheus, João, Filipe, Lude, Daniel|8|
