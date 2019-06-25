@@ -12,6 +12,7 @@
 |23/04/2019|0.8.0|Tópicos 2.1 e 2.2|Lude Ribeiro|
 |23/04/2019|0.8.1|Tópicos: 2.3|Pedro Miranda|
 |23/04/2019|0.9.1|Melhorando Tópicos: 2.1, 2.2, 2.3, 4.3 e 7.2|Débora Vilela|
+|24/06/2019|0.9.2|Tópicos: 6.3, 7.1, 1.3, 1.4, 1.5|Daniel de Sousa|
 ---
 
 ## Documento de Visão
@@ -126,7 +127,7 @@ Para instalar a MindsY no seu computador siga os passos abaixo:
 
 #### 6.3. Restrições de Uso
 
-* Acessibilidade a um browser, por exemplo, Google Chrome, Mozilla Firefox, Safari, etc.
+* Acessibilidade a um browser, exclusivamente, o Mozilla Firefox.
 * Acesso somente pelo computador.
 * Acesso exclusivo a neuropsicólogos e psicólogos.
 
@@ -136,7 +137,7 @@ Para instalar a MindsY no seu computador siga os passos abaixo:
 
 #### 7.1. Requisitos do Sistema
 
-<p align="justify">O sistema poderá ser acessado por computador que possua acesso à internet e browsers como Google Chrome, Mozilla Firefox, etc. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
+<p align="justify">O sistema poderá ser acessado por computador que possua acesso à internet e que possua o navegador Mozilla Firefox. Os usuários (psicólogos e neuropsicólogos) deverão primeiramente cadastrar-se com dados de e-mail, CRP (Conselho Regional de Psicologia) e senha, em seguida, realizar o login para acompanhar os relatórios de cada paciente.</p>
 
 
 #### 7.2. Requisitos do Desempenho

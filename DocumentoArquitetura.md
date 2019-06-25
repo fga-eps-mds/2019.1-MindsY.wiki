@@ -14,6 +14,7 @@
 |23/04/2019|1.0.0|Alterando tópico 2|Débora Vilela|
 |27/04/2019|1.0.1|Retirando tópico visão de casos de uso|Daniel de Sousa|
 |27/05/2019|1.1.0|Adicionando versão 4 do DL|Amanda Pires, Daniel Sousa e Matheus Filipe|
+|24/06/2019|1.1.1|Tópicos: 3 e 6|Daniel de Sousa|
 ---
 
 ## Documento de Arquitetura
@@ -60,8 +61,6 @@ MySQL Workbench. MySQL. Disponível em: (https://www.mysql.com/products/workbenc
 Rocha, B. C. What the Flask? Pt-1 Introdução ao desenvolvimento web com Python. PythonClub. Disponível em: (https://goo.gl/SfqDYX). Acesso em: 28 de março de 2018.
 
 Architecture overview. Disponível em: (https://angular.io/guide/architecture). Acesso em: 29 de março de 2018.
-
-Google Cloud Platform. Disponível em: (https://cloud.google.com/). Acesso em: 05 de abril de 2019.
 
 
 #### 1.5. Visão geral
@@ -142,7 +141,7 @@ Veja mais em: [Microservice](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/M
 ### 3. Metas e restrições da arquitetura
 
 <p align="justify">
-Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso em diversos navegadores (Google Chrome, Explorer, Firefox, outros).</p>
+Por ser uma aplicação web, a MindsY precisa de conexão com a internet e deve estar apta para uso no navegador Mozilla Firefox, principalmente.</p>
 <p>O software deve ser de fácil entendimento para o cliente, uma vez que o seu uso deverá proporcionar uma redução de tempo para a geração de relatórios neuropsicológicos. Para isso, o uso do Angular 7 no desenvolvimento da interface permite a criação de ambientes amistosos para uma boa interação com o usuário.
 </p> 
 
@@ -172,10 +171,10 @@ DL-V4
 
 ### 6 Visão de deploy
 
-O deploy das imagens docker dos microsserviços será feito na Google Cloud Platform por meio do Travis CI.
+O deploy das imagens docker dos microserviços será feito no Heroku por meio do Travis CI.
 
 <p align="center">
-  <img src="./images/ci-cloud.png">
+  <img src="./images/tecnology.png">
 </p>
 
 O travis criará a imagem docker e enviará ao **Container Registry** da Google Cloud. O **Kubernetes Engine** será responsável por fazer a implantação dos aplicativos e gerenciar os **pods**. 
