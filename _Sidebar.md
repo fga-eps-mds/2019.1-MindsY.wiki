@@ -52,7 +52,6 @@
 * [RoadMap Arquiteta](RoadmapArquiteta)
 * [Style Guide](StyleGuide)
 * [Sprints](sprints)
-* [Teste Usabilidade](TesteUsabilidade)
 * [PostMortem](https://github.com/fga-eps-mds/2019.1-MindsY/wiki/Post-Mortem)
 
 ***
